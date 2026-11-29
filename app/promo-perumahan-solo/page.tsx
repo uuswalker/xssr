@@ -170,6 +170,92 @@ export default function PromoPerumahan() {
         </section>
 
         <Marquee />
+
+        {/* Video Edukasi 18 Detik: Matematika Bulan Pertama 250 Mbps + VideoObject SEO */}
+        <section
+          aria-labelledby="video-matematika-250mbps"
+          style={{ maxWidth: 960, margin: "36px auto", padding: "0 20px" }}
+        >
+          <div
+            style={{
+              background: "#f0fdf4",
+              border: "1.5px solid #037e64",
+              borderRadius: 16,
+              padding: "24px 20px",
+              display: "flex",
+              flexWrap: "wrap",
+              alignItems: "center",
+              justifyContent: "center",
+              gap: 28,
+            }}
+          >
+            <div style={{ flex: "1 1 320px", maxWidth: 480 }}>
+              <span
+                style={{
+                  display: "inline-block",
+                  background: "#037e64",
+                  color: "#fff",
+                  fontSize: 12,
+                  fontWeight: 800,
+                  padding: "4px 12px",
+                  borderRadius: 999,
+                  marginBottom: 10,
+                }}
+              >
+                TONTON 18 DETIK · HEMAT Rp 56.000
+              </span>
+              <h2
+                id="video-matematika-250mbps"
+                style={{ fontSize: "1.45rem", color: "#0f172a", margin: "0 0 10px", lineHeight: 1.3 }}
+              >
+                Kenapa Paket Spark 250 Mbps Lebih Hemat di Bulan Pertama dari 20 Mbps?
+              </h2>
+              <p style={{ fontSize: 14.5, color: "#334155", lineHeight: 1.65, margin: "0 0 14px" }}>
+                Banyak warga perumahan Solo Raya mengira paket termurah selalu paling hemat. Simak hitungan singkat 18 detik ini: <strong>Starter 20 Mbps</strong> (Rp 185rb + pasang Rp 100rb = <strong>Rp 285rb</strong>) vs <strong>Spark 250 Mbps</strong> (Rp 229rb + <strong>Gratis Pasang Rp 0</strong> = <strong>Rp 229rb</strong>, belum PPN 11%).
+              </p>
+              <a
+                href="https://wa.me/6287778999141?text=Halo%20Sales%20XL%20Home%20Solo,%20saya%20sudah%20nonton%20video%20Spark%20250%20Mbps%20Gratis%20Pasang%20dan%20mau%20cek%20jaringan"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: "inline-block",
+                  background: "#037e64",
+                  color: "#fff",
+                  padding: "11px 20px",
+                  borderRadius: 10,
+                  fontWeight: 700,
+                  fontSize: 14,
+                  textDecoration: "none",
+                }}
+              >
+                Klaim Spark 250 Mbps Gratis Pasang via WA
+              </a>
+            </div>
+            <div style={{ width: 250, flexShrink: 0 }}>
+              <video
+                controls
+                playsInline
+                preload="none"
+                poster="/images/poster-matematika-250mbps.png"
+                width={250}
+                height={444}
+                style={{
+                  width: "100%",
+                  height: "auto",
+                  aspectRatio: "9 / 16",
+                  borderRadius: 16,
+                  boxShadow: "0 12px 28px rgba(3,126,100,0.2)",
+                  background: "#0f172a",
+                  display: "block",
+                }}
+              >
+                <source src="/videos/xlhome-solo-matematika-250mbps.mp4" type="video/mp4" />
+                Browser Anda tidak mendukung pemutar video HTML5.
+              </video>
+            </div>
+          </div>
+        </section>
+
         <ScrollReveal delay={0.1}>
           <PaketSection />
         </ScrollReveal>
@@ -227,6 +313,28 @@ export default function PromoPerumahan() {
       <JsonLd data={jsonLdWebsite()} />
       <JsonLd data={jsonLdLocalBusiness()} />
       <JsonLd data={jsonLdFaq(FAQ_HOME)} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "VideoObject",
+          name: "Matematika Bulan Pertama Pasang WiFi XL Home Solo Raya: 250 Mbps Lebih Hemat Rp 56rb",
+          description:
+            "Perbandingan jujur total bayar bulan pertama pasang WiFi fiber XL Home di Solo Raya: Starter 20 Mbps (Rp 285rb) vs Spark 250 Mbps Gratis Pasang Rp 0 (Rp 229rb, belum PPN 11%), 100% FTTH tanpa FUP.",
+          thumbnailUrl: ["https://xlhomesolo.com/images/poster-matematika-250mbps.png"],
+          uploadDate: "2026-11-29T18:00:00+07:00",
+          duration: "PT18S",
+          contentUrl: "https://xlhomesolo.com/videos/xlhome-solo-matematika-250mbps.mp4",
+          embedUrl: "https://xlhomesolo.com/promo-perumahan-solo/",
+          publisher: {
+            "@type": "Organization",
+            name: "XL Home Solo Raya",
+            logo: {
+              "@type": "ImageObject",
+              url: "https://xlhomesolo.com/images/xl-home-logo.png",
+            },
+          },
+        }}
+      />
     </>
   );
 }
