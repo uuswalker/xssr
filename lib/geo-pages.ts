@@ -1,4 +1,5 @@
 import type { FaqItem } from "./seo";
+import { OWS_MINI_CLUSTERS } from "./ows-mini-clusters";
 
 export const GEO_AREAS = [
   // Surakarta (Solo)
@@ -711,6 +712,15 @@ export function getGeoArticle(slug: string) {
     <h2>Rekomendasi Pemasangan untuk Warga & Pelaku Usaha di ${areaName}</h2>
     <p>Berdasarkan karakteristik ${areaName} sebagai ${info.character}, pemasangan WiFi internet rumah fiber di kawasan ini paling banyak dimanfaatkan untuk ${info.target}.</p>
     <p>Bagi warga yang berdomisili di sekitar landmark penting seperti <strong>${info.landmarks}</strong> maupun di klaster hunian seperti <em>${housingList}</em>, Anda dapat menikmati promo <strong>Bebas Biaya Instalasi Rp 0</strong> serta skema pembayaran fleksibel: bayar bulanan mulai Rp 185.000 atau Paket Tahunan (Bayar 10 Bulan Gratis 2 Bulan Penuh).</p>
+    ${(OWS_MINI_CLUSTERS[areaSlug] && OWS_MINI_CLUSTERS[areaSlug].length > 0) ? `
+    <div style="background:#f0fdf4; border:1px solid #bbf7d0; border-radius:12px; padding:18px 20px; margin:20px 0 28px;">
+      <h3 style="margin:0 0 8px; font-size:16px; color:#037e64;">Daftar Perumahan &amp; Klaster FTTH Terverifikasi Lainnya di ${areaName}</h3>
+      <p style="margin:0 0 12px; font-size:13.5px; color:#334155;">Selain perumahan besar di atas, jaringan kabel serat optik murni (100% FTTH) XL Home juga sudah aktif menjangkau klaster dan perumahan berikut di wilayah ${areaName} dan sekitarnya:</p>
+      <div style="display:flex; flex-wrap:wrap; gap:6px;">
+        ${OWS_MINI_CLUSTERS[areaSlug].map((c) => `<span style="background:#fff; border:1px solid #cbd5e1; color:#0f172a; padding:4px 10px; border-radius:6px; font-size:12.5px;">${c}</span>`).join("")}
+      </div>
+      <p style="margin:12px 0 0; font-size:13px; color:#475569;">Nama klaster Anda ada di daftar ini? Langsung cek titik tiang ODP di halaman <a href="/cek-jaringan/" style="color:#037e64; font-weight:700;">Cek Jaringan Fiber Online</a> atau WA <strong>0877-7899-9141</strong>.</p>
+    </div>` : ""}
 
     <h2>Mengapa Warga ${areaName} Memilih XL Home Fiber?</h2>
     <p>Berbeda dengan provider konvensional yang sering menerapkan pembatasan kecepatan diam-diam, XL Home Fiber (evolusi resmi XL SATU) memberikan kepastian koneksi berkualitas tinggi:</p>

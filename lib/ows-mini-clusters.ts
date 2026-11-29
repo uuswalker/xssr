@@ -1,0 +1,168 @@
+// Auto-generated from live OWS FTTH Homepass Database (mini-clusters < 30 HP)
+// Injected into Kecamatan hub pages (lib/geo-pages.ts) for clean long-tail SEO without doorway pages.
+
+export const OWS_MINI_CLUSTERS: Record<string, string[]> = {
+  "jaten": [
+    "Cempaka (Ngringo)",
+    "Citra Alam Rania 1 (Jati)",
+    "Perumahan Bumi Palur Permai (Ngringo)",
+    "Perumahan Genasti (Jaten)",
+    "Perumahan Josroyo Indah (Jaten)",
+    "Perumahan Quares Almero (Ngringo)",
+    "Perumahan RC (Ngringo)",
+    "Perumahan RC Ngringo (Ngringo)",
+    "Perumahan Subur Makmur (Ngringo)",
+    "Perumahan UNS Jati (Jati)"
+  ],
+  "banjarsari": [
+    "Perumahan Rakyat Gremet (Manahan)"
+  ],
+  "karanganyar-kota": [
+    "Badran Asri (Cangakan)",
+    "Chrisan Indah (Buran)",
+    "Griya Adi (Buran)",
+    "Griya Karya Sejahtera (Ngijo)",
+    "Perumahan Cangakan Regency (Cangakan)",
+    "Perumahan Gaum Asri (Gaum)",
+    "Perumahan Gks 1 Kaling (Kaling)",
+    "Perumahan Griya Anggrek Lawu (Popongan)",
+    "Perumahan Jungke Permai (Cangakan)",
+    "Perumahan Ngamban Indah (Buran)",
+    "Perumahan Papan Kahuripan (Papahan)",
+    "Perumahan Wahyu Utomo (Bejen)",
+    "Puri Permata Kahuripan (Ngijo)",
+    "Ringin Asri (Bejen)",
+    "Wijitra Land Gaum (Papahan)"
+  ],
+  "mojolaban": [
+    "Griya Maharani (Joho)",
+    "Perumahan Khazanah Triyagan (Triyagan)",
+    "Perumahan Taman Plumbon Indah (Plumbon)",
+    "Perumahan Teratai Townhouse (Plumbon)",
+    "Pondok Permata Hijau Home (Wirun)",
+    "Puri Bengawan (Plumbon)",
+    "Safira Regency (Plumbon)",
+    "Wisma Asri Regency (Plumbon)"
+  ],
+  "kartasura": [
+    "Amarta Indah (Ngabeyan)",
+    "Anggrek Regency (Gumpang)",
+    "Citra Alam Mandiri 1 (Gonilan)",
+    "Cluster Alam Mandiri 2 (Pabelan)",
+    "Garden Vista Residence (Ngemplak)",
+    "Gonilan Asri 2 (Gonilan)",
+    "Grand Residence 1 (Singopuran)",
+    "Griya Al Rizky (Gumpang)",
+    "Griya Kencana Asri (Pucangan)",
+    "Griya Kratonan 2 (Pucangan)",
+    "Griya Surya Permata (Gumpang)",
+    "Ostium Regency (Pucangan)",
+    "Panorama Indah (Gumpang)",
+    "Perumahan Amanah Residence (Kartasura)",
+    "Perumahan Babussalam Asri 2 (Ngemplak)",
+    "Perumahan Bumi Permai (Gumpang)",
+    "Perumahan Graha Babussalam (Ngemplak)",
+    "Perumahan Grand Residence 2 (Singopuran)",
+    "Perumahan Griya Losari (Singopuran)",
+    "Perumahan Griya Pesona (Makamhaji)",
+    "Perumahan Griya Pratama (Gumpang)",
+    "Perumahan Griya Sahabat (Ngemplak)",
+    "Perumahan Mutiara Regency (Gumpang)",
+    "Perumahan Sentosa Residence (Makamhaji)",
+    "Sanggrahan Permai (Makamhaji)",
+    "Taman Chiara Pabelan (Pabelan)",
+    "Taman Tiara Asri Paulan (Singopuran)"
+  ],
+  "ngemplak": [
+    "Perumahan Bandara View (Gagaksipat)",
+    "Pondok Baru Permai V, Pesona Alam, Dan Permata Garden (Gagaksipat)"
+  ],
+  "gondangrejo": [
+    "Griya Tifara 2 (Wonorejo)",
+    "Griya Warokhmah (Plesungan)",
+    "Happy Family Regency (Plesungan)",
+    "Perumahan Atmasum Garden (Plesungan)",
+    "Perumahan Cluster Edlyn (Plesungan)",
+    "Perumahan Griya Adhiwangsa (Plesungan)",
+    "Perumahan Mutiara Plesungan (Plesungan)",
+    "Perumahan Puri Adiwangsa (Plesungan)",
+    "Perumahan Samirukun (Plesungan)"
+  ],
+  "grogol": [
+    "Bumi (Cemani)",
+    "Gading Regency (Grogol)",
+    "Griya Alam Asri (Kadokan)",
+    "Griya Bhina Karya (Parangjoro)",
+    "Komplek Solo Baru (Madegondo)",
+    "Perumahan Bumi Manang Asri (Manang)",
+    "Perumahan Seroja (Telukan)",
+    "Ruko Komplek Solo Baru (Madegondo)",
+    "Ruko Solo Baru (Madegondo)"
+  ],
+  "baki": [
+    "Gentan Asri Deluxe (Gentan)",
+    "Graha Sarana Mukti Wibawa (Gentan)",
+    "Griya Bumi Raya (Mayang)",
+    "Griya Candi Residence (Gentan)",
+    "Griya Taspen (Gentan)",
+    "Perumahan Citra Santika Purbayan (Purbayan)",
+    "Perumahan Dalem Gentan (Gentan)",
+    "Perumahan Gentan Raya 1 (Gentan)",
+    "Perumahan Mayang Agung 1 (Mayang)",
+    "Perumahan Songgolangit (Gentan)",
+    "Perumahan Taman Gentan (Gentan)",
+    "Puri Artha Sentosa (Mayang)",
+    "Tunas Baru Residence (Purbayan)"
+  ],
+  "sukoharjo-kota": [
+    "Cakrawala Utama Residence (Mandan)",
+    "Citra Alam Residence (Sukoharjo)",
+    "Cluster Harmony 1 (Sukoharjo)",
+    "Cluster Harmony 2 (Sukoharjo)",
+    "Graha Harmony Bulakrejo (Bulakrejo)",
+    "Griya Carikan Permai (Jetis)",
+    "Griya Permata Asri 3 Sonorejo (Sonorejo)",
+    "Perumahan Graha Amarta 2 (Mandan)",
+    "Perumahan Kartika Graha Regency II (Joho)",
+    "Perumahan Widoro Makmur (Kepuh)"
+  ],
+  "colomadu": [
+    "Atma Jaya Residence (Malangjiwan)",
+    "Blulukan (Gawanan)",
+    "Chrisma Regency (Blulukan)",
+    "Griya Sakinah 2, 3 & 4fsg024 (Gedongan)",
+    "Griya Sejahtera Gawanan (Gawanan)",
+    "Griyan Baru (Baturan)",
+    "Griyan Baru 1 (Baturan)",
+    "Klodran Area Frk050 (Gedongan)",
+    "Palm Permata (Blulukan)",
+    "Permata Buana (Blulukan)",
+    "Perumahan Bolon Indahfsg010 (Bolon)",
+    "Perumahan Bolon Permaifsg012 (Bolon)",
+    "Perumahan Dahlia (Bolon)",
+    "Perumahan Diyan Kencana Graha (Blulukan)",
+    "Perumahan Gawanan Indah (Gawanan)",
+    "Perumahan Madu Asri Blok C (Gawanan)",
+    "Perumahan Malangjiwan 4 (Malangjiwan)",
+    "Perumahan Ngasem Baru (Ngasem)",
+    "Perumahan Palm Regency (Tohudan)",
+    "Perumahan Permata Birufsg027 (Gawanan)",
+    "Perumahan Permata Hijau (Blulukan)",
+    "Perumahan Permata Puri (Tohudan)",
+    "Perumahan Pertiwi Asri 2 (Malangjiwan)",
+    "Perumahan Puri Pondok Indah 1fsg038 (Malangjiwan)",
+    "Puri Angkasa 1fsg015 (Gawanan)",
+    "Puri Malangjiwan 4 (Malangjiwan)"
+  ],
+  "laweyan": [
+    "Perumahan Rakyat Gremet (Kerten)",
+    "Perumahan Solo Baru (blok Bintang) (Kerten)"
+  ],
+  "jebres": [
+    "Perumahan Solo Elok (Mojosongo)",
+    "Solo Bunga 2 Residence (Mojosongo)",
+    "Solo Bunga Residence (Mojosongo)",
+    "Solo Bunga Residence 1 (Mojosongo)",
+    "Tambora Regency (Mojosongo)"
+  ]
+};
