@@ -41,8 +41,8 @@ ALAT["berapa-mbps-untuk-berapa-orang"] = {
 
 ALAT["wifi-tanpa-fup-unlimited"] = {
   slug: "wifi-tanpa-fup-unlimited",
-  title: "Apakah XL Home Ada FUP? [Bongkar Aturan Kuota & FWA 2026]",
-  description: "Apakah XL Home ada FUP? JAWABAN RESMI: Paket Fiber XL Home 100% UNLIMITED TANPA FUP seumur hidup. Paket Wireless FWA batas wajar 1 TB (1.024 GB). Cek aturan lengkapnya!",
+  title: "Apakah XL Home Ada FUP? Jawabannya: Fiber 0% FUP (Cek FWA 2026)",
+  description: "Apakah XL Home ada FUP? Paket Fiber FTTH 100% UNLIMITED TANPA FUP seumur hidup (speed tidak pernah turun). Khusus FWA Wireless batas wajar 1 TB. Cek faktanya!",
   keywords: [
     "apakah xl home ada fup",
     "apakah xl satu ada fup",

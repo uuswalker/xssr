@@ -1017,9 +1017,9 @@ ARTIKEL["250-mbps-untuk-berapa-orang"] = {
 
   slug: "250-mbps-untuk-berapa-orang",
 
-  title: "Kecepatan 250 Mbps untuk Berapa Orang & Berapa Device? [2026] | XL Home",
+  title: "250 Mbps Apakah Cepat & Untuk Berapa Orang? [Tes Nyata 2026]",
 
-  description: "Kecepatan 250 Mbps untuk berapa orang & berapa device? Simak simulasi pemakaian streaming 4K, WFH & game tanpa lag paket Spark 250 Mbps XL Home Solo!",
+  description: "250 Mbps sangat cepat untuk 6–10 orang (15–25 device)! Kuat 4–5 TV 4K, Zoom & gaming tanpa lag. Cek tabel simulasi + promo XL Home 250 Mbps Rp 229rb/bln!",
 
   keywords: "250 mbps untuk berapa orang, wifi 250 mbps untuk berapa orang, 250 mbps cukup untuk berapa device, paket xl satu 250 mbps, wifi 250 mbps kuat berapa tv".split(/,\s*/),
 
@@ -2651,9 +2651,9 @@ ARTIKEL["perubahan-resmi-xl-home"] = {
 
   slug: "perubahan-resmi-xl-home",
 
-  title: "XL SATU Solo Resmi Ganti XL Home ⚡ Cek Paket & Pasang Baru",
+  title: "XL Home Itu Apa? Pengertian, Beda dengan XL SATU & Harga 2026",
 
-  description: "XL SATU resmi jadi XL Home! Paket tetap murah mulai 185rb/bln, 100% Fiber Unlimited Tanpa FUP & Gratis Pasang. Daftar resmi Solo Raya WA: 0877-7899-9141.",
+  description: "XL Home adalah layanan internet rumah 100% Fiber Optik tanpa FUP (nama baru resmi XL SATU). Cek perbedaan, harga mulai 185rb/bln & cara daftar resmi 2026!",
 
   keywords: ["xl satu jadi xl home","xl satu berganti nama","xl home solo raya","xl home adalah","rebranding xl satu xl home"],
 
