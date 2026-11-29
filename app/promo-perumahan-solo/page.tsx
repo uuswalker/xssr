@@ -1,9 +1,11 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Link from "next/link";
 import { HeroSlider, QuickActions, FiturPills } from "@/components/home/Hero";
 import PageTransition from "@/components/animations/PageTransition";
 import dynamic from "next/dynamic";
 import { MapPin, CheckCircle2, Award } from "lucide-react";
+import { ARTIKEL } from "@/lib/artikel";
 
 const PaketSection = dynamic(() => import("@/components/home/PaketSection"));
 const InfoSections = dynamic(() => import("@/components/home/InfoSections"));
@@ -29,6 +31,51 @@ const ScrollReveal = dynamic(() => import("@/components/animations/ScrollReveal"
 import Marquee from "@/components/animations/Marquee";
 
 export default function PromoPerumahan() {
+  const perumahanList = Object.values(ARTIKEL)
+    .filter(
+      (a) =>
+        a.slug.startsWith("pasang-wifi-perumahan-") ||
+        a.slug === "layanan-internet-permata-botanical-colomadu" ||
+        a.slug === "pasang-wifi-tirtamaya-residence-solo-baru" ||
+        a.slug === "promo-wifi-pondok-permai-colomadu"
+    )
+    .map((a) => ({
+      slug: a.slug,
+      label: a.hero?.h1
+        ? a.hero.h1.replace(/^Pasang WiFi( Fiber)?( di)?\s+/i, "").trim()
+        : a.title.split("Mulai")[0].replace(/^Pasang WiFi( Fiber)?( di)?\s+/i, "").trim(),
+      meta: `${a.title} ${a.hero?.meta || ""}`.toLowerCase(),
+    }))
+    .sort((a, b) => a.label.localeCompare(b.label));
+
+  const groups = [
+    {
+      name: "Kabupaten Sukoharjo (Solo Baru, Grogol, Kartasura, Baki, Mojolaban, Sukoharjo Kota)",
+      items: perumahanList.filter((p) => p.meta.includes("sukoharjo") || p.meta.includes("solo baru") || p.meta.includes("kartasura") || p.meta.includes("baki") || p.meta.includes("grogol") || p.meta.includes("mojolaban")),
+    },
+    {
+      name: "Kabupaten Karanganyar (Colomadu, Jaten, Tasikmadu, Gondangrejo, Karanganyar Kota)",
+      items: perumahanList.filter((p) => p.meta.includes("karanganyar") || p.meta.includes("colomadu") || p.meta.includes("jaten") || p.meta.includes("tasikmadu") || p.meta.includes("gondangrejo")),
+    },
+    {
+      name: "Kota Surakarta (Solo) & Kabupaten Boyolali",
+      items: perumahanList.filter(
+        (p) =>
+          !p.meta.includes("sukoharjo") &&
+          !p.meta.includes("solo baru") &&
+          !p.meta.includes("kartasura") &&
+          !p.meta.includes("baki") &&
+          !p.meta.includes("grogol") &&
+          !p.meta.includes("mojolaban") &&
+          !p.meta.includes("karanganyar") &&
+          !p.meta.includes("colomadu") &&
+          !p.meta.includes("jaten") &&
+          !p.meta.includes("tasikmadu") &&
+          !p.meta.includes("gondangrejo")
+      ),
+    },
+  ];
+
   return (
     <>
       <Header />
@@ -129,6 +176,48 @@ export default function PromoPerumahan() {
         <ScrollReveal delay={0.1}>
           <InfoSections />
         </ScrollReveal>
+
+        {/* Direktori Lengkap Perumahan FTTH Solo Raya (Internal Linking Hub) */}
+        <section
+          aria-labelledby="direktori-perumahan-ftth"
+          style={{ maxWidth: 1120, margin: "48px auto", padding: "0 20px" }}
+        >
+          <div style={{ background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: 16, padding: "28px 24px" }}>
+            <h2 id="direktori-perumahan-ftth" style={{ fontSize: "1.6rem", color: "#0f172a", margin: "0 0 8px", textAlign: "center" }}>
+              Direktori {perumahanList.length} Perumahan &amp; Klaster FTTH Solo Raya
+            </h2>
+            <p style={{ color: "#475569", fontSize: 14.5, textAlign: "center", maxWidth: 680, margin: "0 auto 24px" }}>
+              Seluruh perumahan di bawah ini terverifikasi masuk cakupan jaringan <strong>100% Fiber Optik (FTTH)</strong> XL Home bebas FUP. Klik nama perumahan Anda untuk melihat panduan paket &amp; cek tiang ODP terdekat:
+            </p>
+            {groups.map((g) => (
+              <div key={g.name} style={{ marginBottom: 24 }}>
+                <h3 style={{ fontSize: "1.05rem", color: "#037e64", margin: "0 0 12px", borderBottom: "1px solid #e2e8f0", paddingBottom: 6 }}>
+                  {g.name} ({g.items.length})
+                </h3>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+                  {g.items.map((item) => (
+                    <Link
+                      key={item.slug}
+                      href={`/${item.slug}/`}
+                      style={{
+                        background: "#fff",
+                        border: "1px solid #cbd5e1",
+                        color: "#0f172a",
+                        padding: "6px 12px",
+                        borderRadius: 8,
+                        fontSize: 13,
+                        textDecoration: "none",
+                      }}
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <ScrollReveal delay={0.1}>
           <Faq faqs={FAQ_HOME} />
         </ScrollReveal>
