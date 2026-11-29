@@ -1,4 +1,5 @@
 import type { FaqItem } from "./seo";
+import { registerPerumahanOwsArticles } from "./artikel-perumahan-ows";
 
 
 
@@ -20827,3 +20828,6 @@ ARTIKEL["pasang-wifi-xl-home-sambon-banyudono"] = {
     </div>
   `
 };
+
+
+registerPerumahanOwsArticles(ARTIKEL);
