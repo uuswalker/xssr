@@ -58,6 +58,8 @@ export const V1_ROUTES: string[] = [
   "/promo-perumahan-solo/",
   "/artikel/",
   "/cek-jaringan/",
+  "/video-matematika-250mbps/",
+  "/video-xl-satu-jadi-xl-home/",
   "/pasang-wifi-perumahan-jetis-permai-gentan/",
   "/pasang-wifi-perumahan-grogol-indah-telukan/",
   "/pasang-wifi-perumahan-gremet-manahan/",

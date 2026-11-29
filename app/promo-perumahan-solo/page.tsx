@@ -324,7 +324,7 @@ export default function PromoPerumahan() {
           uploadDate: "2026-11-29T18:00:00+07:00",
           duration: "PT18S",
           contentUrl: "https://xlhomesolo.com/videos/xlhome-solo-matematika-250mbps.mp4",
-          embedUrl: "https://xlhomesolo.com/promo-perumahan-solo/",
+          embedUrl: "https://xlhomesolo.com/video-matematika-250mbps/",
           publisher: {
             "@type": "Organization",
             name: "XL Home Solo Raya",
