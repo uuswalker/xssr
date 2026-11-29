@@ -197,12 +197,12 @@ export default function ComparisonTable() {
                     textAlign: "center", 
                     marginBottom: 12 
                   }}>
-                    <div style={{ fontSize: 11, color: m.isWinner ? "#065f46" : "#64748b", fontWeight: 600, textTransform: "uppercase" }}>
+                    <div style={{ fontSize: 11, color: m.isWinner ? "#065f46" : "#334155", fontWeight: 600, textTransform: "uppercase" }}>
                       Biaya per 1 Mbps:
                     </div>
                     <div style={{ fontSize: 26, fontWeight: 900, color: m.isWinner ? "#047857" : "#334155", lineHeight: 1.15 }}>
                       {m.ratio}
-                      <span style={{ fontSize: 13, fontWeight: 600, color: "#64748b" }}>/bln</span>
+                      <span style={{ fontSize: 13, fontWeight: 600, color: m.isWinner ? "#065f46" : "#334155" }}>/bln</span>
                     </div>
                   </div>
 
