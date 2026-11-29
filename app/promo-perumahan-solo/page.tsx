@@ -158,7 +158,7 @@ export default function PromoPerumahan() {
               {[
                 "Marketing Resmi XL Home",
                 "Teknisi Langsung Datang",
-                "Bayar Setelah WiFi Menyala",
+                "Bayar Resmi via VA XL (Anti Pungli)",
               ].map((t) => (
                 <span key={t} style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
                   <CheckCircle2 size={16} color="var(--green)" style={{ flexShrink: 0 }} />

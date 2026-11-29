@@ -568,7 +568,7 @@ export function getGeoArticle(slug: string) {
     },
     {
       q: `Berapa biaya pasang WiFi XL Home di ${areaName}?`,
-      a: `Khusus pendaftaran promo bulan ini untuk warga ${areaName}, biaya pemasangan dan instalasi adalah GRATIS (Hemat Rp 99.000). Anda hanya membayar tagihan bulan pertama setelah internet aktif dan digunakan di rumah.`
+      a: `Untuk paket Spark 250 Mbps ke atas di ${areaName}, biaya instalasi GRATIS Rp 0 (paket Starter 20 Mbps biaya pasang Rp 100.000). Pembayaran dilakukan resmi lewat Virtual Account XL setelah registrasi & verifikasi wajah, lalu teknisi langsung dijadwalkan datang memasang.`
     },
     {
       q: `Paket WiFi apa yang paling cocok untuk kebutuhan di ${areaName}?`,
@@ -781,28 +781,28 @@ export function getGeoArticle(slug: string) {
       <strong style="color: #6d28d9;">Promo Paket Tahunan di ${areaName} (Bayar 10 Dapat 12 Bulan):</strong> Mau bebas tagihan sepanjang tahun? Ambil skema pembayaran tahunan: Cukup bayar 10 bulan, Anda langsung menikmati 12 bulan penuh tanpa jeda + bonus Kuota HP Bersama sekeluarga!
     </div>
 
-    <h2>3 Langkah Mudah Pasang WiFi di ${areaName}</h2>
+    <h2>5 Langkah Resmi Pasang WiFi di ${areaName}</h2>
     <div class="step-box">
       <div class="step-num">1</div>
       <div>
-        <h4>Kirim Alamat & Share Lokasi</h4>
-        <p>Chat tim sales via WhatsApp dan kirimkan alamat lengkap atau share lokasi di ${areaName}. Kami akan mengecek ketersediaan tiang fiber terdekat dalam hitungan menit.</p>
+        <h4>Registrasi &amp; Cek Lokasi</h4>
+        <p>Chat tim sales via WhatsApp (0877-7899-9141) dan kirimkan alamat lengkap atau share lokasi di ${areaName} untuk pengecekan tiang fiber ODP terdekat.</p>
       </div>
     </div>
     
     <div class="step-box">
       <div class="step-num">2</div>
       <div>
-        <h4>Pilih Jadwal Pemasangan</h4>
-        <p>Tentukan paket yang sesuai dengan jumlah pengguna di rumah, lalu pilih jadwal pemasangan teknisi yang paling nyaman bagi Anda.</p>
+        <h4>Verifikasi Wajah &amp; Pembayaran VA Resmi XL</h4>
+        <p>Lengkapi verifikasi wajah melalui tautan resmi XL, lalu lakukan pembayaran tagihan secara aman melalui Virtual Account resmi XL (dilarang titip tunai ke sales).</p>
       </div>
     </div>
     
     <div class="step-box">
       <div class="step-num">3</div>
       <div>
-        <h4>Pasang Dulu, Bayar Nanti</h4>
-        <p>Teknisi resmi datang melakukan penarikan kabel dan setting modem. Anda hanya membayar tagihan bulan pertama SETELAH internet aktif dan teruji lancar di rumah.</p>
+        <h4>Penjadwalan Teknisi &amp; Terpasang</h4>
+        <p>Setelah pembayaran terkonfirmasi, pilih jadwal kunjungan teknisi (1–2 hari kerja). Teknisi resmi datang melakukan penarikan kabel fiber dan setting modem hingga internet aktif lancar!</p>
       </div>
     </div>
 
@@ -817,7 +817,7 @@ export function getGeoArticle(slug: string) {
     </div>
     <div class="faq-item">
       <h3>Berapa biaya pasang WiFi XL Home di ${areaName}?</h3>
-      <p>Khusus pendaftaran promo bulan ini untuk warga ${areaName}, biaya pemasangan dan instalasi adalah GRATIS (Hemat Rp 99.000 s/d Rp 500.000). Anda hanya membayar tagihan bulan pertama setelah internet aktif dan digunakan di rumah tanpa biaya tersembunyi.</p>
+      <p>Untuk paket Spark 250 Mbps ke atas di ${areaName}, biaya instalasi GRATIS Rp 0 (paket Starter 20 Mbps biaya pasang Rp 100.000). Pembayaran dilakukan resmi via Virtual Account XL setelah registrasi &amp; verifikasi wajah, kemudian teknisi langsung dijadwalkan datang memasang tanpa biaya pungli.</p>
     </div>
     <div class="faq-item">
       <h3>Paket WiFi apa yang paling cocok untuk kebutuhan di ${areaName}?</h3>

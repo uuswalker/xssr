@@ -3005,7 +3005,7 @@ ARTIKEL["nomor-sales-xl-home-solo-raya"] = {
 
   <div style="background: #fff8e1; border: 1px solid #ffe082; border-left: 5px solid #ffa000; padding: 16px 20px; border-radius: 8px; margin: 20px 0 28px; color: #5d4037; font-size: 14.5px; line-height: 1.6;">
     <strong style="color: #e65100; font-size: 15px;">⚠️ Peringatan Resmi Layanan Pemasangan Solo Raya:</strong><br/>
-    Untuk keamanan registrasi dan garansi bayar setelah teknisi selesai pasang (bebas pungli & 100% aman), pastikan Anda hanya mendaftar melalui WhatsApp Sales Resmi Utama di nomor <strong><a href="https://wa.me/xlhomesolo" style="color: #037e64; text-decoration: underline; font-weight: 800;">0877-7899-9141</a></strong>. Seluruh proses pendaftaran resmi tidak pernah meminta transfer uang tunai ke rekening pribadi.
+    Untuk keamanan registrasi (alur resmi: Registrasi → Verifikasi Wajah → Pembayaran via Virtual Account Resmi XL → Penjadwalan Teknisi → Terpasang), pastikan Anda hanya mendaftar melalui WhatsApp Sales Resmi Utama di nomor <strong><a href="https://wa.me/xlhomesolo" style="color: #037e64; text-decoration: underline; font-weight: 800;">0877-7899-9141</a></strong>. Seluruh proses pendaftaran resmi tidak pernah meminta transfer uang tunai ke rekening pribadi.
   </div>
 
   <h2>Kontak Sales Resmi XL Home Solo Raya</h2>
@@ -4744,7 +4744,7 @@ ARTIKEL["pasang-wifi-xl-home-solo-baru"] = {
           "name": "Berapa biaya pasang WiFi XL Home di Solo Baru?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pemasangan WiFi XL Home di Solo Baru saat ini sedang PROMO GRATIS BIAYA PASANG Rp 0 (Hemat Rp 99.000). Modem WiFi dipinjamkan gratis selama berlangganan, dan Anda baru membayar tagihan bulan pertama setelah internet aktif di rumah."
+            "text": "Pemasangan WiFi XL Home di Solo Baru GRATIS biaya pasang Rp 0 untuk paket Spark 250 Mbps ke atas (Starter 20 Mbps biaya pasang Rp 100.000). Modem WiFi dipinjamkan gratis, dan pembayaran dilakukan resmi via Virtual Account XL setelah registrasi & verifikasi wajah sebelum penjadwalan teknisi."
           }
         },
         {
@@ -4781,7 +4781,7 @@ ARTIKEL["pasang-wifi-xl-home-solo-baru"] = {
     },
     {
       q: "Berapa biaya pasang WiFi XL Home di Solo Baru?",
-      a: "Pemasangan WiFi XL Home di Solo Baru saat ini sedang PROMO GRATIS BIAYA PASANG Rp 0 (Hemat Rp 99.000). Modem WiFi dipinjamkan gratis selama berlangganan, dan Anda baru membayar tagihan bulan pertama setelah internet aktif di rumah."
+      a: "Pemasangan WiFi XL Home di Solo Baru GRATIS biaya pasang Rp 0 untuk paket Spark 250 Mbps ke atas (Starter 20 Mbps biaya pasang Rp 100.000). Modem WiFi dipinjamkan gratis, dan pembayaran dilakukan resmi via Virtual Account XL setelah registrasi & verifikasi wajah sebelum penjadwalan teknisi."
     },
     {
       q: "Mengapa XL Home lebih unggul untuk cluster elit Solo Baru dibanding provider lain?",
@@ -4906,8 +4906,8 @@ ARTIKEL["pasang-wifi-xl-home-solo-baru"] = {
     <div class="step-box">
       <div class="step-num">3</div>
       <div>
-        <h4>Pasang Dulu, Bayar Nanti</h4>
-        <p>Teknisi resmi datang membawa perangkat, melakukan instalasi rapi, dan menguji kecepatan internet di hadapan Anda. Anda baru membayar tagihan setelah internet aktif sempurna!</p>
+        <h4>Verifikasi Wajah, Bayar via VA Resmi &amp; Terpasang</h4>
+        <p>Setelah registrasi dan verifikasi wajah di tautan resmi XL, lakukan pembayaran tagihan lewat Virtual Account resmi XL (tanpa titip tunai ke sales). Teknisi resmi lalu dijadwalkan datang melakukan instalasi rapi hingga internet aktif sempurna!</p>
       </div>
     </div>
 
@@ -5077,7 +5077,7 @@ ARTIKEL["pasang-wifi-xl-home-kartasura"] = {
           "name": "Berapa biaya pasang WiFi XL Home di Kartasura?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Khusus pendaftaran bulan ini untuk warga dan pemilik kos di Kartasura, biaya pemasangan adalah GRATIS (Hemat Rp 99.000). Anda hanya membayar tagihan bulan pertama setelah internet aktif di lokasi."
+            "text": "Untuk paket Spark 250 Mbps ke atas di Kartasura, biaya pemasangan GRATIS Rp 0 (paket Starter 20 Mbps biaya pasang Rp 100.000). Pembayaran dilakukan resmi via Virtual Account XL setelah registrasi & verifikasi wajah, kemudian teknisi langsung dijadwalkan datang memasang."
           }
         },
         {
@@ -5106,7 +5106,7 @@ ARTIKEL["pasang-wifi-xl-home-kartasura"] = {
     },
     {
       q: "Berapa biaya pasang WiFi XL Home di Kartasura?",
-      a: "Khusus pendaftaran bulan ini untuk warga dan pemilik kos di Kartasura, biaya pemasangan adalah GRATIS (Hemat Rp 99.000). Anda hanya membayar tagihan bulan pertama setelah internet aktif di lokasi."
+      a: "Untuk paket Spark 250 Mbps ke atas di Kartasura, biaya pemasangan GRATIS Rp 0 (paket Starter 20 Mbps biaya pasang Rp 100.000). Pembayaran dilakukan resmi via Virtual Account XL setelah registrasi & verifikasi wajah, kemudian teknisi langsung dijadwalkan datang memasang."
     },
     {
       q: "Apakah pemilik kos di Kartasura bisa mengambil pembayaran tahunan?",
@@ -5227,7 +5227,7 @@ ARTIKEL["pasang-wifi-xl-home-kartasura"] = {
       <div class="step-num">3</div>
       <div>
         <h4>Pemasangan & Aktivasi</h4>
-        <p>Teknisi datang menarik kabel fiber dan setting modem sampai internet live. Tagihan bulan pertama baru dibayarkan setelah internet aktif digunakan!</p>
+        <p>Setelah verifikasi wajah dan pembayaran resmi lewat Virtual Account XL selesai, teknisi dijadwalkan datang menarik kabel fiber dan setting modem hingga internet aktif lancar!</p>
       </div>
     </div>
 
@@ -5302,7 +5302,7 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
           "name": "Apakah biaya pasang WiFi dibayarkan di awal saat pendaftaran atau setelah aktif?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Di XL Home Solo Raya, Anda menganut sistem pasang dulu baru bayar! Pembayaran tagihan bulan pertama baru ditagihkan setelah instalasi teknisi selesai, modem menyala, dan koneksi internet teruji lancar di rumah Anda."
+            "text": "Alur resmi XL Home Solo Raya adalah: Registrasi → Verifikasi Wajah → Pembayaran resmi via Virtual Account XL (dilarang titip tunai ke sales) → Penjadwalan Teknisi → Terpasang & Aktif."
           }
         },
         {
@@ -5339,7 +5339,7 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
     },
     {
       q: "Apakah biaya pasang WiFi dibayarkan di awal saat pendaftaran atau setelah aktif?",
-      a: "Di XL Home Solo Raya, Anda menganut sistem pasang dulu baru bayar! Pembayaran tagihan bulan pertama baru ditagihkan setelah instalasi teknisi selesai, modem menyala, dan koneksi internet teruji lancar di rumah Anda."
+      a: "Alur resmi XL Home Solo Raya adalah: Registrasi → Verifikasi Wajah → Pembayaran resmi via Virtual Account XL (dilarang titip tunai ke sales) → Penjadwalan Teknisi → Terpasang & Aktif."
     },
     {
       q: "Apakah modem WiFi harus dibeli sendiri atau sudah dipinjamkan?",
@@ -5368,7 +5368,7 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
         Secara umum di Solo Raya, total biaya pasang WiFi pertama kali terdiri dari <strong>Biaya Pasang Baru (PSB/Instalasi)</strong> + <strong>Biaya Paket Internet Bulan ke-1</strong> + <strong>PPN 11%</strong>. Berikut perbandingan estimasi total biaya pertama kali antar-provider:
       </p>
       <ul style="margin:0; padding-left:18px; color:#1e293b; font-size:14px; line-height:1.65;">
-        <li><strong>XL Home Fiber (Paling Hemat &amp; Rekomendasi Utama):</strong> Total mulai <strong>Rp 254.190 nett</strong> (Paket Spark 250 Mbps Rp 229.000 + PPN 11%, <strong>GRATIS Biaya Pasang Rp 0</strong> &amp; pinjam modem gratis). Pasang dulu, internet aktif, baru bayar!</li>
+        <li><strong>XL Home Fiber (Paling Hemat &amp; Rekomendasi Utama):</strong> Total mulai <strong>Rp 254.190 nett</strong> (Paket Spark 250 Mbps Rp 229.000 + PPN 11%, <strong>GRATIS Biaya Pasang Rp 0</strong> &amp; pinjam modem gratis). Pembayaran aman langsung via Virtual Account resmi XL setelah verifikasi wajah!</li>
         <li><strong>EZnet by Telkomsel:</strong> Sekitar <strong>Rp 250.000–Rp 350.000</strong> (Paket Rp 150.000 + Biaya PSB Rp 150.000 + PPN 11%).</li>
         <li><strong>IndiHome Reguler:</strong> Sekitar <strong>Rp 380.000–Rp 550.000</strong> (Paket mulai Rp 280.000 + Biaya PSB Rp 99.000–Rp 166.500 + PPN 11%).</li>
         <li><strong>Biznet Home:</strong> Sekitar <strong>Rp 450.000–Rp 650.000</strong> (Paket mulai Rp 175.000–Rp 250.000 + Biaya Instalasi Rp 250.000 + PPN 11%).</li>
@@ -5379,7 +5379,7 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
 <p>Pertanyaan nomor satu yang paling sering diajukan masyarakat Solo Raya sebelum memutuskan memasang internet rumah adalah: <strong>"Berapa total biaya pasang WiFi pertama kali?"</strong> Banyak calon pelanggan takut terjebak dengan istilah <em>biaya pasang baru (PSB)</em>, deposit perangkat modem, biaya materai, hingga biaya administrasi tersembunyi yang membuat tagihan bulan pertama membengkak dua kali lipat dari harga iklan.</p>
 
     <div class="info-box" style="border-left: 4px solid #037e64; background: #e6f7f3;">
-      <strong>Fakta Lapangan Solo Raya:</strong> Di XL Home Fiber (evolusi resmi XL SATU), Anda <strong>TIDAK dikenakan Biaya Instalasi (Hemat Rp 99.000 s/d Rp 500.000)</strong> untuk paket 100-250 Mbps ke atas. Modem fiber optik dipinjamkan gratis, dan pembayaran tagihan pertama dilakukan <strong>SETELAH</strong> internet berhasil aktif di rumah Anda!
+      <strong>Fakta Lapangan Solo Raya:</strong> Di XL Home Fiber (evolusi resmi XL SATU), Anda <strong>TIDAK dikenakan Biaya Instalasi (Gratis Rp 0)</strong> untuk paket Spark 250 Mbps ke atas. Modem fiber optik dipinjamkan gratis, dan alur resmi transparan: <strong>Registrasi → Verifikasi Wajah → Bayar via VA Resmi XL → Penjadwalan Teknisi → Terpasang</strong>!
     </div>
 
     <h2>Tabel Perbandingan Biaya Awal Pemasangan WiFi di Solo Raya (2026)</h2>
@@ -5449,7 +5449,7 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
         <ul>
           <li><strong>100% Bebas Biaya Pemasangan:</strong> Tidak ada pungutan instalasi di muka untuk paket 100 Mbps dan Spark 250 Mbps.</li>
           <li><strong>Harga Flat Transparan:</strong> Apa yang tertera pada brosur resmi adalah apa yang Anda bayarkan, tanpa biaya siluman bulanan.</li>
-          <li><strong>Pasang Dulu Baru Bayar:</strong> Anda tidak mengeluarkan uang sepeser pun sebelum teknisi membuktikan internet aktif dan cepat.</li>
+          <li><strong>Pembayaran Resmi via Virtual Account XL:</strong> Alur transparan (Registrasi → Verifikasi Wajah → Bayar VA Resmi → Penjadwalan Teknisi → Terpasang) tanpa titip tunai ke sales.</li>
           <li><strong>Kabel Dropcore Standar Cukup Luas:</strong> Standar instalasi fiber optik profesional memastikan rumah Anda terkoneksi dengan rapi dan aman.</li>
         </ul>
       </div>

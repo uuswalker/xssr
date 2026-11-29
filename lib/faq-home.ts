@@ -8,7 +8,7 @@ export const FAQ_HOME: FaqItem[] = [
   },
   {
     q: "Berapa nomor WhatsApp sales resmi XL Home Solo Raya?",
-    a: "Nomor WhatsApp Sales Resmi Utama XL Home untuk seluruh wilayah Solo Raya adalah <strong>0877-7899-9141</strong>. Pastikan Anda hanya bertransaksi dan mendaftar melalui nomor ini untuk memastikan pendaftaran tercatat di sistem pusat, mendapatkan garansi instalasi resmi, serta jaminan pembayaran aman hanya via Virtual Account resmi XL setelah internet aktif.",
+    a: "Nomor WhatsApp Sales Resmi Utama XL Home untuk seluruh wilayah Solo Raya adalah <strong>0877-7899-9141</strong>. Pastikan Anda hanya bertransaksi dan mendaftar melalui nomor ini untuk memastikan pendaftaran tercatat di sistem pusat, melalui alur resmi <strong>Registrasi → Verifikasi Wajah → Pembayaran via Virtual Account Resmi XL → Penjadwalan Teknisi → Terpasang</strong>.",
   },
   {
     q: "Apakah XL HOME masih ada atau merger dengan First Media?",

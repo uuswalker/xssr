@@ -82,10 +82,10 @@ const COMPARISON_ROWS = [
 
 const STEPS = [
   { step: "1", title: "Registrasi Online", desc: "Kirim alamat & share loc via web atau WhatsApp resmi sales." },
-  { step: "2", title: "Verifikasi ODP", desc: "Data & jarak tiang divalidasi langsung oleh sistem pusat XL dalam 10 menit." },
-  { step: "3", title: "Bayar via VA Resmi XL", desc: "Hanya bayar lewat Virtual Account resmi XL setelah aktif. Dilarang titip tunai ke sales!" },
-  { step: "4", title: "Jadwal Teknisi", desc: "Pilih tanggal & jam instalasi yang nyaman untuk keluarga Anda (1-3 hari kerja)." },
-  { step: "5", title: "Teknisi Pasang Rp 0", desc: "Pemasangan gratis tanpa pungli, internet langsung aktif siap dipakai." },
+  { step: "2", title: "Verifikasi Wajah", desc: "Lengkapi verifikasi e-KTP & wajah di sistem resmi XL dalam hitungan menit." },
+  { step: "3", title: "Bayar via VA Resmi XL", desc: "Lakukan pembayaran resmi lewat Virtual Account XL. Dilarang titip tunai ke sales!" },
+  { step: "4", title: "Penjadwalan Teknisi", desc: "Pilih tanggal & jam instalasi yang nyaman untuk keluarga Anda (1-3 hari kerja)." },
+  { step: "5", title: "Terpasang & Aktif", desc: "Teknisi resmi datang pasang kabel fiber, internet langsung aktif siap dipakai." },
 ];
 
 export default function ComparisonTable() {
@@ -349,7 +349,7 @@ export default function ComparisonTable() {
             <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, color: "#cbd5e1" }}>
               <AlertTriangle size={18} color="#f59e0b" />
               <span>
-                <strong>Penting:</strong> Tim sales kami <u>TIDAK PERNAH</u> menerima titip tunai atau transfer ke rekening pribadi. Pembayaran hanya via nomor Virtual Account resmi XL setelah internet aktif.
+                <strong>Penting:</strong> Tim sales kami <u>TIDAK PERNAH</u> menerima titip tunai atau transfer ke rekening pribadi. Pembayaran dilakukan resmi melalui Virtual Account XL setelah registrasi &amp; verifikasi wajah, sebelum penjadwalan teknisi.
               </span>
             </div>
             <a 
