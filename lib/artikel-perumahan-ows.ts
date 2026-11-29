@@ -6,8 +6,8 @@ export interface PerumahanOwsSpec {
   namaPendek: string; // e.g. "Tegal Asri"
   kelurahan: string;
   kecamatan: string;
-  kota: "Karanganyar" | "Sukoharjo";
-  kotaFull: "Kabupaten Karanganyar" | "Kabupaten Sukoharjo";
+  kota: "Karanganyar" | "Sukoharjo" | "Boyolali" | "Surakarta";
+  kotaFull: "Kabupaten Karanganyar" | "Kabupaten Sukoharjo" | "Kabupaten Boyolali" | "Kota Surakarta";
   landmarks: string;
   karakter: string;
   profilWarga: string;
