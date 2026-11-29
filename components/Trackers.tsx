@@ -79,12 +79,10 @@ export default function Trackers() {
 
       if (typeof (window as unknown as { fbq?: unknown }).fbq === "function") {
         const fbq = (window as unknown as { fbq: (...a: unknown[]) => void }).fbq;
-        fbq("track", "Contact");
-        fbq("track", "Lead", {
+        // Klik link WA langsung hanya dihitung Contact; Lead khusus submit form yang masuk ke Database Lead
+        fbq("track", "Contact", {
           content_name: linkText,
           content_category: "whatsapp",
-          value: 185000,
-          currency: "IDR",
         });
       }
 

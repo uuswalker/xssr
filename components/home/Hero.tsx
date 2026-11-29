@@ -163,12 +163,10 @@ export function HeroSlider({ waText = WA_OPEN_DEFAULT }: { waText?: string }) {
                 }
                 if (typeof (window as unknown as { fbq?: unknown }).fbq === "function") {
                   const fbq = (window as unknown as { fbq: (...a: unknown[]) => void }).fbq;
-                  fbq("track", "Contact");
-                  fbq("track", "Lead", {
+                  // Klik banner WA hanya dihitung Contact; Lead khusus submit form yang masuk ke Database Lead
+                  fbq("track", "Contact", {
                     content_name: "Hero Banner Slide " + (i + 1),
                     content_category: "hero_banner",
-                    value: 185000,
-                    currency: "IDR",
                   });
                 }
                 let targetUrl = waText || WA_OPEN_DEFAULT;
