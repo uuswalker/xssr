@@ -27,6 +27,8 @@
 - [XL Home vs Iconnet PLN Solo](https://xlhomesolo.com/xl-home-vs-iconnet-solo/): Perbandingan speed, stabilitas, dan respon teknisi Solo Raya.
 - [XL Home vs Biznet Home Solo](https://xlhomesolo.com/xl-home-vs-biznet-solo/): Adu biaya pasang awal (Gratis Rp 0 vs biaya awal Biznet) & ping gaming.
 - [XL Home vs IndiHome & MyRepublic Solo](https://xlhomesolo.com/xl-home-vs-indihome-myrepublic-solo/): Perbandingan lengkap 3 provider besar di Solo.
+- [XL Home vs Solonet & Opticore+ Solo](https://xlhomesolo.com/xl-home-vs-solonet-opticore-solo/): Perbandingan XL Home Fiber (XLSMART) melawan ISP lokal Solo.
+- [Pasang WiFi Ruko, Kafe, UMKM & Kantor Kecil Solo](https://xlhomesolo.com/pasang-wifi-ruko-umkm-kantor-solo/): Solusi 250–400 Mbps simetris 1:1 tanpa FUP untuk usaha & ruko.
 - [Internet Rakyat vs XL Home](https://xlhomesolo.com/internet-rakyat-vs-xl-home/): Perbandingan program Internet Rakyat dan XL Home Fiber.
 
 ## Panduan Utama & Tools Interaktif

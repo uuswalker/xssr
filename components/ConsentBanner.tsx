@@ -43,9 +43,15 @@ export default function ConsentBanner() {
       applyConsent(saved.v);
       return;
     }
-    // Tampilkan halus setelah jeda awal 3 detik (tidak mengagetkan setelah 12 detik)
-    const timer = setTimeout(() => setShow(true), 3000);
-    return () => clearTimeout(timer);
+    // Tampilkan halus hanya setelah pengguna mulai scroll (>320px) agar Hero CTA mobile 100% bersih
+    const onScroll = () => {
+      if (window.scrollY > 320) {
+        setShow(true);
+        window.removeEventListener("scroll", onScroll);
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   if (!show) return null;
@@ -95,55 +101,49 @@ export default function ConsentBanner() {
         role="dialog"
         aria-label="Persetujuan cookie"
       >
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 4 }}>
-          <strong style={{ color: "#0f172a", fontSize: "13px" }}>
-            Persetujuan Privasi & Cookie
-          </strong>
-        </div>
-        <p style={{ margin: "0 0 10px 0", color: "#475569", fontSize: "12px", lineHeight: 1.45 }}>
-          Kami memakai analitik &amp; cookie untuk akurasi cek jangkauan area dan performa situs.{" "}
-          <a href="/kebijakan-privasi/" style={{ color: "#037e64", fontWeight: 600, textDecoration: "underline" }}>
-            Detail Privasi
-          </a>
-          .
-        </p>
-        <div style={{ display: "flex", gap: 8 }}>
-          <button
-            type="button"
-            onClick={() => pilih("granted")}
-            style={{
-              flex: 1.2,
-              background: "#037e64",
-              color: "#fff",
-              border: "none",
-              padding: "8px 10px",
-              borderRadius: 8,
-              fontWeight: 700,
-              fontSize: 12,
-              cursor: "pointer",
-              fontFamily: "inherit",
-            }}
-          >
-            Izinkan Semua
-          </button>
-          <button
-            type="button"
-            onClick={() => pilih("denied")}
-            style={{
-              flex: 1,
-              background: "#f8fafc",
-              color: "#64748b",
-              border: "1.5px solid #cbd5e1",
-              padding: "8px 10px",
-              borderRadius: 8,
-              fontWeight: 600,
-              fontSize: 12,
-              cursor: "pointer",
-              fontFamily: "inherit",
-            }}
-          >
-            Hanya Esensial
-          </button>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, flexWrap: "wrap" }}>
+          <span style={{ color: "#334155", fontSize: "11.5px", lineHeight: 1.35, flex: "1 1 160px" }}>
+            Situs ini memakai cookie analitik.{" "}
+            <a href="/kebijakan-privasi/" style={{ color: "#037e64", fontWeight: 700, textDecoration: "underline" }}>
+              Privasi
+            </a>
+          </span>
+          <div style={{ display: "flex", gap: 6, flexShrink: 0 }}>
+            <button
+              type="button"
+              onClick={() => pilih("granted")}
+              style={{
+                background: "#037e64",
+                color: "#fff",
+                border: "none",
+                padding: "6px 12px",
+                borderRadius: 8,
+                fontWeight: 700,
+                fontSize: 11.5,
+                cursor: "pointer",
+                fontFamily: "inherit",
+              }}
+            >
+              Izinkan
+            </button>
+            <button
+              type="button"
+              onClick={() => pilih("denied")}
+              style={{
+                background: "#f8fafc",
+                color: "#475569",
+                border: "1px solid #cbd5e1",
+                padding: "6px 10px",
+                borderRadius: 8,
+                fontWeight: 600,
+                fontSize: 11.5,
+                cursor: "pointer",
+                fontFamily: "inherit",
+              }}
+            >
+              Esensial
+            </button>
+          </div>
         </div>
       </div>
     </>

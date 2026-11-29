@@ -273,7 +273,7 @@ export function FiturPills() {
           ["icon-fiber.svg", "Speed Makin Kencang"],
           ["icon-internet.svg", "Diakui Opensignal"],
           ["icon-jaringan.svg", "Area Solo Raya"],
-          ["icon-kalender.svg", "Pasang Hari Ini!"],
+          ["icon-kalender.svg", "Cek Tiang 5 Menit!"],
         ].map(([icon, label]) => (
           <div className="pill-item" key={label}>
             <Image
