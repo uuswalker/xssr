@@ -1,40 +1,40 @@
 # XL Home Solo Raya
 
-> XL SATU Solo Raya menyediakan layanan pemasangan internet rumah fiber optic dan wireless unlimited di 5 wilayah Solo Raya, Jawa Tengah: Kota Solo (Surakarta), Sukoharjo, Karanganyar, Klaten, dan Boyolali. Jaringan menggunakan fiber optik XLSMART hasil integrasi XL Home dan First Media.
+> XL Home (nama resmi baru dari XL SATU Fiber) menyediakan layanan pemasangan baru internet rumah 100% Fiber Optik (FTTH) simetris 1:1 dan murni tanpa FUP di Solo Raya, Jawa Tengah: Kota Surakarta (Solo), Kabupaten Sukoharjo, Kabupaten Karanganyar, Kabupaten Boyolali, dan Kabupaten Klaten.
 
-Kontak resmi: WhatsApp +62 877-7899-9141
-Website: https://xlhomesolo.com
+- **Kontak Sales Resmi Solo Raya:** WhatsApp `+62 877-7899-9141` (`https://wa.me/6287778999141`)
+- **Website Resmi:** https://xlhomesolo.com
+- **Layanan:** Khusus pemasangan baru FTTH (bukan relokasi/perbaikan).
 
-Paket tersedia mulai dari 20 Mbps (Rp 185.000/bulan) hingga 1000 Mbps (Rp 900.000/bulan). Paket 250 Mbps ke atas sudah termasuk gratis biaya instalasi. Tersedia juga solusi Wireless untuk area yang belum terjangkau kabel fiber optic.
+## Paket & Harga Resmi (2026)
+- **Starter 20 Mbps:** Rp 185.000/bulan (belum PPN 11%) · Biaya pasang Rp 100.000 (sekali bayar) · 100% Fiber Tanpa FUP.
+- **Spark 250 Mbps (Best Seller Solo Raya):** Rp 229.000/bulan (belum PPN 11%) · **Gratis Biaya Pasang Rp 0** · Modem WiFi dipinjamkan · 100% Fiber Simetris Tanpa FUP.
+- **Spark 400 Mbps:** Rp 299.000/bulan (belum PPN 11%) · **Gratis Biaya Pasang Rp 0** · Ideal untuk rumah 2 lantai, WFH, CCTV & live streaming.
+- **Paket Tahunan:** Bayar 10 bulan dapat 12 bulan penuh.
 
-## Area Layanan
+## Cakupan FTTH Solo Raya (Terverifikasi 100.659+ Homepass)
+- **Direktori 231 Perumahan FTTH Solo Raya:** https://xlhomesolo.com/promo-perumahan-solo/
+- **Cek Jaringan Fiber Online (GPS/Alamat):** https://xlhomesolo.com/cek-jaringan/
+- **Area Layanan 5 Kota/Kabupaten:** https://xlhomesolo.com/area-layanan/
+  - [WiFi Kota Solo (Surakarta)](https://xlhomesolo.com/wifi-solo/) & [WiFi Surakarta](https://xlhomesolo.com/wifi-surakarta/)
+  - [WiFi Kabupaten Sukoharjo](https://xlhomesolo.com/wifi-sukoharjo/) (Solo Baru, Grogol, Kartasura, Baki, Mojolaban, Sukoharjo Kota, Polokarto, Gatak, Nguter)
+  - [WiFi Kabupaten Karanganyar](https://xlhomesolo.com/wifi-karanganyar/) (Colomadu, Jaten, Tasikmadu, Gondangrejo, Karanganyar Kota, Palur)
+  - [WiFi Kabupaten Boyolali](https://xlhomesolo.com/wifi-boyolali/) (Ngemplak, Banyudono, Sawit, Boyolali Kota)
+  - [WiFi Kabupaten Klaten](https://xlhomesolo.com/wifi-klaten/) (Delanggu, Prambanan, Klaten Kota)
 
-Cakupan lengkap per kecamatan dan kelurahan: [Area Layanan XL SATU Solo Raya](https://xlhomesolo.com/area-layanan/) - 5 kota/kabupaten, 79 kecamatan, 102 kelurahan (dengan pencarian kelurahan).
+## Perbandingan Provider ISP Solo Raya (2026)
+- [XL Home vs EZnet Telkomsel Solo](https://xlhomesolo.com/xl-home-vs-eznet-solo/): Adu harga 150rb vs 185rb/229rb, kecepatan 10 Mbps vs 250 Mbps & FUP.
+- [XL Home vs Iconnet PLN Solo](https://xlhomesolo.com/xl-home-vs-iconnet-solo/): Perbandingan speed, stabilitas, dan respon teknisi Solo Raya.
+- [XL Home vs Biznet Home Solo](https://xlhomesolo.com/xl-home-vs-biznet-solo/): Adu biaya pasang awal (Gratis Rp 0 vs biaya awal Biznet) & ping gaming.
+- [XL Home vs IndiHome & MyRepublic Solo](https://xlhomesolo.com/xl-home-vs-indihome-myrepublic-solo/): Perbandingan lengkap 3 provider besar di Solo.
+- [Internet Rakyat vs XL Home](https://xlhomesolo.com/internet-rakyat-vs-xl-home/): Perbandingan program Internet Rakyat dan XL Home Fiber.
 
-- [WiFi Solo (Surakarta)](https://xlhomesolo.com/wifi-solo/): Pemasangan internet rumah fiber optic dan wireless di Kota Solo / Surakarta.
-- [WiFi Surakarta](https://xlhomesolo.com/wifi-surakarta/): Pemasangan internet rumah di Kota Surakarta — nama resmi Kota Solo, halaman khusus pencarian "wifi surakarta".
-- [WiFi Sukoharjo](https://xlhomesolo.com/wifi-sukoharjo/): Pemasangan internet rumah di Kabupaten Sukoharjo.
-- [WiFi Karanganyar](https://xlhomesolo.com/wifi-karanganyar/): Pemasangan internet rumah di Kabupaten Karanganyar.
-- [WiFi Klaten](https://xlhomesolo.com/wifi-klaten/): Pemasangan internet rumah di Kabupaten Klaten.
-- [WiFi Boyolali](https://xlhomesolo.com/wifi-boyolali/): Pemasangan internet rumah di Kabupaten Boyolali.
-
-## Panduan & Artikel
-
-- [Cara Daftar & Pasang WiFi XL Home di Solo Raya](https://xlhomesolo.com/cara-daftar-pasang-wifi-xl-home-solo/): Panduan lengkap syarat dan cara daftar lewat sales resmi WhatsApp, termasuk perbandingan Fiber vs FWA/Wireless 5G.
-- [5 Hal Wajib Dicek Sebelum Pasang WiFi Rumah](https://xlhomesolo.com/5-hal-wajib-dicek-sebelum-pasang-wifi-rumah/): Panduan umum sebelum daftar internet rumah apapun providernya — respons sales, penanganan gangguan, transparansi harga, izin pemasangan, dan pemahaman lokasi.
-- [Solusi Internet Daerah Belum Ada Fiber Optik](https://xlhomesolo.com/solusi-internet-daerah-belum-ada-fiber-optik/): Kenapa fiber optik belum masuk ke semua daerah, dan kenapa FWA (Fixed Wireless Access) jadi solusi tanpa perlu menunggu tarik kabel.
-- [Biaya Pasang WiFi Solo Raya](https://xlhomesolo.com/biaya-pasang-wifi-solo-raya/): Rincian lengkap harga semua paket fiber optic dan biaya instalasi.
-- [Panduan WiFi Kos & Kontrakan](https://xlhomesolo.com/panduan-wifi-kos-solo/): Tips memilih kecepatan WiFi dan cara patungan untuk anak kos di Solo Raya.
-- [Fiber vs Wireless](https://xlhomesolo.com/panduan-fiber-vs-wireless/): Perbandingan lengkap internet fiber optic dan wireless untuk membantu memilih jenis koneksi yang tepat.
-- [Kecepatan WiFi Ideal untuk Keluarga](https://xlhomesolo.com/kecepatan-wifi-ideal-keluarga/): Panduan memilih kecepatan WiFi berdasarkan jumlah anggota keluarga dan aktivitas rumah tangga.
-- [WiFi Lemot? Penyebab dan Cara Mengatasi](https://xlhomesolo.com/penyebab-wifi-lemot-cara-mengatasi/): Penyebab umum WiFi lemot di rumah dan langkah-langkah mengatasinya.
-- [Internet Rakyat vs XL Home](https://xlhomesolo.com/internet-rakyat-vs-xl-home/): Perbandingan lengkap antara program Internet Rakyat pemerintah dan layanan XL Home untuk area Solo Raya.
-- [WiFi Tanpa FUP: Unlimited XL SATU Dijelaskan](https://xlhomesolo.com/wifi-tanpa-fup-unlimited/): Penjelasan kebijakan FUP (Fair Usage Policy) pada paket Fiber dan Wireless XL SATU.
-- [Berapa Mbps untuk Berapa Orang? Kalkulator & Panduan](https://xlhomesolo.com/berapa-mbps-untuk-berapa-orang/): Kalkulator kebutuhan WiFi 20–600 Mbps berdasarkan jumlah orang dan aktivitas, plus tabel dan rekomendasi paket.
-- [250 Mbps untuk Berapa Orang? Panduan + Tabel Aktivitas](https://xlhomesolo.com/250-mbps-untuk-berapa-orang/): 250 Mbps untuk 4–6 pengguna aktif atau hingga 10 perangkat — hitungan streaming 4K, video call, gaming + paket XL SATU 250 Mbps.
-- [Tes Kecepatan Internet](https://xlhomesolo.com/tes-kecepatan/): ukur download, upload & ping ke server terdekat otomatis + vonis + rekomendasi paket.
-- [Paket WiFi Tahunan Bayar 10 Dapat 12](https://xlhomesolo.com/paket-wifi-tahunan-bayar-10-dapat-12/): Paket tahunan hemat 2 bulan (Smart 50 Mbps, Family 100 Mbps, Superuser 150 Mbps) dengan bonus Speed Booster dan kuota HP se-keluarga.
-
-## Informasi Tambahan
-
-Pendaftaran dan konsultasi paket dapat dilakukan setiap hari melalui WhatsApp di nomor +62 877-7899-9141. Proses instalasi umumnya memakan waktu 3-7 hari kerja setelah survei lokasi.
+## Panduan Utama & Tools Interaktif
+- [XL Home Itu Apa? Pengertian & Beda dengan XL SATU](https://xlhomesolo.com/perubahan-resmi-xl-home/)
+- [Apakah XL Home Ada FUP? (Fiber 0% FUP vs FWA 1 TB)](https://xlhomesolo.com/wifi-tanpa-fup-unlimited/)
+- [250 Mbps Apakah Cepat & Untuk Berapa Orang?](https://xlhomesolo.com/250-mbps-untuk-berapa-orang/)
+- [Biaya Pasang WiFi Solo Raya 2026](https://xlhomesolo.com/biaya-pasang-wifi-solo-raya/)
+- [Cara Daftar & Pasang WiFi XL Home Solo](https://xlhomesolo.com/cara-daftar-pasang-wifi-xl-home-solo/)
+- [Panduan WiFi Kos & Kontrakan Solo (UNS/UMS)](https://xlhomesolo.com/panduan-wifi-kos-solo/)
+- [Tes Kecepatan Internet](https://xlhomesolo.com/tes-kecepatan/)
+- [Sitemap Lengkap (322+ Halaman)](https://xlhomesolo.com/sitemap.xml)
