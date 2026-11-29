@@ -6,6 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { MapPin, CheckCircle2, Award, Zap } from "lucide-react";
 import Image from "next/image";
 import { ADS_ID, WA_DAFTAR, WA_INFO, waLink } from "@/lib/site";
+import { trackMetaEvent } from "@/lib/meta-capi";
 
 const SLIDES = [
   {
@@ -161,14 +162,11 @@ export function HeroSlider({ waText = WA_OPEN_DEFAULT }: { waText?: string }) {
                   });
                   gtagFn("event", "conversion", { send_to: `${ADS_ID}/uoD7CPXb27ADEN7y1b8D` });
                 }
-                if (typeof (window as unknown as { fbq?: unknown }).fbq === "function") {
-                  const fbq = (window as unknown as { fbq: (...a: unknown[]) => void }).fbq;
-                  // Klik banner WA hanya dihitung Contact; Lead khusus submit form yang masuk ke Database Lead
-                  fbq("track", "Contact", {
-                    content_name: "Hero Banner Slide " + (i + 1),
-                    content_category: "hero_banner",
-                  });
-                }
+                // Klik banner WA hanya dihitung Contact; Lead khusus submit form yang masuk ke Database Lead
+                trackMetaEvent("Contact", {
+                  content_name: "Hero Banner Slide " + (i + 1),
+                  content_category: "hero_banner",
+                });
                 let targetUrl = waText || WA_OPEN_DEFAULT;
                 try {
                   const storedUtm = sessionStorage.getItem("xlsr_utm");

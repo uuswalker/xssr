@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { trackMetaEvent } from "@/lib/meta-capi";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   MapPin,
@@ -540,15 +541,20 @@ export default function FormulirRegistrasi() {
       const g = (window as unknown as { gtag: (...a: unknown[]) => void }).gtag;
       g("event", "conversion", { send_to: `${ADS_ID}/uoD7CPXb27ADEN7y1b8D` });
     }
-    if (typeof (window as unknown as { fbq?: unknown }).fbq === "function") {
-      const fbq = (window as unknown as { fbq: (...a: unknown[]) => void }).fbq;
-      fbq("track", "Lead", {
+    trackMetaEvent(
+      "Lead",
+      {
         content_name: paketPilihan || "Formulir Registrasi Home",
         content_category: "homepage_inline_form",
         value: 229000,
         currency: "IDR",
-      });
-    }
+      },
+      {
+        phone: w || undefined,
+        first_name: nm || undefined,
+        city: kotaKirim || undefined,
+      }
+    );
 
     let utmSuffix = "";
     try {

@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { ADS_ID } from "@/lib/site";
+import { trackMetaEvent } from "@/lib/meta-capi";
 
 // Port 1:1 perilaku xssr: tracking klik WA Sales (GA4 + Ads conversion + PostHog) + anti-copy gambar + UTM tracking
 const SUPPORT_WA_NUMBERS = ["628170010820", "08170010820"];
@@ -77,14 +78,11 @@ export default function Trackers() {
         gtag("event", "conversion", { send_to: `${ADS_ID}/uoD7CPXb27ADEN7y1b8D` });
       }
 
-      if (typeof (window as unknown as { fbq?: unknown }).fbq === "function") {
-        const fbq = (window as unknown as { fbq: (...a: unknown[]) => void }).fbq;
-        // Klik link WA langsung hanya dihitung Contact; Lead khusus submit form yang masuk ke Database Lead
-        fbq("track", "Contact", {
-          content_name: linkText,
-          content_category: "whatsapp",
-        });
-      }
+      // Klik link WA langsung hanya dihitung Contact; Lead khusus submit form yang masuk ke Database Lead
+      trackMetaEvent("Contact", {
+        content_name: linkText,
+        content_category: "whatsapp",
+      });
 
       const posthog = (window as unknown as { posthog?: { capture: (ev: string, p?: Record<string, unknown>) => void } }).posthog;
       if (posthog && typeof posthog.capture === "function") {

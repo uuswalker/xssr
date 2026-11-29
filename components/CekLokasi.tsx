@@ -19,6 +19,7 @@ import {
   type CoverageResult,
 } from "@/lib/coverage";
 import { ADS_ID } from "@/lib/site";
+import { trackMetaEvent } from "@/lib/meta-capi";
 import {
   LS_KOTA,
   LS_LEAD,
@@ -1083,16 +1084,17 @@ export default function CekLokasi() {
         jarak_m: coverage?.jarakM || -1,
         page_path: window.location.pathname,
       });
-      if (typeof (window as unknown as { fbq?: unknown }).fbq === "function") {
-        const fbq = (window as unknown as { fbq: (...a: unknown[]) => void }).fbq;
-        fbq("track", "Contact");
-        fbq("track", "Lead", {
+      trackMetaEvent("Contact", { content_name: "Request Pasang Baru", content_category: "request_pasang_baru_unserved" }, { phone: w, first_name: nm, city: kotaKirim });
+      trackMetaEvent(
+        "Lead",
+        {
           content_name: "Request Pasang Baru",
           content_category: "request_pasang_baru_unserved",
           value: 185000,
           currency: "IDR",
-        });
-      }
+        },
+        { phone: w, first_name: nm, city: kotaKirim }
+      );
       let utmSuffix = "";
       try {
         const u = sessionStorage.getItem("xlsr_utm");
@@ -1160,16 +1162,17 @@ export default function CekLokasi() {
       const g = (window as unknown as { gtag: (...a: unknown[]) => void }).gtag;
       g("event", "conversion", { send_to: `${ADS_ID}/uoD7CPXb27ADEN7y1b8D` });
     }
-    if (typeof (window as unknown as { fbq?: unknown }).fbq === "function") {
-      const fbq = (window as unknown as { fbq: (...a: unknown[]) => void }).fbq;
-      fbq("track", "Contact");
-      fbq("track", "Lead", {
+    trackMetaEvent("Contact", { content_name: paketPilihan || "Form Cek Lokasi", content_category: "location_check_modal" }, { phone: w, first_name: nm, city: kotaKirim });
+    trackMetaEvent(
+      "Lead",
+      {
         content_name: paketPilihan || "Form Cek Lokasi",
         content_category: "location_check_modal",
         value: paketPilihan && (paketPilihan.includes("250") || paketPilihan.includes("300")) ? 229000 : 185000,
         currency: "IDR",
-      });
-    }
+      },
+      { phone: w, first_name: nm, city: kotaKirim }
+    );
     let utmSuffix = "";
     try {
       const u = sessionStorage.getItem("xlsr_utm");
