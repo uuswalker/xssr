@@ -1,6 +1,6 @@
 import type { Artikel } from "./artikel";
 
-interface PerumahanOwsSpec {
+export interface PerumahanOwsSpec {
   slug: string;
   nama: string; // e.g. "Perumahan Tegal Asri"
   namaPendek: string; // e.g. "Tegal Asri"
@@ -895,7 +895,7 @@ const PERUMAHAN_OWS_PRIORITAS_1: PerumahanOwsSpec[] = [
   },
 ];
 
-function buildArticle(p: PerumahanOwsSpec): Artikel {
+export function buildPerumahanArticle(p: PerumahanOwsSpec): Artikel {
   const waBase = "https://wa.me/6287778999141?text=";
   const waCek = waBase + encodeURIComponent(`Halo Sales Resmi XL Home Solo, saya warga ${p.nama} (${p.kelurahan}, ${p.kecamatan}) mau cek tiang fiber FTTH & promo pasang baru`);
   const wa20 = waBase + encodeURIComponent(`Halo Sales XL Home, saya warga ${p.namaPendek} ${p.kelurahan} mau pasang Paket Starter 20 Mbps (Rp 185.000/bln)`);
@@ -1133,7 +1133,7 @@ function buildArticle(p: PerumahanOwsSpec): Artikel {
 export function registerPerumahanOwsArticles(target: Record<string, Artikel>): void {
   for (const spec of PERUMAHAN_OWS_PRIORITAS_1) {
     if (!target[spec.slug]) {
-      target[spec.slug] = buildArticle(spec);
+      target[spec.slug] = buildPerumahanArticle(spec);
     }
   }
 }
