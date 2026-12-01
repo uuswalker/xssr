@@ -1,5 +1,7 @@
 "use client";
 
+const META_PIXEL_ID = "1440911638104275";
+
 export interface MetaCapiUserData {
   phone?: string;
   first_name?: string;
@@ -32,10 +34,26 @@ export function trackMetaEvent(
   if (typeof window === "undefined") return;
   const eventId = generateEventId(eventName);
 
-  // 1. Browser Pixel with eventID for deduplication
+  // 1. Browser Pixel with Manual Advanced Matching + eventID for deduplication
   try {
     const fbq = (window as unknown as { fbq?: (...args: unknown[]) => void }).fbq;
     if (typeof fbq === "function") {
+      if (userData && (userData.phone || userData.first_name || userData.city)) {
+        const advMatch: Record<string, string> = { country: "id" };
+        if (userData.phone) {
+          const digits = userData.phone.replace(/\D/g, "").replace(/^0/, "62");
+          if (digits) advMatch.ph = digits;
+        }
+        if (userData.first_name) {
+          const fn = userData.first_name.trim().toLowerCase();
+          if (fn) advMatch.fn = fn;
+        }
+        if (userData.city) {
+          const ct = userData.city.trim().toLowerCase();
+          if (ct) advMatch.ct = ct;
+        }
+        fbq("init", META_PIXEL_ID, advMatch);
+      }
       fbq("track", eventName, customData || {}, { eventID: eventId });
     }
   } catch {
