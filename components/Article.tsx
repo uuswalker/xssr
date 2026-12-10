@@ -4,6 +4,7 @@ import WaFloat from "@/components/WaFloat";
 import ArticleHero from "@/components/ArticleHero";
 import ScrollReveal from "@/components/animations/ScrollReveal";
 import SiloSoloHub from "@/components/SiloSoloHub";
+import AreaNotice from "@/components/AreaNotice";
 import ArtikelTerkait from "@/components/ArtikelTerkait";
 import type { Artikel } from "@/lib/artikel";
 import { PAGE_CSS } from "@/lib/page-css";
@@ -19,6 +20,7 @@ export default function Article({ data }: { data: Artikel }) {
           <style dangerouslySetInnerHTML={{ __html: css }} />
         )}
         {data.hero && <ArticleHero hero={data.hero} />}
+        <AreaNotice />
         <ScrollReveal>
           <article
             className="article-body"
