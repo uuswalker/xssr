@@ -33,7 +33,7 @@ export default function AreaNotice() {
         <MapPin size={20} aria-hidden="true" style={{ flexShrink: 0, marginTop: 2 }} />
         <p style={{ margin: 0 }}>
           <strong>Layanan kami khusus wilayah Solo Raya:</strong> Kota Solo (Surakarta),
-          Sukoharjo, Karanganyar, Klaten, Boyolali, Sragen &amp; Wonogiri. Untuk alamat di
+          Sukoharjo, Karanganyar, Klaten &amp; Boyolali. Untuk alamat di
           luar wilayah ini, silakan hubungi gerai atau layanan resmi XL Home di kota Anda.
         </p>
       </div>

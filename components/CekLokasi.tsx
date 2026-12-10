@@ -134,7 +134,7 @@ const FEATURED_FIBER: VisualCardItem[] = [
 ];
 
 export const SOLO_RAYA_CITIES = new Set([
-  "solo", "surakarta", "sukoharjo", "karanganyar", "boyolali", "klaten", "sragen", "wonogiri",
+  "solo", "surakarta", "sukoharjo", "karanganyar", "boyolali", "klaten",
   "baki", "grogol", "kartasura", "colomadu", "palur"
 ]);
 
