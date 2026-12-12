@@ -70,6 +70,9 @@ export async function onRequestPost(context) {
 
     if (body.fbp) userData.fbp = String(body.fbp);
     if (body.fbc) userData.fbc = String(body.fbc);
+    if (typeof body.external_id === "string" && /^[a-z0-9-]{8,64}$/.test(body.external_id)) {
+      userData.external_id = [await sha256Hex(body.external_id)];
+    }
 
     const phoneNorm = normalizePhone(body.phone);
     if (phoneNorm) userData.ph = [await sha256Hex(phoneNorm)];
