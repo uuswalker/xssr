@@ -1084,17 +1084,9 @@ export default function CekLokasi() {
         jarak_m: coverage?.jarakM || -1,
         page_path: window.location.pathname,
       });
+      // Alamat di luar jangkauan: hanya Contact, bukan Lead, supaya iklan Meta
+      // tidak belajar mencari orang yang tidak bisa dipasang.
       trackMetaEvent("Contact", { content_name: "Request Pasang Baru", content_category: "request_pasang_baru_unserved" }, { phone: w, first_name: nm, city: kotaKirim });
-      trackMetaEvent(
-        "Lead",
-        {
-          content_name: "Request Pasang Baru",
-          content_category: "request_pasang_baru_unserved",
-          value: 185000,
-          currency: "IDR",
-        },
-        { phone: w, first_name: nm, city: kotaKirim }
-      );
       let utmSuffix = "";
       try {
         const u = sessionStorage.getItem("xlsr_utm");
