@@ -541,20 +541,32 @@ export default function FormulirRegistrasi() {
       const g = (window as unknown as { gtag: (...a: unknown[]) => void }).gtag;
       g("event", "conversion", { send_to: `${ADS_ID}/uoD7CPXb27ADEN7y1b8D` });
     }
-    trackMetaEvent(
-      "Lead",
-      {
-        content_name: paketPilihan || "Formulir Registrasi Home",
-        content_category: "homepage_inline_form",
-        value: 229000,
-        currency: "IDR",
-      },
-      {
-        phone: w || undefined,
-        first_name: nm || undefined,
-        city: kotaKirim || undefined,
-      }
-    );
+    // Lead hanya untuk alamat yang terlayani. Alamat di luar jangkauan
+    // dihitung Contact, supaya iklan Meta tidak belajar mencari orang
+    // yang tidak bisa dipasang.
+    const metaUser = {
+      phone: w || undefined,
+      first_name: nm || undefined,
+      city: kotaKirim || undefined,
+    };
+    if (isManual) {
+      trackMetaEvent(
+        "Contact",
+        { content_name: "Request Pasang Baru", content_category: "request_pasang_baru_unserved" },
+        metaUser
+      );
+    } else {
+      trackMetaEvent(
+        "Lead",
+        {
+          content_name: paketPilihan || "Formulir Registrasi Home",
+          content_category: "homepage_inline_form",
+          value: 229000,
+          currency: "IDR",
+        },
+        metaUser
+      );
+    }
 
     let utmSuffix = "";
     try {
