@@ -14,6 +14,30 @@ function readCookie(name: string): string | undefined {
   return match ? decodeURIComponent(match[1]) : undefined;
 }
 
+const VISITOR_COOKIE = "xl_vid";
+const VISITOR_ID_PATTERN = /^[a-z0-9-]{8,64}$/;
+
+/**
+ * Anonymous first-party visitor ID (no personal data). Sent to Meta as `external_id`
+ * on every Pixel + CAPI event so events can be matched even before a visitor fills a form.
+ * The same cookie is created by the inline Pixel snippet in app/layout.tsx.
+ */
+function getVisitorId(): string | undefined {
+  if (typeof document === "undefined") return undefined;
+  const existing = readCookie(VISITOR_COOKIE);
+  if (existing && VISITOR_ID_PATTERN.test(existing)) return existing;
+  try {
+    const id =
+      typeof crypto !== "undefined" && typeof crypto.randomUUID === "function"
+        ? crypto.randomUUID()
+        : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
+    document.cookie = `${VISITOR_COOKIE}=${id}; Max-Age=63072000; Path=/; SameSite=Lax; Secure`;
+    return id;
+  } catch {
+    return undefined;
+  }
+}
+
 function generateEventId(eventName: string): string {
   const rand =
     typeof crypto !== "undefined" && typeof crypto.randomUUID === "function"
@@ -33,6 +57,7 @@ export function trackMetaEvent(
 ): void {
   if (typeof window === "undefined") return;
   const eventId = generateEventId(eventName);
+  const visitorId = getVisitorId();
 
   // 1. Browser Pixel with Manual Advanced Matching + eventID for deduplication
   try {
@@ -40,6 +65,7 @@ export function trackMetaEvent(
     if (typeof fbq === "function") {
       if (userData && (userData.phone || userData.first_name || userData.city)) {
         const advMatch: Record<string, string> = { country: "id" };
+        if (visitorId) advMatch.external_id = visitorId;
         if (userData.phone) {
           const digits = userData.phone.replace(/\D/g, "").replace(/^0/, "62");
           if (digits) advMatch.ph = digits;
@@ -68,6 +94,7 @@ export function trackMetaEvent(
       event_source_url: window.location.href,
       fbp: readCookie("_fbp"),
       fbc: readCookie("_fbc"),
+      external_id: visitorId,
       custom_data: customData || undefined,
       phone: userData?.phone || undefined,
       first_name: userData?.first_name || undefined,
