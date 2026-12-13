@@ -50,6 +50,7 @@ function onOpen() {
     .addItem("📊 Buka / Perbarui Dashboard Rekap", "menuUpdateDashboard")
     .addItem("🎨 Format Sheet Lead & Status", "applyFormatting")
     .addItem("🔄 Reformat Semua Baris Data", "reformatAll")
+    .addItem("📍 Rapikan Kolom Kota (Wilayah)", "normalisasiKotaSemua")
     .addToUi();
 }
 
@@ -978,7 +979,7 @@ function doPost(e) {
 
     const ss = SpreadsheetApp.getActiveSpreadsheet();
     const ws = ss.getSheetByName(SHEET_NAME);
-    const kota = data.kotaTerdeteksi || data.kota || "";
+    const kota = _deteksiWilayah(data.kotaTerdeteksi || data.kota || "", data.alamat || "", data.latitude, data.longitude);
     let hpId = data.homepassId || "";
     let jarakFiber = (data.jarakFiberM !== "" && data.jarakFiberM != null) ? data.jarakFiberM : "";
     const cov = data.coverage || "";
@@ -1120,4 +1121,179 @@ function reformatAll() {
   createOrUpdateDashboardSummary(ss);
   SpreadsheetApp.flush();
   SpreadsheetApp.getUi().alert("✅ Semua baris & Dashboard Rekap sudah direformat!");
+}
+
+
+// ──── META CRM CONVERSIONS API (100% GRATIS — REAL-TIME ON STATUS EDIT) ────
+// Cara aktifkan 1x:
+// 1. Di Project Settings > Script Properties, tambahkan: META_CAPI_ACCESS_TOKEN = <token Meta CAPI>
+// 2. Jalankan fungsi setupMetaCrmTrigger() 1x dari editor ini.
+// Setiap kali kolom Status (kolom K) diubah ke "Terpasang"/"Closing" -> kirim event Purchase ke Meta CAPI!
+
+const META_CRM_PIXEL_ID = "1440911638104275";
+
+function _sha256Hex(str) {
+  const norm = String(str || "").trim().toLowerCase();
+  if (!norm) return "";
+  const raw = Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, norm, Utilities.Charset.UTF_8);
+  return raw.map(function(b) { return ("0" + (b & 0xff).toString(16)).slice(-2); }).join("");
+}
+
+function _normPhoneId(raw) {
+  let d = String(raw || "").replace(/\D/g, "");
+  if (!d) return "";
+  if (d.startsWith("0")) d = "62" + d.slice(1);
+  else if (d.startsWith("8")) d = "62" + d;
+  return d;
+}
+
+function onMetaCrmStatusEdit(e) {
+  try {
+    if (!e || !e.range) return;
+    const sheet = e.range.getSheet();
+    if (sheet.getName() !== SHEET_NAME) return;
+    const row = e.range.getRow();
+    const col = e.range.getColumn();
+    if (row < DATA_START || col !== 11) return; // Kolom K = Status (data mulai DATA_START)
+
+    const statusRaw = String(e.value || "").trim();
+    const status = statusRaw.toLowerCase();
+    let eventName = null;
+    // Cocokkan PERSIS dengan pilihan dropdown kolom K (bukan potongan kata),
+    // supaya status seperti "Tidak aktif" / "Belum selesai" tidak terkirim sebagai Purchase.
+    const PURCHASE_STATUS = ["Pasang", "Closing", "Selesai"];
+    const QUALIFIED_STATUS = ["Deal"];
+    if (PURCHASE_STATUS.indexOf(statusRaw) !== -1) eventName = "Purchase";
+    else if (QUALIFIED_STATUS.indexOf(statusRaw) !== -1) eventName = "QualifiedLead";
+    if (!eventName) return;
+
+    // Kirim tiap jenis event maksimal 1x per baris (Pasang -> Selesai tidak dihitung 2 pembelian).
+    const sentKey = "capi_sent_" + eventName + "_row" + row + "_" + String(sheet.getRange(row, 1).getValue());
+    const props = PropertiesService.getScriptProperties();
+    if (props.getProperty(sentKey)) return;
+
+    const token = PropertiesService.getScriptProperties().getProperty("META_CAPI_ACCESS_TOKEN");
+    if (!token) {
+      Logger.log("⚠️ META_CAPI_ACCESS_TOKEN belum diisi di Script Properties.");
+      return;
+    }
+
+    const rowVals = sheet.getRange(row, 1, 1, 11).getValues()[0];
+    const nama = String(rowVals[1] || "").trim();
+    const wa = _normPhoneId(rowVals[2]);
+    const kota = String(rowVals[6] || "solo").trim();
+
+    const userData = { country: [_sha256Hex("id")] };
+    if (wa) userData.ph = [_sha256Hex(wa)];
+    if (nama) userData.fn = [_sha256Hex(nama.split(" ")[0])];
+    if (kota) userData.ct = [_sha256Hex(kota)];
+
+    const payload = {
+      data: [{
+        event_name: eventName,
+        event_time: Math.floor(Date.now() / 1000),
+        event_id: "crm_row" + row + "_" + eventName.toLowerCase(),
+        action_source: "system_generated",
+        custom_data: {
+          currency: "IDR",
+          value: eventName === "Purchase" ? 229000 : 50000,
+          lead_event_source: "Google Sheets CRM xlhomesolo.com",
+          status: status
+        },
+        user_data: userData
+      }]
+    };
+
+    const res = UrlFetchApp.fetch(
+      "https://graph.facebook.com/v21.0/" + META_CRM_PIXEL_ID + "/events?access_token=" + encodeURIComponent(token),
+      { method: "post", contentType: "application/json", payload: JSON.stringify(payload), muteHttpExceptions: true }
+    );
+    Logger.log("Meta CRM CAPI (" + eventName + ", row " + row + "): " + res.getResponseCode() + " " + res.getContentText());
+    const code = res.getResponseCode();
+    if (code >= 200 && code < 300) props.setProperty(sentKey, new Date().toISOString());
+  } catch (err) {
+    Logger.log("Meta CRM CAPI Error: " + err);
+  }
+}
+
+function setupMetaCrmTrigger() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  ScriptApp.getProjectTriggers().forEach(function(t) {
+    if (t.getHandlerFunction() === "onMetaCrmStatusEdit") ScriptApp.deleteTrigger(t);
+  });
+  ScriptApp.newTrigger("onMetaCrmStatusEdit").forSpreadsheet(ss).onEdit().create();
+  Logger.log("✅ Trigger onMetaCrmStatusEdit berhasil dipasang!");
+}
+
+// ── v6.3: DETEKSI & NORMALISASI WILAYAH SOLO RAYA ──────────────
+// Menentukan kabupaten/kota dari kolom Kota, kata kunci alamat, lalu koordinat.
+// Hasil: "Solo" | "Sukoharjo" | "Karanganyar" | "Klaten" | "Boyolali" | "Sragen" | "Wonogiri"
+// | "Luar Area" | nilai Kota asli (jika di luar Solo Raya) | "" (tidak diketahui).
+const WILAYAH_KEYWORDS = [
+  ["Sukoharjo",   ["solo baru", "solobaru", "sukoharjo", "kartasura", "kartosuro", "grogol", "baki", "mojolaban", "cemani", "gatak", "makamhaji", "makam haji", "pabelan", "gentan", "telukan", "tengklik", "polokarto", "bendosari", "nguter", "tawangsari", "singopuran", "langenharjo", "madegondo"]],
+  ["Karanganyar", ["karanganyar", "colomadu", "gawanan", "paulan", "palur", "jaten", "gondangrejo", "tasikmadu", "kebakkramat", "tegal gede", "tegalgede", "klodran", "tawangmangu", "matesih", "malangjiwan", "blulukan"]],
+  ["Klaten",      ["klaten", "delanggu", "prambanan", "ceper", "jogonalan", "pedan", "cawas", "wedi"]],
+  ["Boyolali",    ["boyolali", "ngemplak", "donohudan", "banyudono", "sawit", "teras", "simo", "sambi", "nogosari", "andong"]],
+  ["Sragen",      ["sragen", "gemolong", "kalijambe", "masaran", "sumberlawang", "plupuh"]],
+  ["Wonogiri",    ["wonogiri"]],
+  ["Solo",        ["surakarta", "solo", "banjarsari", "jebres", "laweyan", "serengan", "pasar kliwon", "mangkubumen", "moewardi", "manahan", "joyosuran", "kadipiro", "mojosongo", "purwosari", "kerten", "tipes", "gilingan", "nusukan"]],
+];
+const WILAYAH_CENTROID = {
+  "Solo": [-7.5660, 110.8200], "Sukoharjo": [-7.6800, 110.8400], "Karanganyar": [-7.6000, 111.0000],
+  "Klaten": [-7.7050, 110.6050], "Boyolali": [-7.5300, 110.6000], "Sragen": [-7.4300, 111.0200], "Wonogiri": [-7.8150, 110.9250],
+};
+
+function _deteksiWilayah(kota, alamat, lat, lng) {
+  const raw = String(kota || "").trim();
+  const cari = (teks) => {
+    const t = " " + String(teks || "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ") + " ";
+    for (const [nama, kws] of WILAYAH_KEYWORDS) {
+      for (const kw of kws) {
+        if (t.indexOf(" " + kw + " ") >= 0) return nama;
+      }
+    }
+    return "";
+  };
+  const dariKota = cari(raw);
+  if (dariKota) return dariKota;
+  if (raw && !/area layanan|lokasi/i.test(raw)) return raw; // kota di luar Solo Raya, simpan apa adanya
+
+  const dariAlamat = cari(alamat);
+  if (dariAlamat) return dariAlamat;
+
+  const la = Number(lat), lo = Number(lng);
+  const adaKoordinat = String(lat ?? "").trim() !== "" && String(lng ?? "").trim() !== "" && !isNaN(la) && !isNaN(lo) && la !== 0 && lo !== 0;
+  if (adaKoordinat) {
+    if (la < -7.95 || la > -7.25 || lo < 110.35 || lo > 111.25) return "Luar Area";
+    let best = "", bestD = Infinity;
+    Object.keys(WILAYAH_CENTROID).forEach((nama) => {
+      const [cla, clo] = WILAYAH_CENTROID[nama];
+      const d = Math.pow(la - cla, 2) + Math.pow(lo - clo, 2);
+      if (d < bestD) { bestD = d; best = nama; }
+    });
+    return best;
+  }
+  return "";
+}
+
+// Menu: rapikan kolom Kota (G) untuk semua baris lama, lalu perbarui dashboard.
+function normalisasiKotaSemua() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ws = ss.getSheetByName(SHEET_NAME);
+  const lastRow = ws.getLastRow();
+  if (lastRow < DATA_START) return;
+  const n = lastRow - DATA_START + 1;
+  const vals = ws.getRange(DATA_START, 1, n, 7).getValues(); // A..G
+  let berubah = 0;
+  const out = vals.map((r) => {
+    const lama = String(r[6] || "").trim();
+    const baru = _deteksiWilayah(lama, r[5], r[3], r[4]);
+    if (baru !== lama) berubah++;
+    return [baru];
+  });
+  ws.getRange(DATA_START, 7, n, 1).setValues(out);
+  createOrUpdateDashboardSummary(ss);
+  SpreadsheetApp.flush();
+  try { SpreadsheetApp.getUi().alert("✅ Kolom Kota dirapikan: " + berubah + " baris diperbarui. Dashboard sudah diperbarui."); } catch (e) {}
+  return berubah;
 }
