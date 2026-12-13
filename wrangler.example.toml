@@ -1,0 +1,38 @@
+# Contoh konfigurasi Wrangler untuk Worker "coverage-api".
+#
+# Repo ini publik, jadi ID akun Cloudflare dan ID database D1 TIDAK disimpan di sini
+# (aturan "no D1 ID leak" di AGENTS.md).
+#
+# Cara pakai (hanya kalau deploy lewat Wrangler CLI):
+#   1. Salin file ini menjadi wrangler.toml  (wrangler.toml sudah masuk .gitignore)
+#        copy wrangler.example.toml wrangler.toml      (Windows)
+#        cp wrangler.example.toml wrangler.toml        (macOS/Linux)
+#   2. Isi account_id dan database_id dari dashboard Cloudflare:
+#        - account_id  : Workers & Pages > Overview (kolom kanan "Account ID")
+#        - database_id : Storage & Databases > D1 > pilih database > "Database ID"
+#   3. npx wrangler deploy
+#
+# Deploy lewat Cloudflare Web Editor (cara utama di scripts/CLOUDFLARE_WORKER_DEPLOY_GUIDE.md)
+# tidak membutuhkan file ini; binding D1 diatur di dashboard Worker.
+
+name = "coverage-api"
+main = "scripts/cloudflare_worker_optimized.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+account_id = "ISI_ACCOUNT_ID_CLOUDFLARE"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "coverage-jateng-db"
+database_id = "ISI_DATABASE_ID_COVERAGE_JATENG_DB"
+
+[[d1_databases]]
+binding = "DB_SOLO"
+database_name = "coverage-db"
+database_id = "ISI_DATABASE_ID_COVERAGE_DB"
+
+[[d1_databases]]
+binding = "DB_JATENG"
+database_name = "coverage-jateng-db"
+database_id = "ISI_DATABASE_ID_COVERAGE_JATENG_DB"

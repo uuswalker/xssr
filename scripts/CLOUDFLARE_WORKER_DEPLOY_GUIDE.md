@@ -49,6 +49,10 @@ Jika Anda ingin langsung mengupdate worker melalui browser tanpa CLI:
 
 Jika Anda memiliki akses terminal Wrangler di komputer:
 
+> `wrangler.toml` tidak lagi disimpan di repo (repo publik — ID akun & D1 tidak boleh bocor).
+> Salin `wrangler.example.toml` menjadi `wrangler.toml` lalu isi ID-nya dari dashboard Cloudflare.
+> File `wrangler.toml` lokal Anda otomatis diabaikan Git.
+
 ```bash
 cd C:\Users\uuswalker\.gemini\antigravity\scratch\xssr
 npx wrangler deploy scripts/cloudflare_worker_optimized.js --name coverage-api
