@@ -640,15 +640,15 @@ ARTIKEL["kecepatan-wifi-ideal-keluarga"] = {
 
   slug: "kecepatan-wifi-ideal-keluarga",
 
-  title: "Berapa Kecepatan WiFi Ideal untuk Keluarga? [Tabel Mbps 2026]",
+  title: "WiFi 100 & 400 Mbps untuk Berapa Orang? Tabel Keluarga 2026",
 
-  description: "Berapa kecepatan WiFi ideal untuk keluarga di rumah? Simak tabel Mbps akurat 2–6+ orang & device: 20–50 Mbps vs 100–250 Mbps untuk streaming 4K & WFH bebas lemot!",
+  description: "Keluarga 1–2 orang cukup 20–50 Mbps, 3–4 orang 100–250 Mbps, 5–7 orang 250–400 Mbps. Cek tabel lengkap per jumlah orang & perangkat, plus paket fiber tanpa FUP.",
 
   keywords: "kecepatan wifi ideal keluarga, berapa mbps untuk keluarga, wifi keluarga 4 orang, berapa mbps wifi untuk 5 orang, kecepatan internet rumah tangga solo, paket wifi keluarga solo raya, wifi tanpa fup solo, rekomendasi wifi solo 2026".split(/,\s*/),
 
-  ogTitle: "Berapa Kecepatan WiFi Ideal untuk Keluarga? [Tabel Mbps 2026]",
+  ogTitle: "WiFi 100 & 400 Mbps untuk Berapa Orang? Tabel Keluarga 2026",
 
-  ogDescription: "Panduan kecepatan WiFi ideal keluarga di Solo Raya: paket 20, 100, hingga 250 Mbps mulai 185rb/bulan bebas FUP. Rekomendasi pas untuk streaming, WFH, & gaming sekeluarga.",
+  ogDescription: "Tabel kebutuhan WiFi keluarga 1–7 orang: 20–50 Mbps, 100–250 Mbps, sampai 400 Mbps. Paket fiber XL Home tanpa FUP di Solo Raya mulai 185rb/bulan.",
 
   ogImage: "/images/banner-xlsatu-jadi-xlhome.jpg",
 
@@ -779,10 +779,10 @@ ARTIKEL["kecepatan-wifi-ideal-keluarga"] = {
 
 ARTIKEL["internet-rakyat-vs-xl-home"] = {
   slug: "internet-rakyat-vs-xl-home",
-  title: "Internet Rakyat Solo vs XL Home 2026: Tarif, Area & Perbandingan Fiber",
-  description: "Perbandingan lengkap Internet Rakyat vs XL Home di Solo Raya 2026: tarif 100rb vs 185rb, jangkauan area Banjarsari, Laweyan hingga Sukoharjo, FUP, dan kelebihan fiber optik murni.",
+  title: "Internet Rakyat Solo 2026: Tarif, Area & Bandingkan XL Home",
+  description: "Info Internet Rakyat (WiFi Rakyat) di Solo: tarif 100rb, area Banjarsari, Laweyan sampai Sukoharjo, FUP, dan bedanya dengan XL Home fiber tanpa FUP 185rb.",
   keywords: "internet rakyat solo, internet rakyat, internet rakyat vs xl home, paket internet rakyat solo, biaya pasang internet rakyat solo, alternatif internet rakyat solo, pasang wifi murah solo raya".split(/,\s*/),
-  ogTitle: "Internet Rakyat Solo vs XL Home 2026: Tabel Perbandingan & Info Area",
+  ogTitle: "Internet Rakyat Solo 2026: Tarif, Area & Bandingkan XL Home",
   ogDescription: "Bagusan mana Internet Rakyat atau XL Home? Bandingkan tarif 100rb vs 185rb, batas kuota FUP, kestabilan nirkabel vs fiber optik, dan ketersediaan area di Solo Raya.",
   ogImage: "/images/banner-xlsatu-jadi-xlhome.jpg",
   schemas: [
@@ -1339,13 +1339,13 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
   slug: "xl-home-vs-indihome-myrepublic-solo",
 
-  title: "XL Home vs IndiHome, Biznet & MyRepublic Solo [2026]",
+  title: "XL Home vs MyRepublic, IndiHome & Biznet Solo: Bagus Mana?",
 
-  description: "Perbandingan jujur provider WiFi Solo Raya 2026: beda kuota FUP, kecepatan simetris, dan biaya pasang. Temukan pilihan terbaik keluarga Anda!",
+  description: "Lebih bagus WiFi XL atau MyRepublic? Bandingkan XL Home, MyRepublic, IndiHome & Biznet di Solo Raya 2026: FUP, kecepatan, biaya pasang dan biaya modem.",
 
   keywords: ["xl home vs indihome solo", "biznet vs xl satu fiber", "xl satu vs myrepublic solo", "wifi tanpa fup solo", "perbandingan provider wifi solo", "wifi terbaik solo raya 2026", "biaya pasang biznet solo", "fup indihome solo"],
 
-  ogTitle: "XL Home vs IndiHome, Biznet & MyRepublic Solo 2026: Mana Terbaik?",
+  ogTitle: "XL Home vs MyRepublic, IndiHome & Biznet Solo 2026: Bagus Mana?",
 
   ogDescription: "Bandingkan jujur XL Home, IndiHome, Biznet & MyRepublic di Solo Raya 2026. Bongkar aturan FUP, biaya beli modem, dan jebakan harga promo.",
 
@@ -2652,13 +2652,13 @@ ARTIKEL["perubahan-resmi-xl-home"] = {
 
   slug: "perubahan-resmi-xl-home",
 
-  title: "XL Home Itu Apa? Pengertian, Beda dengan XL SATU & Harga 2026",
+  title: "XL Home Adalah Apa? Arti, Logo Baru & Bedanya dengan XL SATU",
 
-  description: "XL Home adalah layanan internet rumah 100% Fiber Optik tanpa FUP (nama baru resmi XL SATU). Cek perbedaan, harga mulai 185rb/bln & cara daftar resmi 2026!",
+  description: "XL Home adalah nama baru resmi XL SATU: internet rumah 100% fiber optik tanpa FUP dari XL. Lihat artinya, logo terbaru, bedanya dengan XL SATU & harga mulai 185rb.",
 
   keywords: ["xl satu jadi xl home","xl satu berganti nama","xl home solo raya","xl home adalah","rebranding xl satu xl home"],
 
-  ogTitle: "XL SATU Resmi Jadi XL Home: Promo Tetap Murah Mulai 185rb",
+  ogTitle: "XL Home Adalah Apa? Arti, Logo Baru & Bedanya dengan XL SATU",
 
   ogDescription: "XL SATU resmi jadi XL Home! Paket tetap murah mulai 185rb/bln, 100% Fiber Unlimited Tanpa FUP & Gratis Pasang. Daftar resmi Solo Raya WA: 0877-7899-9141.",
 
@@ -4224,8 +4224,8 @@ ARTIKEL["trik-hemat-pasang-wifi-solo-raya"] = {
 
 ARTIKEL["panduan-warna-tiang-wifi-xl-home-jarak-kabel"] = {
   slug: "panduan-warna-tiang-wifi-xl-home-jarak-kabel",
-  title: "Warna Tiang WiFi XL Home & Batas Jarak Kabel ODP",
-  description: "Berapa meter batas maksimal tarikan kabel fiber ke rumah? Kenali warna tiang dan kode ODP XL Home agar instalasi teknisi disetujui tanpa kendala!",
+  title: "Tiang WiFi XL Home Warna Apa? Ciri Tiang, ODP & Jarak Kabel",
+  description: "Tiang WiFi XL Home berwarna biru muda, tosca atau silver. Kenali ciri tiang & kode ODP di depan rumah, beda dengan tiang listrik, dan batas jarak kabel fiber ke rumah.",
   keywords: [
     "warna tiang wifi xl satu",
     "warna tiang xl home",
