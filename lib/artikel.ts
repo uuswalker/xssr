@@ -5701,12 +5701,6 @@ ARTIKEL["wifi-tanpa-kabel-solo"] = {
         <td>Rp 650.000 (50 Mbps ≈ Rp 162.500/bln) & Rp 790.000 (100 Mbps ≈ Rp 197.500/bln) untuk 4 bulan</td>
         <td>Paling laris & hemat untuk rumah tangga mandiri serta ruko usaha</td>
       </tr>
-      <tr>
-        <td><strong>Paket Nirkabel Tahunan</strong></td>
-        <td>Hingga 100 Mbps Booster</td>
-        <td>Diskon besar 1 tahun penuh</td>
-        <td>Kontrakan tahunan, homestay, kantor proyek & tempat usaha</td>
-      </tr>
     </table>
 
     <h2>Wilayah Solo Raya yang Sangat Cocok Menggunakan WiFi Nirkabel</h2>
