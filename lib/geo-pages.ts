@@ -628,7 +628,7 @@ export function getGeoArticle(slug: string) {
         "url": `https://xlhomesolo.com/pasang-wifi-xl-home-${areaSlug}/`,
         "priceCurrency": "IDR",
         "price": "185000",
-        "priceValidUntil": "2026-12-31",
+        "priceValidUntil": "2027-12-31",
         "validFrom": "2026-01-01",
         "availability": "https://schema.org/InStock",
         "hasMerchantReturnPolicy": {

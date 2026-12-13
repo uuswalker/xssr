@@ -42,7 +42,7 @@ const PRODUCT_OFFER_JSONLD = {
     url: "https://xlhomesolo.com/",
     priceCurrency: "IDR",
     price: "185000",
-    priceValidUntil: "2026-12-31",
+    priceValidUntil: "2027-12-31",
     validFrom: "2026-01-01",
     availability: "https://schema.org/InStock",
     hasMerchantReturnPolicy: {
