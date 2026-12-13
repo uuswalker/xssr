@@ -407,8 +407,8 @@ ARTIKEL["cara-daftar-pasang-wifi-xl-home-solo"] = {
   <div class="step-box">
     <div class="step-num">3</div>
     <div>
-      <h4>Jadwal Survei & Instalasi</h4>
-      <p>Setelah paket dipilih dan area dikonfirmasi tersedia ODP fiber, tim teknisi akan datang sesuai jadwal yang Anda sepakati. Pemasangan tuntas dan internet langsung aktif di hari yang sama.</p>
+      <h4>Verifikasi KTP, Bayar, lalu Jadwal Instalasi</h4>
+      <p>Setelah paket dipilih dan area dikonfirmasi tersedia ODP fiber, data Anda diregistrasi dan diverifikasi KTP. Lalu bayar tagihan pertama lewat Virtual Account resmi XL atas nama Anda (bukan transfer ke rekening pribadi). Setelah itu tim teknisi dijadwalkan dan datang sesuai jadwal yang disepakati. Pemasangan tuntas dan internet langsung aktif di hari yang sama.</p>
     </div>
   </div>
 

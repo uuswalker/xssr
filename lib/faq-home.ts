@@ -56,7 +56,7 @@ export const FAQ_HOME: FaqItem[] = [
   },
   {
     q: "Bagaimana sistem pembayaran tagihan pertama XL Home?",
-    a: "Keamanan Anda adalah prioritas kami. Pembayaran tagihan pertama <strong>HANYA dilakukan setelah internet terpasang dan aktif di rumah Anda</strong> melalui Virtual Account (VA) resmi XL (BCA, Mandiri, BRI, BNI, GoPay, OVO, dll). <strong>Dilarang keras menitipkan uang tunai kepada teknisi di lapangan!</strong>",
+    a: "Alur resmi pasang baru: <strong>1) Registrasi via WhatsApp sales resmi → 2) Verifikasi KTP → 3) Bayar tagihan pertama → 4) Penjadwalan teknisi → 5) Pemasangan</strong>. Pembayaran tagihan pertama dilakukan setelah verifikasi KTP selesai dan sebelum teknisi dijadwalkan, <strong>HANYA melalui Virtual Account (VA) resmi XL atas nama Anda</strong> (BCA, Mandiri, BRI, BNI, GoPay, OVO, dll), bukan transfer ke rekening pribadi. <strong>Dilarang keras menitipkan uang tunai kepada teknisi di lapangan!</strong>",
   },
   {
     q: "Jika terjadi gangguan atau kendala teknis, lapor ke mana?",
