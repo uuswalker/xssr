@@ -56,6 +56,8 @@ export function trackMetaEvent(
   userData?: MetaCapiUserData
 ): void {
   if (typeof window === "undefined") return;
+  // Hanya domain produksi: cegah event uji dari localhost / preview pages.dev mengotori Pixel.
+  if (!/^(www\.)?xlhomesolo\.com$/.test(window.location.hostname)) return;
   const eventId = generateEventId(eventName);
   const visitorId = getVisitorId();
 

@@ -127,6 +127,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               dangerouslySetInnerHTML={{
                 __html: `
                   function _loadTrackers(){
+                    if(!/^(www\\.)?xlhomesolo\\.com$/.test(location.hostname))return;
                     if(window._trackersLoaded)return;
                     window._trackersLoaded=true;
                     var g=document.createElement('script');

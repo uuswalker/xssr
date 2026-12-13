@@ -56,6 +56,17 @@ export async function onRequestPost(context) {
       return new Response(JSON.stringify({ ok: false, error: "Invalid event" }), { status: 400, headers });
     }
 
+    // Hanya terima event dari halaman produksi (bukan localhost / preview *.pages.dev).
+    let sourceHost = "";
+    try {
+      sourceHost = new URL(String(body.event_source_url || "")).hostname;
+    } catch {
+      sourceHost = "";
+    }
+    if (!/^(www\.)?xlhomesolo\.com$/.test(sourceHost)) {
+      return new Response(JSON.stringify({ ok: true, skipped: "non-production host" }), { status: 200, headers });
+    }
+
     const pixelId = env?.META_PIXEL_ID || DEFAULT_PIXEL_ID;
     const clientIp =
       request.headers.get("CF-Connecting-IP") ||
