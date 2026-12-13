@@ -32,7 +32,7 @@ export const FAQ_HOME: FaqItem[] = [
   },
   {
     q: "Apa perbedaan paket Fiber Optic dan Wireless FWA XL Home?",
-    a: '<strong>Paket Fiber Optic (FTTH)</strong> menggunakan kabel kaca langsung ke rumah — pilihan paling stabil, cepat, dan simetris, ideal untuk rumah/kantor yang sudah terpasang tiang ODP. <strong>Paket Wireless (FWA)</strong> menggunakan modem plug-and-play nirkabel 4G/5G — solusi praktis untuk daerah yang belum ada jalur kabel fiber atau bagi penyewa rumah yang tidak diizinkan mengebor dinding. Baca <a href="https://xlhomesolo.com/panduan-fiber-vs-wireless/">panduan lengkap memilih fiber vs wireless</a>.',
+    a: '<strong>Paket Fiber Optic (FTTH)</strong> menggunakan kabel kaca langsung ke rumah — pilihan paling stabil, cepat, dan simetris, ideal untuk rumah/kantor yang sudah terpasang tiang ODP. <strong>Paket Wireless (FWA)</strong> menggunakan perangkat indoor + outdoor dualband yang dipasang teknisi — solusi praktis untuk daerah yang belum ada jalur kabel fiber atau bagi penyewa rumah yang tidak diizinkan mengebor dinding. Baca <a href="https://xlhomesolo.com/panduan-fiber-vs-wireless/">panduan lengkap memilih fiber vs wireless</a>.',
   },
   {
     q: "Apakah harga sudah termasuk modem router WiFi?",
