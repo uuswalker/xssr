@@ -11,7 +11,10 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/_next/", "/site.webmanifest", "/api/"],
+      // /_next/ (font, CSS, JS) dan /site.webmanifest JANGAN diblokir:
+      // Googlebot butuh file itu untuk merender halaman. Manifest sudah
+      // diberi X-Robots-Tag: noindex lewat public/_headers.
+      disallow: ["/api/"],
     },
     sitemap: `${SITE_DOMAIN}/sitemap.xml`,
   };

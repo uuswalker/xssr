@@ -27,6 +27,10 @@ const PRODUCT_OFFER_JSONLD = {
   "@context": "https://schema.org",
   "@type": "Product",
   name: "Paket Pasang WiFi Solo Murah Tanpa FUP",
+  image: [
+    "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.jpg",
+    "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
+  ],
   description:
     "Layanan resmi pasang WiFi internet rumah murah di Solo dengan kecepatan tinggi 100% fiber optic tanpa batas FUP.",
   brand: {
@@ -39,7 +43,40 @@ const PRODUCT_OFFER_JSONLD = {
     priceCurrency: "IDR",
     price: "185000",
     priceValidUntil: "2026-12-31",
+    validFrom: "2026-01-01",
     availability: "https://schema.org/InStock",
+    hasMerchantReturnPolicy: {
+      "@type": "MerchantReturnPolicy",
+      applicableCountry: "ID",
+      returnPolicyCategory: "https://schema.org/MerchantReturnNotPermitted",
+    },
+    shippingDetails: {
+      "@type": "OfferShippingDetails",
+      shippingRate: {
+        "@type": "MonetaryAmount",
+        value: 0,
+        currency: "IDR",
+      },
+      shippingDestination: {
+        "@type": "DefinedRegion",
+        addressCountry: "ID",
+      },
+      deliveryTime: {
+        "@type": "ShippingDeliveryTime",
+        handlingTime: {
+          "@type": "QuantitativeValue",
+          minValue: 0,
+          maxValue: 1,
+          unitCode: "DAY",
+        },
+        transitTime: {
+          "@type": "QuantitativeValue",
+          minValue: 1,
+          maxValue: 2,
+          unitCode: "DAY",
+        },
+      },
+    },
     seller: {
       "@type": "Organization",
       name: "XL Home Solo Raya Official Sales",
