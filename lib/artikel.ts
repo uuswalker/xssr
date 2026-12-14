@@ -5656,7 +5656,7 @@ ARTIKEL["wifi-tanpa-kabel-solo"] = {
     </div>
 
     <h2>Apa Itu WiFi Rumah Tanpa Kabel (FWA) & Cara Kerjanya?</h2>
-    <p>Berbeda dengan modem saku (MiFi) kecil yang baterainya cepat panas dan jangkauannya terbatas, WiFi rumah tanpa kabel XL Home memakai 2 perangkat <em>CPE (Customer Premises Equipment)</em>: unit outdoor berdaya tangkap sinyal tinggi yang terhubung ke menara BTS broadband XL terdekat, dan unit indoor yang mendistribusikan sinyal WiFi dual-band yang kuat ke seluruh sudut ruangan rumah Anda.</p>
+    <p>Berbeda dengan modem saku (MiFi) kecil yang baterainya cepat panas dan jangkauannya terbatas, WiFi rumah tanpa kabel XL Home memakai 2 perangkat <em>CPE (Customer Premises Equipment)</em>: unit outdoor berdaya tangkap sinyal tinggi yang terhubung ke menara BTS 5G XL terdekat, dan unit indoor yang mendistribusikan sinyal WiFi dual-band yang kuat ke seluruh sudut ruangan rumah Anda.</p>
 
     <h2>Kelebihan Utama Memilih WiFi Rumah Tanpa Kabel di Solo Raya</h2>
     <div class="compare-grid">
