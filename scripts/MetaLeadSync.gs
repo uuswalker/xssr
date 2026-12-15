@@ -5,7 +5,9 @@
 //  - Mengambil prospek baru dari formulir Meta lewat Graph API.
 //  - Melewati nomor WhatsApp yang sudah ada di kolom C.
 //  - Status Follow Up = "Baru", Sumber Lead = "Formulir Instan Meta".
-//  - TIDAK mengirim notifikasi WhatsApp (Fonnte tidak dipanggil).
+//  - Kirim notif WA ke owner via Fonnte untuk prospek BARU (umur <= 6 jam),
+//    memakai FONNTE_TOKEN, NOMOR_NOTIF & _bolehNotif (cost guard) dari Code.gs.
+//    Prospek lama hasil tarik ulang (backfill) TIDAK dinotif.
 //
 //  Pasang sebagai file BARU di proyek Apps Script yang sama dengan
 //  Code.gs (memakai SHEET_NAME, DATA_START, _formatSingleRow dari sana).
@@ -32,6 +34,7 @@ const META_STATUS_AWAL        = "Baru";
 const META_SYNC_MENIT         = 15;
 const META_MUNDUR_PERTAMA_JAM = 72; // jalan pertama: ambil 3 hari terakhir (dedup nomor tetap jalan)
 const META_KOLOM_SUMBER       = 12;
+const META_NOTIF_MAKS_UMUR_JAM = 6;  // hanya prospek <= 6 jam yang dinotif (anti-spam saat backfill)
 
 // ── JALANKAN SEKALI: pasang jadwal tiap 15 menit ───────────────
 function setupMetaSyncTrigger() {
@@ -114,6 +117,10 @@ function syncMetaLeads() {
 
       nomorAda[wa] = true;
       ditambah++;
+
+      if (created >= nowS - META_NOTIF_MAKS_UMUR_JAM * 3600) {
+        _metaKirimNotif(d, wa, row[6], new Date(lead.created_time));
+      }
     });
 
     props.setProperty("META_LAST_SYNC", String(maxCreated));
@@ -258,3 +265,37 @@ function _metaTebakKota(alamat) {
   return "";
 }
 
+// ── NOTIF WA (Fonnte) untuk prospek formulir Meta ──────────────
+// Prospek formulir sering TIDAK chat duluan, jadi owner perlu tahu
+// secepatnya supaya bisa menghubungi lebih dulu.
+function _metaKirimNotif(d, wa, kota, waktu) {
+  try {
+    if (typeof FONNTE_TOKEN === "undefined" || !FONNTE_TOKEN) return;
+    if (typeof NOMOR_NOTIF === "undefined" || !NOMOR_NOTIF) return;
+    if (typeof _bolehNotif === "function" && !_bolehNotif(wa)) return;
+
+    const waLokal = "0" + String(wa).replace(/^62/, "");
+    const tz = Session.getScriptTimeZone() || "Asia/Jakarta";
+    const pesan =
+      "⚡ LEAD BARU — FORMULIR META\n" +
+      "━━━━━━━━━━━━━━━━━━━\n" +
+      "📅 Waktu: " + Utilities.formatDate(waktu, tz, "dd-MM-yyyy HH:mm") + "\n" +
+      "👤 Nama: " + (d.nama || "-") + "\n" +
+      "📱 WA: https://wa.me/" + wa + " (" + waLokal + ")\n" +
+      "📍 Lokasi: " + (d.alamat || "-") + "\n" +
+      "🏙️ Kota: " + (kota || "-") + "\n" +
+      (d.linkMaps ? "🗺️ Maps: " + d.linkMaps + "\n" : "") +
+      "━━━━━━━━━━━━━━━━━━━\n" +
+      "Prospek formulir belum tentu chat duluan — hubungi segera.";
+
+    const res = UrlFetchApp.fetch("https://api.fonnte.com/send", {
+      method: "post",
+      headers: { Authorization: FONNTE_TOKEN },
+      payload: { target: NOMOR_NOTIF, message: pesan },
+      muteHttpExceptions: true
+    });
+    console.log("FONNTE-META:" + res.getContentText());
+  } catch (e) {
+    console.log("FONNTE-META-ERR:" + e.message);
+  }
+}
