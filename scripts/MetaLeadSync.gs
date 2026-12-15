@@ -19,7 +19,13 @@
 //    META_LAST_SYNC    waktu (detik Unix) prospek terakhir yang diambil
 // ============================================================
 
-const META_DEFAULT_FORM_IDS   = ["1178693687825912"];
+// Cadangan bila Script Property META_FORM_IDS kosong. Tambahkan ID formulir
+// baru di sini DAN di META_FORM_IDS setiap kali membuat formulir instan baru,
+// kalau tidak, prospeknya tidak masuk ke Sheet.
+//   1178693687825912 = Formulir Pasang WiFi XL Home Solo - Cek Sharelokasi (25 Okt 2026)
+//   1387479509825754 = Formulir Pasang WiFi XL Home Solo 2026 (23 Okt 2026)
+//   2378091876289153 = Formulir XL Home Solo - Intensi Tinggi + Kelurahan (15 Des 2026)
+const META_DEFAULT_FORM_IDS   = ["1178693687825912", "1387479509825754", "2378091876289153"];
 const META_DEFAULT_API        = "v24.0";
 const META_SUMBER_LEAD        = "Formulir Instan Meta";
 const META_STATUS_AWAL        = "Baru";
