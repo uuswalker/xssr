@@ -286,7 +286,8 @@ function _metaKirimNotif(d, wa, kota, waktu) {
       "🏙️ Kota: " + (kota || "-") + "\n" +
       (d.linkMaps ? "🗺️ Maps: " + d.linkMaps + "\n" : "") +
       "━━━━━━━━━━━━━━━━━━━\n" +
-      "Prospek formulir belum tentu chat duluan — hubungi segera.";
+      "Prospek formulir belum tentu chat duluan — hubungi segera." +
+      (typeof _mitraBaris === "function" ? _mitraBaris(kota, d.alamat) : ""); // Mitra.gs
 
     const res = UrlFetchApp.fetch("https://api.fonnte.com/send", {
       method: "post",

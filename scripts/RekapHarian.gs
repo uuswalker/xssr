@@ -7,6 +7,7 @@
 //      • daftar lead 3 hari terakhir yang statusnya masih "Baru"
 //        (belum ditandai Follow Up / Pasang) + link wa.me
 //      • total Follow Up aktif
+//      • lead dari kota mitra yang perlu dioper (lihat Mitra.gs)
 //  - HANYA mengirim ke owner. Tidak pernah mengirim ke pelanggan.
 //
 //  Pasang sebagai file BARU di proyek Apps Script yang sama dengan
@@ -68,11 +69,13 @@ function buatPesanRekap_() {
 
   let kemWeb = 0, kemMeta = 0, followUp = 0, luarArea = 0;
   const belum = [];
+  const oper = [];
 
   data.forEach(r => {
     const waktu  = _rekapTanggal(r[0], tz);
     const nama   = String(r[1] || "").trim();
     const wa     = String(r[2] || "").replace(/\D/g, "");
+    const alamat = String(r[5] || "").trim();
     const kota   = String(r[6] || "").trim();
     const status = String(r[10] || "").trim().toLowerCase();
     const sumber = String(r[11] || "").trim();
@@ -85,12 +88,16 @@ function buatPesanRekap_() {
     if (status.indexOf("follow") === 0) followUp++;
     if (REKAP_STATUS_BELUM.indexOf(status) !== -1 && waktu && waktu >= batasBaru) {
       const k = kota.toLowerCase();
-      if (k && !REKAP_KOTA_LAYANAN.some(x => k.indexOf(x) !== -1)) { luarArea++; return; }
+      const diLayanan = !!k && REKAP_KOTA_LAYANAN.some(x => k.indexOf(x) !== -1);
+      const mitra = (!diLayanan && typeof _mitraCari === "function") ? _mitraCari(kota, alamat) : null;
+      if (mitra && !mitra.areaSendiri) { oper.push({ waktu, nama, wa, mitra }); return; }
+      if (k && !diLayanan && !mitra) { luarArea++; return; }
       belum.push({ waktu, nama, wa, kota, isMeta });
     }
   });
 
   belum.sort((a, b) => b.waktu - a.waktu);
+  oper.sort((a, b) => b.waktu - a.waktu);
 
   const tgl = Utilities.formatDate(now, tz, "dd-MM-yyyy");
   let pesan =
@@ -118,6 +125,19 @@ function buatPesanRekap_() {
     pesan += "━━━━━━━━━━━━━━━━━━━\n" +
       "Yang sudah dihubungi: beri label di WA Business (Hot Leads/SAP) " +
       "atau ubah status di Sheet agar tidak muncul lagi.";
+  }
+
+  if (oper.length) {
+    pesan += "\n━━━━━━━━━━━━━━━━━━━\n" +
+      "🤝 *Oper ke mitra (" + REKAP_HARI_BARU + " hari terakhir): " + oper.length + "*\n";
+    oper.slice(0, REKAP_MAKS_DAFTAR).forEach((x, i) => {
+      const jam = Utilities.formatDate(x.waktu, tz, "dd/MM HH:mm");
+      const m = x.mitra;
+      pesan += (i + 1) + ". " + (x.nama || "-") + " • " + m.kota + " • " + jam + "\n" +
+        "   Lead : https://wa.me/" + x.wa + "\n" +
+        "   Mitra: " + (m.nama || "-") + " — " +
+        (m.wa ? "https://wa.me/" + String(m.wa).replace(/\D/g, "") : "nomor belum ada") + "\n";
+    });
   }
   return pesan;
 }

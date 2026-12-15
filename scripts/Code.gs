@@ -893,6 +893,7 @@ function kirimNotifWA(nama, wa, alamat, kota, halaman, lat, lng, homepassId, jar
       return { ok: false, reason: "token_placeholder" };
     }
 
+    if (typeof _mitraBaris === "function") pesan += _mitraBaris(kota, alamat); // Mitra.gs
     const res = UrlFetchApp.fetch("https://api.fonnte.com/send", {
       method: "post",
       headers: { Authorization: FONNTE_TOKEN },
