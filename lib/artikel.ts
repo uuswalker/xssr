@@ -1339,9 +1339,9 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
   slug: "xl-home-vs-indihome-myrepublic-solo",
 
-  title: "XL Home vs MyRepublic, IndiHome & Biznet Solo: Bagus Mana?",
+  title: "XL Home vs MyRepublic & IndiHome Solo 2026: Lebih Bagus Mana?",
 
-  description: "Lebih bagus WiFi XL atau MyRepublic? Bandingkan XL Home, MyRepublic, IndiHome & Biznet di Solo Raya 2026: FUP, kecepatan, biaya pasang dan biaya modem.",
+  description: "Lebih bagus WiFi XL Home, MyRepublic, IndiHome atau Biznet? Perbandingan jujur di Solo Raya 2026: harga, FUP, biaya pasang dan modem dalam satu tabel.",
 
   keywords: ["xl home vs indihome solo", "biznet vs xl satu fiber", "xl satu vs myrepublic solo", "wifi tanpa fup solo", "perbandingan provider wifi solo", "wifi terbaik solo raya 2026", "biaya pasang biznet solo", "fup indihome solo"],
 
@@ -4224,8 +4224,8 @@ ARTIKEL["trik-hemat-pasang-wifi-solo-raya"] = {
 
 ARTIKEL["panduan-warna-tiang-wifi-xl-home-jarak-kabel"] = {
   slug: "panduan-warna-tiang-wifi-xl-home-jarak-kabel",
-  title: "Tiang WiFi XL Home Warna Apa? Ciri Tiang, ODP & Jarak Kabel",
-  description: "Tiang WiFi XL Home berwarna biru muda, tosca atau silver. Kenali ciri tiang & kode ODP di depan rumah, beda dengan tiang listrik, dan batas jarak kabel fiber ke rumah.",
+  title: "Tiang XL Home Warna Apa? Ciri Tiang Biru, ODP & Jarak Kabel",
+  description: "Tiang WiFi XL Home umumnya biru muda, tosca atau silver. Cara mengenali tiang dan kotak ODP di depan rumah, bedanya dengan tiang PLN, dan batas jarak kabel ke rumah.",
   keywords: [
     "warna tiang wifi xl satu",
     "warna tiang xl home",
@@ -5543,9 +5543,11 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
 
 ARTIKEL["wifi-tanpa-kabel-solo"] = {
   slug: "wifi-tanpa-kabel-solo",
-  title: "WiFi Tanpa Kabel Solo 2026 [Tanpa Tiang Fiber, Pasang Cepat]",
-  description: "Cari WiFi rumah tanpa kabel di Solo Raya? Solusi tanpa tiang fiber dengan perangkat indoor + outdoor dualband untuk area Boyolali, Karanganyar & Solo. Cek promo pasang baru!",
+  title: "XL Home FWA Solo 2026: WiFi Tanpa Kabel 5G, Harga & Cara Pasang",
+  description: "XL Home FWA (Wireless) di Solo Raya: internet jaringan 5G XL tanpa tarik kabel fiber, perangkat indoor + outdoor dualband dipasang teknisi. Mulai Rp650rb untuk 4 bulan (belum PPN).",
   keywords: [
+    "xl home fwa",
+    "xl home fwa solo",
     "wifi tanpa kabel solo",
     "pasang wifi tanpa kabel solo",
     "wifi rumah tanpa kabel solo",
@@ -5557,7 +5559,7 @@ ARTIKEL["wifi-tanpa-kabel-solo"] = {
     "internet rakyat solo",
     "wifi wireless solo raya"
   ],
-  ogTitle: "WiFi Tanpa Kabel Solo 2026: Solusi Internet Rumah Tanpa Tiang & Fiber Optik",
+  ogTitle: "XL Home FWA Solo 2026: WiFi Tanpa Kabel untuk Rumah yang Belum Ada Fiber",
   ogDescription: "Solusi internet rumah nirkabel FWA berkecepatan tinggi tanpa tarik kabel fiber di Solo Raya. Perangkat indoor + outdoor dualband dipasang teknisi resmi.",
   ogImage: "/images/banner-xlsatu-jadi-xlhome.jpg",
   schemas: [
@@ -5569,7 +5571,7 @@ ARTIKEL["wifi-tanpa-kabel-solo"] = {
       "author": { "@type": "Organization", "name": "XL Home Solo Raya" },
       "publisher": { "@type": "Organization", "name": "XL Home Solo Raya" },
       "datePublished": "2026-10-18",
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-15",
       "mainEntityOfPage": "https://xlhomesolo.com/wifi-tanpa-kabel-solo/"
     },
     {
@@ -5578,7 +5580,7 @@ ARTIKEL["wifi-tanpa-kabel-solo"] = {
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Apa itu WiFi rumah tanpa kabel (FWA) dan bagaimana cara kerjanya?",
+          "name": "Apa itu XL Home FWA (WiFi rumah tanpa kabel) dan bagaimana cara kerjanya?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "WiFi rumah tanpa kabel menggunakan teknologi Fixed Wireless Access (FWA). Unit outdoor yang dipasang teknisi di luar rumah menangkap sinyal broadband nirkabel dari menara BTS terdekat, lalu unit indoor dualband (2.4 GHz & 5 GHz) memancarkannya menjadi WiFi di dalam rumah. Anda tidak membutuhkan kabel fiber optik atau tiang di depan rumah."
@@ -5621,7 +5623,7 @@ ARTIKEL["wifi-tanpa-kabel-solo"] = {
   ],
   faqs: [
     {
-      q: "Apa itu WiFi rumah tanpa kabel (FWA) dan bagaimana cara kerjanya?",
+      q: "Apa itu XL Home FWA (WiFi rumah tanpa kabel) dan bagaimana cara kerjanya?",
       a: "WiFi rumah tanpa kabel menggunakan teknologi Fixed Wireless Access (FWA). Unit outdoor yang dipasang teknisi di luar rumah menangkap sinyal broadband nirkabel dari menara BTS terdekat, lalu unit indoor dualband (2.4 GHz & 5 GHz) memancarkannya menjadi WiFi di dalam rumah. Anda tidak membutuhkan kabel fiber optik atau tiang di depan rumah."
     },
     {
@@ -5643,9 +5645,9 @@ ARTIKEL["wifi-tanpa-kabel-solo"] = {
   ],
   hero: {
     crumb: "<a href=\"https://xlhomesolo.com/\">Beranda</a> / WiFi Tanpa Kabel Solo Raya 2026",
-    h1: "WiFi Rumah Tanpa Kabel di Solo Raya 2026: Solusi Praktis Daerah Blank Spot Fiber",
+    h1: "XL Home FWA (WiFi Tanpa Kabel) di Solo Raya 2026: Solusi Daerah Belum Ada Fiber",
     sub: "Internet nirkabel berkecepatan tinggi (FWA) tanpa perlu tarik kabel fiber dan tanpa izin tiang. Perangkat indoor + outdoor dualband dipasang teknisi resmi.",
-    meta: "Diperbarui 18 Oktober 2026 • Tim Solusi Nirkabel XL Home Solo Raya"
+    meta: "Diperbarui 15 Desember 2026 • Tim Solusi Nirkabel XL Home Solo Raya"
   },
   headerCta: "https://wa.me/6287778999141?text=Halo%20Sales%20XL%20Home,%20saya%20mau%20cek%20WiFi%20tanpa%20kabel%20(FWA)%20di%20alamat%20saya",
   bodyHtml: `

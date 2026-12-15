@@ -25,8 +25,8 @@ ALAT["panduan-fiber-vs-wireless"] = {
 
 ALAT["berapa-mbps-untuk-berapa-orang"] = {
   slug: "berapa-mbps-untuk-berapa-orang",
-  title: "Berapa Mbps untuk Berapa Orang? Kalkulator & Tabel 250–500 Mbps",
-  description: "250 Mbps nyaman untuk 4–6 orang aktif, 500 Mbps untuk 7 orang lebih. Masukkan jumlah orang & perangkat, kalkulator langsung kasih paket WiFi yang pas.",
+  title: "Berapa Mbps untuk Berapa Orang? 250 & 500 Mbps + Kalkulator",
+  description: "250 Mbps cukup untuk 4–6 orang aktif dan sudah termasuk cepat untuk streaming & WFH; 500 Mbps untuk 7 orang lebih. Hitung kebutuhan rumahmu dengan kalkulator gratis.",
   keywords: "berapa mbps untuk berapa orang, kalkulator kebutuhan wifi, hitung kebutuhan mbps, 250 mbps untuk berapa orang, 100 mbps untuk berapa orang, wifi berapa mbps untuk rumah".split(/,\s*/),
   ogTitle: "Berapa Mbps untuk Berapa Orang? Kalkulator Kebutuhan WiFi Rumah 2026",
   ogDescription: "Hitung kebutuhan bandwidth WiFi akurat untuk 1-8 orang: paket 20, 100, hingga 250 Mbps di Solo Raya mulai Rp185rb/bln. Bebas FUP, cek kebutuhanmu di sini!",
