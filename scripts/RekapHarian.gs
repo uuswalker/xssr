@@ -6,7 +6,7 @@
 //      • jumlah lead kemarin per sumber (Website / Formulir Meta)
 //      • daftar lead 3 hari terakhir yang statusnya masih "Baru"
 //        (belum ditandai Follow Up / Pasang) + link wa.me
-//      • total Follow Up aktif & Pasang bulan ini
+//      • total Follow Up aktif
 //  - HANYA mengirim ke owner. Tidak pernah mengirim ke pelanggan.
 //
 //  Pasang sebagai file BARU di proyek Apps Script yang sama dengan
@@ -66,7 +66,7 @@ function buatPesanRekap_() {
     ? ws.getRange(DATA_START, 1, lastRow - DATA_START + 1, 12).getValues()
     : [];
 
-  let kemWeb = 0, kemMeta = 0, followUp = 0, totalPasang = 0, luarArea = 0;
+  let kemWeb = 0, kemMeta = 0, followUp = 0, luarArea = 0;
   const belum = [];
 
   data.forEach(r => {
@@ -83,7 +83,6 @@ function buatPesanRekap_() {
       if (isMeta) kemMeta++; else kemWeb++;
     }
     if (status.indexOf("follow") === 0) followUp++;
-    if (REKAP_STATUS_DEAL.some(s => status.indexOf(s) !== -1)) totalPasang++;
     if (REKAP_STATUS_BELUM.indexOf(status) !== -1 && waktu && waktu >= batasBaru) {
       const k = kota.toLowerCase();
       if (k && !REKAP_KOTA_LAYANAN.some(x => k.indexOf(x) !== -1)) { luarArea++; return; }
@@ -99,7 +98,6 @@ function buatPesanRekap_() {
     "━━━━━━━━━━━━━━━━━━━\n" +
     "📥 Lead kemarin: *" + (kemWeb + kemMeta) + "* (Web " + kemWeb + " • Formulir Meta " + kemMeta + ")\n" +
     "🔥 Follow Up aktif: " + followUp + "\n" +
-    "✅ Total Pasang di Sheet: " + totalPasang + "\n" +
     "━━━━━━━━━━━━━━━━━━━\n";
 
   if (!belum.length) {
