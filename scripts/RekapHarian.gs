@@ -21,6 +21,9 @@ const REKAP_HARI_BARU     = 3;   // lead "Baru" dalam N hari terakhir yang ditam
 const REKAP_MAKS_DAFTAR   = 12;  // batas baris daftar agar pesan tetap ringkas
 const REKAP_STATUS_BELUM  = ["", "baru", "lead baru", "belum dihubungi", "pending"];
 const REKAP_STATUS_DEAL   = ["pasang", "deal", "closing", "selesai"];
+// Area layanan. Lead dengan kota terisi di luar daftar ini tidak ditampilkan
+// di daftar "masih Baru" (mis. Sragen, Wonogiri, luar Jawa Tengah).
+const REKAP_KOTA_LAYANAN  = ["solo", "surakarta", "sukoharjo", "karanganyar", "klaten", "boyolali"];
 
 // ── JALANKAN SEKALI: pasang jadwal harian ──────────────────────
 function setupRekapHarianTrigger() {
@@ -57,14 +60,13 @@ function buatPesanRekap_() {
   const hariIni   = _rekapAwalHari(now, tz);
   const kemarin   = new Date(hariIni.getTime() - 86400000);
   const batasBaru = new Date(hariIni.getTime() - REKAP_HARI_BARU * 86400000);
-  const bulanIni  = Utilities.formatDate(now, tz, "yyyy-MM");
 
   const lastRow = ws.getLastRow();
   const data = lastRow >= DATA_START
     ? ws.getRange(DATA_START, 1, lastRow - DATA_START + 1, 12).getValues()
     : [];
 
-  let kemWeb = 0, kemMeta = 0, followUp = 0, pasangBulanIni = 0;
+  let kemWeb = 0, kemMeta = 0, followUp = 0, totalPasang = 0, luarArea = 0;
   const belum = [];
 
   data.forEach(r => {
@@ -81,11 +83,10 @@ function buatPesanRekap_() {
       if (isMeta) kemMeta++; else kemWeb++;
     }
     if (status.indexOf("follow") === 0) followUp++;
-    if (REKAP_STATUS_DEAL.some(s => status.indexOf(s) !== -1) && waktu &&
-        Utilities.formatDate(waktu, tz, "yyyy-MM") === bulanIni) {
-      pasangBulanIni++;
-    }
+    if (REKAP_STATUS_DEAL.some(s => status.indexOf(s) !== -1)) totalPasang++;
     if (REKAP_STATUS_BELUM.indexOf(status) !== -1 && waktu && waktu >= batasBaru) {
+      const k = kota.toLowerCase();
+      if (k && !REKAP_KOTA_LAYANAN.some(x => k.indexOf(x) !== -1)) { luarArea++; return; }
       belum.push({ waktu, nama, wa, kota, isMeta });
     }
   });
@@ -98,7 +99,7 @@ function buatPesanRekap_() {
     "━━━━━━━━━━━━━━━━━━━\n" +
     "📥 Lead kemarin: *" + (kemWeb + kemMeta) + "* (Web " + kemWeb + " • Formulir Meta " + kemMeta + ")\n" +
     "🔥 Follow Up aktif: " + followUp + "\n" +
-    "✅ Pasang (lead bulan ini): " + pasangBulanIni + "\n" +
+    "✅ Total Pasang di Sheet: " + totalPasang + "\n" +
     "━━━━━━━━━━━━━━━━━━━\n";
 
   if (!belum.length) {
@@ -115,6 +116,7 @@ function buatPesanRekap_() {
     if (belum.length > REKAP_MAKS_DAFTAR) {
       pesan += "…dan " + (belum.length - REKAP_MAKS_DAFTAR) + " lagi di Sheet.\n";
     }
+    if (luarArea) pesan += "(" + luarArea + " lead luar area layanan tidak ditampilkan)\n";
     pesan += "━━━━━━━━━━━━━━━━━━━\n" +
       "Yang sudah dihubungi: beri label di WA Business (Hot Leads/SAP) " +
       "atau ubah status di Sheet agar tidak muncul lagi.";
