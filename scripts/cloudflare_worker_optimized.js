@@ -10,7 +10,9 @@
  * 5. Strict Rate Limiting (60 req/min per IP) & Dynamic Whitelist CORS
  */
 
-const ADMIN_KEY = "xssr-tahap2-secure-2026";
+// Kunci admin TIDAK boleh ditulis di kode (repo ini publik).
+// Simpan sebagai secret Cloudflare: `wrangler secret put ADMIN_KEY`.
+// Tanpa secret ADMIN_KEY, endpoint /api/admin/* otomatis tertutup.
 const RATE_LIMIT_MAX_REQUESTS = 60; // Max 60 requests per minute per IP
 const RATE_LIMIT_WINDOW_MS = 60 * 1000; // 1 minute window
 const CACHE_VERSION = "v3.1.0-alignsop";
@@ -267,7 +269,7 @@ export default {
     const clientIp = request.headers.get("cf-connecting-ip") || "unknown";
 
     const adminKey = request.headers.get("x-admin-key");
-    const isAdmin = adminKey === ADMIN_KEY;
+    const isAdmin = Boolean(env && env.ADMIN_KEY && adminKey && adminKey === env.ADMIN_KEY);
 
     // 2. IP Rate Limiting Middleware (Exempt admin endpoints & health check)
     if (!isAdmin && path !== "/api/health" && !path.startsWith("/api/health/")) {
