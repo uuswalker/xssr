@@ -1313,3 +1313,26 @@ function normalisasiKotaSemua() {
   try { SpreadsheetApp.getUi().alert("✅ Kolom Kota dirapikan: " + berubah + " baris diperbarui. Dashboard sudah diperbarui."); } catch (e) {}
   return berubah;
 }
+
+// ── KUNCI SERVER WORKER (sekali jalan) ─────────────────────────
+// Membuat kunci acak di Script Property CF_SERVER_KEY (tidak pernah ditampilkan)
+// dan mencatat SHA-256-nya ke log. Hash itu yang ditulis di Worker
+// (SERVER_KEY_SHA256), jadi kunci asli tidak pernah diketik siapa pun.
+function siapkanKunciServer() {
+  const props = PropertiesService.getScriptProperties();
+  let key = props.getProperty("CF_SERVER_KEY");
+  if (!key) {
+    key = (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, "");
+    props.setProperty("CF_SERVER_KEY", key);
+  }
+  const hex = Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, key, Utilities.Charset.UTF_8)
+    .map(function (b) { return ("0" + (b & 0xff).toString(16)).slice(-2); }).join("");
+  console.log("SHA256_KUNCI_SERVER " + hex);
+  return hex;
+}
+
+// Cek apakah Worker mengenali kunci server (hanya log ya/tidak, tanpa data).
+function ujiKunciServer() {
+  const r = _queryCloudflareWorkerCoverage(-7.5560, 110.7720);
+  console.log("UJI_KUNCI_SERVER tercover=" + (r && r.covered) + " dataLengkap=" + Boolean(r && r.homepassId && r.odp));
+}

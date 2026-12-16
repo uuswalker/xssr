@@ -56,6 +56,17 @@ function exactCities(fragment) {
   return KNOWN_CITIES.filter(c => c === f || c.endsWith(" " + f) || c.includes(f));
 }
 
+// SHA-256 dari kunci server Apps Script (Script Property CF_SERVER_KEY, dibuat oleh
+// siapkanKunciServer() di Code.gs). Yang disimpan di sini hanya hash-nya, bukan kunci,
+// jadi aman walau repo publik. Ganti kunci: hapus CF_SERVER_KEY, jalankan ulang
+// siapkanKunciServer(), lalu tempel hash baru dari log ke sini.
+const SERVER_KEY_SHA256 = "259077c86fef46554ab55c7fd984b5b770fbd67361fbc925f7f0c868e1b32680";
+
+async function sha256Hex(text) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(String(text)));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
 // ID samaran: website hanya butuh kunci unik untuk dedupe, bukan ID homepass asli.
 function opaqueId(id) {
   let h = 0x811c9dc5;
@@ -352,9 +363,12 @@ export default {
     const adminKey = request.headers.get("x-admin-key");
     const isAdmin = Boolean(env && env.ADMIN_KEY && adminKey && adminKey === env.ADMIN_KEY);
     // Pemanggil server (Apps Script) boleh menerima ID homepass & ODP.
-    // Simpan secret SERVER_KEY di Cloudflare dan nilai yang sama di Script Property CF_SERVER_KEY.
+    // Dikenali lewat hash kunci (SERVER_KEY_SHA256) atau secret SERVER_KEY bila diisi.
     const serverKey = request.headers.get("x-server-key");
-    const isServer = Boolean(env && env.SERVER_KEY && serverKey && serverKey === env.SERVER_KEY);
+    const isServer = Boolean(serverKey && serverKey.length >= 32 && (
+      (env && env.SERVER_KEY && serverKey === env.SERVER_KEY) ||
+      (await sha256Hex(serverKey)) === SERVER_KEY_SHA256
+    ));
 
     // 2. IP Rate Limiting Middleware (Exempt admin endpoints & health check)
     if (!isAdmin && !isServer && path !== "/api/health" && !path.startsWith("/api/health/")) {
