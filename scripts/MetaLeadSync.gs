@@ -249,20 +249,63 @@ function _metaNomorTersimpan(ws) {
 
 // ── TEBAK KOTA DARI ALAMAT (Solo Raya) ─────────────────────────
 function _metaTebakKota(alamat) {
-  const a = String(alamat || "").toLowerCase();
+  // Pencocokan kata utuh (bukan potongan kata), urutan daftar penting:
+  // Sukoharjo dicek sebelum Solo supaya "Solo Baru" tidak masuk Solo.
+  // Nama yang ada di dua kabupaten (mis. Mojosongo, Prambanan, Sidoharjo)
+  // sengaja tidak dipakai agar tidak salah tebak; kolom Kota dibiarkan kosong.
+  const t = " " + String(alamat || "").toLowerCase()
+    .replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim() + " ";
   const daftar = [
-    ["Sukoharjo",   ["sukoharjo", "kartasura", "grogol", "solo baru", "solobaru", "mojolaban", "baki", "gatak", "polokarto", "bendosari", "nguter", "tawangsari", "weru"]],
-    ["Karanganyar", ["karanganyar", "palur", "colomadu", "jaten", "gondangrejo", "tasikmadu", "kebakkramat", "mojogedang", "tawangmangu"]],
-    ["Klaten",      ["klaten", "delanggu", "polanharjo", "ceper", "pedan", "karanganom", "prambanan"]],
-    ["Boyolali",    ["boyolali", "banyudono", "ngemplak"]],
-    ["Sragen",      ["sragen"]],
-    ["Wonogiri",    ["wonogiri"]],
-    ["Solo",        ["surakarta", "solo", "laweyan", "banjarsari", "jebres", "pasar kliwon", "serengan"]]
+    ["Sukoharjo", ["sukoharjo", "kartasura", "grogol", "solo baru", "solobaru", "mojolaban", "baki", "gatak",
+      "polokarto", "bendosari", "nguter", "tawangsari", "weru", "gonilan", "pabelan", "makamhaji",
+      "pucangan", "singopuran", "gumpang", "cemani", "madegondo", "langenharjo", "telukan",
+      "kwarasan", "parangjoro"]],
+    ["Karanganyar", ["karanganyar", "palur", "colomadu", "jaten", "gondangrejo", "tasikmadu", "kebakkramat",
+      "mojogedang", "tawangmangu", "matesih", "karangpandan", "jumapolo", "jumantono", "jatipuro",
+      "jatiyoso", "jenawi", "ngargoyoso", "ngringo", "gawanan", "blulukan", "malangjiwan",
+      "papahan", "tegalgede", "karangmojo tasikmadu"]],
+    ["Klaten", ["klaten", "delanggu", "polanharjo", "ceper", "pedan", "karanganom", "jogonalan",
+      "bayat", "cawas", "trucuk", "kalikotes", "kebonarum", "gantiwarno", "manisrenggo", "kemalang",
+      "karangnongko", "juwiring", "karangdowo", "jatinom"]],
+    ["Boyolali", ["boyolali", "banyudono", "ngemplak", "ampel", "cepogo",
+      "nogosari", "klego", "karanggede", "wonosegoro", "kemusu", "juwangi",
+      "donohudan", "gagaksipat"]],
+    ["Sragen", ["sragen", "gemolong", "kalijambe", "masaran", "sumberlawang", "plupuh", "karangmalang",
+      "sambungmacan", "ngrampal", "sambirejo", "kedawung", "mondokan"]],
+    ["Wonogiri", ["wonogiri", "selogiri", "wuryantoro", "ngadirojo", "baturetno", "pracimantoro", "jatisrono",
+      "purwantoro", "slogohimo", "eromoko", "tirtomoyo", "nguntoronadi", "girimarto"]],
+    ["Solo", ["surakarta", "solo", "laweyan", "banjarsari", "jebres", "pasar kliwon", "serengan", "manahan",
+      "sumber", "kadipiro", "nusukan", "gilingan", "mangkubumen", "keprabon", "timuran", "ketelan",
+      "punggawan", "kestalan", "setabelan", "banyuanyar", "kerten", "jajar", "karangasem", "pajang",
+      "sondakan", "purwosari", "penumping", "sriwedari", "panularan", "kemlayan", "tipes",
+      "danukusuman", "joyotakan", "baluwarti", "gajahan", "kedunglumbu", "sangkrah",
+      "joyosuran", "purwodiningratan", "gandekan", "pucangsawit",
+      "tegalharjo", "sudiroprajan", "kepatihan", "joho manahan"]]
   ];
   for (let i = 0; i < daftar.length; i++) {
-    if (daftar[i][1].some(k => a.indexOf(k) >= 0)) return daftar[i][0];
+    if (daftar[i][1].some(k => t.indexOf(" " + k + " ") >= 0)) return daftar[i][0];
   }
   return "";
+}
+
+// ── SEKALI JALAN: isi kolom Kota (G) yang masih kosong untuk lead Formulir Meta ──
+// Hanya mengisi sel Kota yang kosong; tidak mengubah baris lain atau isi yang sudah ada.
+function isiKotaMetaKosong() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet() || SpreadsheetApp.openById(_metaSheetId());
+  const ws = ss.getSheetByName(SHEET_NAME);
+  const lastRow = ws.getLastRow();
+  if (lastRow < DATA_START) return;
+  const n = lastRow - DATA_START + 1;
+  const vals = ws.getRange(DATA_START, 1, n, META_KOLOM_SUMBER).getValues();
+  let diisi = 0;
+  vals.forEach((r, i) => {
+    const kota = String(r[6] || "").trim();
+    const sumber = String(r[META_KOLOM_SUMBER - 1] || "");
+    if (kota || !/meta/i.test(sumber)) return;
+    const tebak = _metaTebakKota(r[5]);
+    if (tebak) { ws.getRange(DATA_START + i, 7).setValue(tebak); diisi++; }
+  });
+  Logger.log("Kolom Kota diisi untuk " + diisi + " lead Formulir Meta.");
 }
 
 // ── NOTIF WA (Fonnte) untuk prospek formulir Meta ──────────────
