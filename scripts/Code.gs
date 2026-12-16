@@ -739,9 +739,14 @@ function _queryCloudflareWorkerCoverage(lat, lng) {
   try {
     if (!lat || !lng || isNaN(Number(lat)) || isNaN(Number(lng))) return null;
     const url = "https://coverage-api.oktaarrijal.workers.dev/api/coverage?lat=" + encodeURIComponent(lat) + "&lng=" + encodeURIComponent(lng);
+    // Worker hanya mengirim ID homepass & ODP ke pemanggil yang membawa kunci server.
+    // Isi Script Property CF_SERVER_KEY = nilai secret SERVER_KEY di Worker coverage-api.
+    const headers = { "Accept": "application/json" };
+    const serverKey = PropertiesService.getScriptProperties().getProperty("CF_SERVER_KEY");
+    if (serverKey) headers["x-server-key"] = serverKey;
     const res = UrlFetchApp.fetch(url, {
       muteHttpExceptions: true,
-      headers: { "Accept": "application/json" }
+      headers: headers
     });
     if (res.getResponseCode() === 200) {
       const json = JSON.parse(res.getContentText());
@@ -751,6 +756,16 @@ function _queryCloudflareWorkerCoverage(lat, lng) {
     console.log("CF-WORKER-LOOKUP-ERR: " + err.message);
   }
   return null;
+}
+
+// Ambil ID homepass resmi OWS; buang UUID internal bila ada.
+function _bersihkanHpId(hp) {
+  let id = String(hp || "").trim();
+  if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i.test(id)) {
+    const parts = id.split(" - ");
+    id = (parts.length > 1 && !/^[0-9a-f]{8}-/i.test(parts[1])) ? parts[1].trim() : "";
+  }
+  return id;
 }
 
 function kirimNotifWA(nama, wa, alamat, kota, halaman, lat, lng, homepassId, jarakFiberM, coverage, homepassAddress, paket, odpParam, clusterParam) {
@@ -993,15 +1008,7 @@ function doPost(e) {
     }
 
     // ── FILTER HOMEPASS ID RESMI OWS (BUANG UUID JIKA ADA) ────────
-    hpId = String(hpId).trim();
-    if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i.test(hpId)) {
-      const parts = hpId.split(" - ");
-      if (parts.length > 1 && !/^[0-9a-f]{8}-/i.test(parts[1])) {
-        hpId = parts[1].trim();
-      } else {
-        hpId = "";
-      }
-    }
+    hpId = _bersihkanHpId(hpId);
 
     // ── PREDIKSI ALAMAT FISIK JALAN / KELURAHAN (FAIL-SAFE) ───────
     let alamatFinal = String(data.alamat || "").trim();
@@ -1050,7 +1057,11 @@ function doPost(e) {
             if (cfData) {
               if (!odp && cfData.odp) odp = cfData.odp;
               if (!cluster && cfData.cluster) cluster = cfData.cluster;
-              if (!effectiveNotifHp && cfData.homepassId) effectiveNotifHp = cfData.homepassId;
+              if (!effectiveNotifHp && cfData.homepassId) {
+                effectiveNotifHp = _bersihkanHpId(cfData.homepassId);
+                // Website tidak lagi mengirim ID homepass; isi kolom H dari Worker (sisi server).
+                if (effectiveNotifHp && cov !== "manual" && cov !== "request-pasang-baru") ws.getRange(row, 8).setValue(effectiveNotifHp);
+              }
               if (!jarakFiber && cfData.distance != null) jarakFiber = cfData.distance;
             }
           }
@@ -1090,7 +1101,11 @@ function doPost(e) {
       if (cfData) {
         if (!odp && cfData.odp) odp = cfData.odp;
         if (!cluster && cfData.cluster) cluster = cfData.cluster;
-        if (!notifHp && cfData.homepassId) notifHp = cfData.homepassId;
+        if (!notifHp && cfData.homepassId) {
+          notifHp = _bersihkanHpId(cfData.homepassId);
+          // Website tidak lagi mengirim ID homepass; isi kolom H dari Worker (sisi server).
+          if (notifHp && cov !== "manual" && cov !== "request-pasang-baru") ws.getRange(newRow, 8).setValue(notifHp);
+        }
         if (!jarakFiber && cfData.distance != null) jarakFiber = cfData.distance;
       }
     }

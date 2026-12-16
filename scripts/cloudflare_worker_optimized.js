@@ -15,7 +15,75 @@
 // Tanpa secret ADMIN_KEY, endpoint /api/admin/* otomatis tertutup.
 const RATE_LIMIT_MAX_REQUESTS = 60; // Max 60 requests per minute per IP
 const RATE_LIMIT_WINDOW_MS = 60 * 1000; // 1 minute window
-const CACHE_VERSION = "v3.1.0-alignsop";
+const CACHE_VERSION = "v3.2.0-private";
+
+// Nama kota PERSIS seperti di kolom homepass.city (Des 2026).
+// Dipakai untuk "city IN (...)" agar query memakai idx_hp_city,
+// bukan "city LIKE '%x%'" yang membaca seluruh 7 juta baris.
+// Tambahkan nama baru di sini jika data kota baru di-import.
+const KNOWN_CITIES = [
+  "KAB. BADUNG", "KAB. BANDUNG", "KAB. BANDUNG BARAT", "KAB. BANJAR", "KAB. BANTUL", "KAB. BANYUASIN",
+  "KAB. BANYUMAS", "KAB. BANYUWANGI", "KAB. BARITO KUALA", "KAB. BEKASI", "KAB. BOGOR", "KAB. BOJONEGORO",
+  "KAB. BOYOLALI", "KAB. BREBES", "KAB. BULELENG", "KAB. CIAMIS", "KAB. CIANJUR", "KAB. CILACAP",
+  "KAB. CIREBON", "KAB. DELI SERDANG", "KAB. DEMAK", "KAB. GARUT", "KAB. GIANYAR", "KAB. GORONTALO",
+  "KAB. GOWA", "KAB. GRESIK", "KAB. INDRAMAYU", "KAB. JEMBER", "KAB. JEMBRANA", "KAB. JOMBANG",
+  "KAB. KAMPAR", "KAB. KARANGANYAR", "KAB. KARAWANG", "KAB. KEDIRI", "KAB. KENDAL", "KAB. KLUNGKUNG",
+  "KAB. KUBU RAYA", "KAB. KUNINGAN", "KAB. LAHAT", "KAB. LAMPUNG SELATAN", "KAB. LOMBOK BARAT",
+  "KAB. LOMBOK TIMUR", "KAB. MADIUN", "KAB. MAGELANG", "KAB. MALANG", "KAB. MAROS", "KAB. MOJOKERTO",
+  "KAB. MOROWALI", "KAB. PAMEKASAN", "KAB. PASURUAN", "KAB. PATI", "KAB. PEMALANG", "KAB. PESAWARAN",
+  "KAB. PONOROGO", "KAB. PROBOLINGGO", "KAB. PURBALINGGA", "KAB. PURWAKARTA", "KAB. SAMPANG",
+  "KAB. SEMARANG", "KAB. SERANG", "KAB. SIDOARJO", "KAB. SIGI", "KAB. SIMALUNGUN", "KAB. SITUBONDO",
+  "KAB. SLEMAN", "KAB. SUBANG", "KAB. SUKABUMI", "KAB. SUKOHARJO", "KAB. SUMEDANG", "KAB. SUMENEP",
+  "KAB. TABANAN", "KAB. TANGERANG", "KAB. TASIKMALAYA", "KAB. TEGAL", "KAB. TULUNGAGUNG", "KAB. WONOSOBO",
+  "KOTA BALIKPAPAN", "KOTA BANDAR LAMPUNG", "KOTA BANDUNG", "KOTA BANJARBARU", "KOTA BANJARMASIN",
+  "KOTA BATAM", "KOTA BATU", "KOTA BEKASI", "KOTA BENGKULU", "KOTA BINJAI", "KOTA BOGOR", "KOTA CILEGON",
+  "KOTA CIMAHI", "KOTA CIREBON", "KOTA DENPASAR", "KOTA DEPOK", "KOTA JAKARTA BARAT", "KOTA JAKARTA PUSAT",
+  "KOTA JAKARTA SELATAN", "KOTA JAKARTA TIMUR", "KOTA JAKARTA UTARA", "KOTA JAMBI", "KOTA KEDIRI",
+  "KOTA KENDARI", "KOTA MADIUN", "KOTA MAKASSAR", "KOTA MALANG", "KOTA MANADO", "KOTA MATARAM",
+  "KOTA MEDAN", "KOTA PADANG", "KOTA PALANGKARAYA", "KOTA PALEMBANG", "KOTA PALU", "KOTA PASURUAN",
+  "KOTA PEKALONGAN", "KOTA PEKANBARU", "KOTA PEMATANGSIANTAR", "KOTA PONTIANAK", "KOTA SAMARINDA",
+  "KOTA SEMARANG", "KOTA SERANG", "KOTA SUKABUMI", "KOTA SURABAYA", "KOTA SURAKARTA", "KOTA TANGERANG",
+  "KOTA TANGERANG SELATAN", "KOTA TASIKMALAYA", "KOTA TEGAL", "KOTA YOGYAKARTA"
+];
+const SOLO_CITY_LIST = [
+  "KOTA SURAKARTA", "KAB. SUKOHARJO", "KAB. KARANGANYAR", "KAB. BOYOLALI", "KAB. KLATEN", "KAB. SRAGEN", "KAB. WONOGIRI"
+];
+
+function exactCities(fragment) {
+  const f = String(fragment || "").toUpperCase().trim();
+  if (!f) return [];
+  // "TANGERANG" tidak boleh ikut menarik "TANGERANG SELATAN" bila user menulis "tangsel"
+  return KNOWN_CITIES.filter(c => c === f || c.endsWith(" " + f) || c.includes(f));
+}
+
+// ID samaran: website hanya butuh kunci unik untuk dedupe, bukan ID homepass asli.
+function opaqueId(id) {
+  let h = 0x811c9dc5;
+  const str = String(id || "");
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return "h" + h.toString(16).padStart(8, "0");
+}
+
+// Baris pencarian untuk publik: tanpa ID homepass, ODP, dan status jaringan.
+function publicSearchRow(r) {
+  return {
+    id: opaqueId(r.id),
+    cluster_name: r.cluster_name || "",
+    city: r.city || "",
+    lat: r.lat,
+    lng: r.lng,
+    address: r.address || ""
+  };
+}
+
+// Hasil cek koordinat untuk publik: tanpa ID homepass, ODP, dan alamat rumah terdekat.
+function publicCoverage(payload) {
+  const { homepassId, odp, address, ...rest } = payload;
+  return rest;
+}
 
 // Solo Raya Core Coverage Cities (Indexed B-Tree fast routing)
 const SOLO_CITIES = "'KOTA SURAKARTA', 'KAB. SUKOHARJO', 'KAB. KARANGANYAR', 'KAB. BOYOLALI', 'KAB. KLATEN', 'KAB. SRAGEN', 'KAB. WONOGIRI'";
@@ -71,7 +139,20 @@ const NATIONAL_CITY_MAP = {
   "boyolali": "KAB. BOYOLALI",
   "klaten": "KAB. KLATEN",
   "sragen": "KAB. SRAGEN",
-  "wonogiri": "KAB. WONOGIRI"
+  "wonogiri": "KAB. WONOGIRI",
+  "tegal": "TEGAL",
+  "brebes": "BREBES",
+  "magelang": "MAGELANG",
+  "wonosobo": "WONOSOBO",
+  "demak": "DEMAK",
+  "kendal": "KENDAL",
+  "pati": "PATI",
+  "pekalongan": "PEKALONGAN",
+  "pemalang": "PEMALANG",
+  "cilacap": "CILACAP",
+  "purbalingga": "PURBALINGGA",
+  "banyumas": "BANYUMAS",
+  "purwokerto": "BANYUMAS"
 };
 
 // In-Memory Fast LRU Cache for warm isolates (< 1ms response)
@@ -270,9 +351,13 @@ export default {
 
     const adminKey = request.headers.get("x-admin-key");
     const isAdmin = Boolean(env && env.ADMIN_KEY && adminKey && adminKey === env.ADMIN_KEY);
+    // Pemanggil server (Apps Script) boleh menerima ID homepass & ODP.
+    // Simpan secret SERVER_KEY di Cloudflare dan nilai yang sama di Script Property CF_SERVER_KEY.
+    const serverKey = request.headers.get("x-server-key");
+    const isServer = Boolean(env && env.SERVER_KEY && serverKey && serverKey === env.SERVER_KEY);
 
     // 2. IP Rate Limiting Middleware (Exempt admin endpoints & health check)
-    if (!isAdmin && path !== "/api/health" && !path.startsWith("/api/health/")) {
+    if (!isAdmin && !isServer && path !== "/api/health" && !path.startsWith("/api/health/")) {
       const rateCheck = applyRateLimit(clientIp);
       if (!rateCheck.allowed) {
         return new Response(
@@ -359,7 +444,7 @@ export default {
 
         // If coordinates provided, route directly to spatial lookup
         if (latParam && lngParam && !q) {
-          return await handleCoordinatesLookup(latParam, lngParam, env, masterDb, corsHeaders, url);
+          return await handleCoordinatesLookup(latParam, lngParam, env, masterDb, corsHeaders, url, ctx, isServer);
         }
 
         if (!q || q.length < 2) {
@@ -371,7 +456,7 @@ export default {
 
         // Tier 1: Check In-Memory RAM Cache (< 1ms)
         const cacheKey = `search:${CACHE_VERSION}:${q.toLowerCase()}`;
-        const memCached = getMemoryCache(cacheKey);
+        const memCached = isServer ? null : getMemoryCache(cacheKey);
         if (memCached) {
           return new Response(JSON.stringify(memCached), {
             headers: {
@@ -387,7 +472,7 @@ export default {
         const cacheUrl = new URL(url.toString());
         cacheUrl.searchParams.set("__v", CACHE_VERSION);
         try {
-          if (typeof caches !== "undefined" && caches.default) {
+          if (!isServer && typeof caches !== "undefined" && caches.default) {
             cfCache = caches.default;
             const match = await cfCache.match(cacheUrl.toString());
             if (match) {
@@ -476,24 +561,23 @@ export default {
 
           if (whereParts.length > 0) {
             if (detectedCity) {
-              // Priority A: Targeted City Query via idx_hp_city (Super-fast, ~150-700ms, NO TIMEOUT)
-              const citySql = `
-                SELECT id, cluster_name, city, odp_id, lat, lng, status, address
-                FROM homepass
-                WHERE city LIKE ? AND ${whereParts.join(" AND ")}
-                LIMIT 30
-              `;
-              try {
-                // Jika kota target masuk cakupan Solo Raya, utamakan DB_SOLO (berisi Master Solo + TeleOWS)
-                if (env.DB_SOLO && SOLO_CITIES.includes(detectedCity)) {
-                  const resSolo = await env.DB_SOLO.prepare(citySql).bind(`%${detectedCity}%`, ...bindValues).all();
-                  if (resSolo.results && resSolo.results.length > 0) results = resSolo.results;
-                }
-                if (results.length === 0) {
-                  const resCity = await masterDb.prepare(citySql).bind(`%${detectedCity}%`, ...bindValues).all();
+              // Priority A: kota disebut -> "city IN (...)" via idx_hp_city (hanya baca baris kota itu)
+              const cityList = exactCities(detectedCity);
+              if (cityList.length > 0) {
+                const ph = cityList.map(() => "?").join(", ");
+                const citySql = `
+                  SELECT id, cluster_name, city, odp_id, lat, lng, status, address
+                  FROM homepass
+                  WHERE city IN (${ph}) AND ${whereParts.join(" AND ")}
+                  LIMIT 30
+                `;
+                const allSolo = cityList.every(c => SOLO_CITY_LIST.includes(c));
+                const cityDb = (allSolo && env.DB_SOLO) ? env.DB_SOLO : masterDb;
+                try {
+                  const resCity = await cityDb.prepare(citySql).bind(...cityList, ...bindValues).all();
                   if (resCity.results && resCity.results.length > 0) results = resCity.results;
-                }
-              } catch (e) {}
+                } catch (e) {}
+              }
             } else {
               // Priority B: Default Solo Raya Core via DB_SOLO regional shard (Ultra-fast, ~3-10ms)
               const soloDb = env.DB_SOLO || masterDb;
@@ -508,38 +592,25 @@ export default {
                 if (resSolo.results && resSolo.results.length > 0) results = resSolo.results;
               } catch (e) {}
 
-              // Priority C: Nationwide fallback ONLY if substantive tokens are specific (length >= 4) and not scoped to Solo Raya
-              if (!isSoloRayaScope && results.length < 10 && substantiveTokens.some(t => t.length >= 4)) {
-                const nationalSql = `
-                  SELECT id, cluster_name, city, odp_id, lat, lng, status, address
-                  FROM homepass
-                  WHERE ${whereParts.join(" AND ")}
-                  LIMIT 30
-                `;
-                try {
-                  const resNat = await masterDb.prepare(nationalSql).bind(...bindValues).all();
-                  if (resNat.results) {
-                    const seenIds = new Set(results.map(r => r.id));
-                    for (const row of resNat.results) {
-                      if (!seenIds.has(row.id)) {
-                        seenIds.add(row.id);
-                        results.push(row);
-                      }
-                      if (results.length >= 30) break;
-                    }
-                  }
-                } catch (e) {}
-              }
+              // Priority C (pencarian nasional tanpa kota) DIHAPUS Des 2026:
+              // tiap pencarian membaca ~7 juta baris. Area mitra tetap bisa dicari
+              // dengan menyebut kotanya (Priority A).
             }
           }
         }
 
         const payload = {
-          results: results,
+          results: isServer ? results : results.map(publicSearchRow),
           total: results.length,
           query: q,
           database: "xlhomesolo-coverage-db"
         };
+
+        if (results.length > 0 && isServer) {
+          return new Response(JSON.stringify(payload), {
+            headers: { ...corsHeaders, "Cache-Control": "private, no-store" }
+          });
+        }
 
         if (results.length > 0) {
           // Cache in isolate RAM only if there are results
@@ -647,24 +718,18 @@ export default {
               }
             }
 
-            if (foundCity) {
+            const sugCities = foundCity ? exactCities(foundCity) : [];
+            if (sugCities.length > 0) {
               natQuerySql = `
                 SELECT DISTINCT cluster_name, city
                 FROM homepass
-                WHERE city = ? AND cluster_name LIKE ?
+                WHERE city IN (${sugCities.map(() => "?").join(", ")}) AND cluster_name LIKE ?
                 LIMIT 10
               `;
-              params = [foundCity, `%${q}%`];
-            } else {
-              natQuerySql = `
-                SELECT DISTINCT cluster_name, city
-                FROM homepass
-                WHERE cluster_name LIKE ?
-                LIMIT 10
-              `;
-              params = [`${q}%`];
+              params = [...sugCities, `%${q}%`];
             }
-            try {
+            // Tanpa kota: tidak ada pencarian nasional (dulu membaca seluruh tabel).
+            if (natQuerySql) try {
               const resNat = await masterDb.prepare(natQuerySql).bind(...params).all();
               if (resNat.results) {
                 const seen = new Set(results.map(r => `${r.cluster_name}:${r.city}`));
@@ -722,7 +787,7 @@ export default {
       if ((path === "/api/coverage" || path === "/api/search") && request.method === "GET" && url.searchParams.get("lat") && url.searchParams.get("lng")) {
         const latParam = url.searchParams.get("lat");
         const lngParam = url.searchParams.get("lng");
-        return await handleCoordinatesLookup(latParam, lngParam, env, masterDb, corsHeaders, url, ctx);
+        return await handleCoordinatesLookup(latParam, lngParam, env, masterDb, corsHeaders, url, ctx, isServer);
       }
 
       // =========================================================================
@@ -808,7 +873,7 @@ export default {
 /**
  * Handle Coordinates Exact Lookup with Wireless Graceful Degradation
  */
-async function handleCoordinatesLookup(latParam, lngParam, env, masterDb, corsHeaders, url, ctx) {
+async function handleCoordinatesLookup(latParam, lngParam, env, masterDb, corsHeaders, url, ctx, isServer = false) {
   const lat = parseFloat(latParam);
   const lng = parseFloat(lngParam);
 
@@ -823,10 +888,10 @@ async function handleCoordinatesLookup(latParam, lngParam, env, masterDb, corsHe
   const coordKey = `cov:${CACHE_VERSION}:${lat.toFixed(4)},${lng.toFixed(4)}`;
   const memCached = getMemoryCache(coordKey);
   if (memCached) {
-    return new Response(JSON.stringify(memCached), {
+    return new Response(JSON.stringify(isServer ? memCached : publicCoverage(memCached)), {
       headers: {
         ...corsHeaders,
-        "Cache-Control": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400",
+        "Cache-Control": isServer ? "private, no-store" : "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400",
         "X-RAM-Cache": "HIT"
       }
     });
@@ -960,10 +1025,10 @@ async function handleCoordinatesLookup(latParam, lngParam, env, masterDb, corsHe
 
   setMemoryCache(coordKey, responsePayload);
 
-  return new Response(JSON.stringify(responsePayload), {
+  return new Response(JSON.stringify(isServer ? responsePayload : publicCoverage(responsePayload)), {
     headers: {
       ...corsHeaders,
-      "Cache-Control": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400",
+      "Cache-Control": isServer ? "private, no-store" : "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400",
       "X-Edge-Cache": "MISS"
     }
   });
