@@ -12,7 +12,7 @@ export const FAQ_HOME: FaqItem[] = [
   },
   {
     q: "Apakah XL HOME masih ada atau merger dengan First Media?",
-    a: "Tentu saja! XL Home justru semakin besar. Sebelumnya sempat menggunakan nama XL SATU setelah integrasi bersama First Media, kini layanan internet fiber optik rumah kami resmi kembali menggunakan nama <strong>XL Home</strong> dengan jaringan optik XLSMART yang jauh lebih stabil, latensi rendah, dan jangkauan area terluas di Solo Raya.",
+    a: "Tentu saja! XL Home justru semakin besar. Sebelumnya sempat menggunakan nama XL SATU setelah integrasi bersama First Media, kini layanan internet fiber optik rumah kami resmi kembali menggunakan nama <strong>XL Home</strong> dengan jaringan optik XLSMART yang jauh lebih stabil dan jangkauan area terluas di Solo Raya.",
   },
   {
     q: "Berapa harga paket WiFi XL Home per bulan di Solo Raya?",
@@ -44,7 +44,7 @@ export const FAQ_HOME: FaqItem[] = [
   },
   {
     q: "Apakah internet XL Home cocok untuk gaming online dan streaming 4K?",
-    a: 'Sangat cocok! Jalur fiber optik XL Home memiliki latensi (ping) rendah dan routing internasional optimal yang sangat stabil untuk game kompetitif (Valorant, Mobile Legends, Dota 2) serta bebas buffering saat streaming Netflix/YouTube 4K bersamaan. Baca juga panduan <a href="https://xlhomesolo.com/kecepatan-wifi-ideal-keluarga/">kecepatan WiFi ideal keluarga</a> dan <a href="https://xlhomesolo.com/berapa-mbps-untuk-berapa-orang/">panduan Mbps per jumlah orang</a>.',
+    a: 'Sangat cocok! Jalur fiber optik XL Home sangat stabil untuk game kompetitif (Valorant, Mobile Legends, Dota 2) serta bebas buffering saat streaming Netflix/YouTube 4K bersamaan. Baca juga panduan <a href="https://xlhomesolo.com/kecepatan-wifi-ideal-keluarga/">kecepatan WiFi ideal keluarga</a> dan <a href="https://xlhomesolo.com/berapa-mbps-untuk-berapa-orang/">panduan Mbps per jumlah orang</a>.',
   },
   {
     q: "Apakah bisa pasang WiFi XL Home untuk kos, kontrakan, atau mahasiswa di Solo?",

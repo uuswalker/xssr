@@ -282,7 +282,7 @@ export default function Speedtest() {
               <div style={{ height: "100%", width: `${progress}%`, background: phase === "upload" ? "#a78bfa" : "#4ade80", borderRadius: 99, transition: "width 0.15s linear" }} />
             </div>
             <div style={{ textAlign: "center", fontSize: 12, color: "#475569", marginTop: 8 }}>
-              {phase === "ping" && "Mengukur latensi..."}
+              {phase === "ping" && "Menyiapkan tes..."}
               {phase === "download" && "Mengukur kecepatan download..."}
               {phase === "upload" && "Mengukur kecepatan upload..."}
             </div>

@@ -14,7 +14,7 @@ import {
 const items = [
   { text: "100% Fiber Optic", icon: Network },
   { text: "Tanpa FUP (Batas Kuota)", icon: InfinityIcon },
-  { text: "Ping Super Stabil", icon: Activity },
+  { text: "Koneksi Stabil", icon: Activity },
   { text: "Gratis Instalasi", icon: Wrench },
   { text: "Free Vidio & Catchplay", icon: Gift },
   { text: "Teknisi Siap Sedia", icon: Headset },

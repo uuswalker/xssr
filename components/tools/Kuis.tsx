@@ -263,7 +263,7 @@ export default function Kuis() {
                     <strong> Hasil: Fiber Optic XL Home cocok untukmu.</strong>
                   </p>
                   <p style={{ fontSize: 14 }}>
-                    Koneksi kabel paling stabil, latensi rendah untuk gaming &amp;
+                    Koneksi kabel paling stabil, nyaman untuk gaming &amp;
                     video call, kecepatan hingga 1000 Mbps. Mulai Rp185rb/bln
                     (Starter 20).
                   </p>

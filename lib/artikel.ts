@@ -54,7 +54,7 @@ ARTIKEL["panduan-wifi-kos-solo"] = {
       <li><strong>Kos 3–4 Kamar:</strong> Paket <strong>Starter 20 Mbps</strong> (Rp 185.000 /bln) = patungan hanya <strong>~Rp 46.000 / kamar / bulan</strong>.</li>
       <li><strong>Kos 6–8 Kamar (Paling Laris):</strong> Paket <strong>Spark 250 Mbps</strong> (Rp 229.000 /bln) = patungan super murah <strong>~Rp 28.000 / kamar / bulan</strong> (100% Bebas Biaya Pasang).</li>
       <li><strong>Kos Besar 10–15 Kamar:</strong> Paket <strong>Spark 400 Mbps</strong> (Rp 299.000 /bln) = internet kencang bebas lemot saat jam sibuk malam hari.</li>
-      <li><strong>Keunggulan Murni:</strong> 100% Fiber optik, <strong>bebas batas kuota FUP</strong>, dan ping game stabil di bawah 20ms untuk hiburan santai anak kos.</li>
+      <li><strong>Keunggulan Murni:</strong> 100% Fiber optik, <strong>bebas batas kuota FUP</strong>, cocok untuk hiburan anak kos.</li>
     </ul>
   </div>
 
@@ -572,7 +572,7 @@ ARTIKEL["penyebab-wifi-lemot-cara-mengatasi"] = {
       <div class="num">3</div>
       <div>
         <h4>Interferensi Frekuensi Sinyal 2.4 GHz</h4>
-        <p>Banyak perangkat elektronik rumah tangga (microwave, speaker bluetooth, telepon nirkabel, hingga WiFi tetangga) berjalan di frekuensi yang sama yaitu 2.4 GHz. Akibatnya sinyal saling bentrok dan menimbulkan latensi tinggi (lag).</p>
+        <p>Banyak perangkat elektronik rumah tangga (microwave, speaker bluetooth, telepon nirkabel, hingga WiFi tetangga) berjalan di frekuensi yang sama yaitu 2.4 GHz. Akibatnya sinyal saling bentrok dan menimbulkan lag.</p>
       </div>
     </div>
     <div class="cause-item">
@@ -609,7 +609,7 @@ ARTIKEL["penyebab-wifi-lemot-cara-mengatasi"] = {
   <p>Jika Anda sudah mencoba semua langkah di atas namun internet tetap lemot setiap malam hari, masalahnya ada pada infrastruktur ISP Anda. Banyak warga Solo Raya beralih ke <strong>XL Home Fiber</strong> yang menawarkan garansi 100% True Unlimited tanpa FUP dengan kecepatan stabil.</p>
 
   <div class="info-box">
-    <strong>Ingin Cek Apakah Jaringan Rumahmu yang Bermasalah?</strong> Gunakan alat tes kecepatan gratis kami di <a href="/tes-kecepatan/" style="color:#2563eb; font-weight:700;">Tes Kecepatan Internet Solo</a> untuk mengukur download, upload, dan ping secara akurat.
+    <strong>Ingin Cek Apakah Jaringan Rumahmu yang Bermasalah?</strong> Gunakan alat tes kecepatan gratis kami di <a href="/tes-kecepatan/" style="color:#2563eb; font-weight:700;">Tes Kecepatan Internet Solo</a> untuk mengukur kecepatan download dan upload.
   </div>
 
   <div class="cta-box">
@@ -652,9 +652,9 @@ ARTIKEL["kecepatan-wifi-ideal-keluarga"] = {
 
   ogImage: "/images/banner-xlsatu-jadi-xlhome.jpg",
 
-  schemas: [{"@context":"https://schema.org","@type":"Article","headline":"Berapa Kecepatan WiFi Ideal untuk Keluarga? [Tabel Mbps 2026]","description":"Kecepatan WiFi ideal keluarga: tabel lengkap 1-2, 3-4, 5+ orang & aktivitas. Cari tahu 20-400 Mbps cukup untuk berapa orang di rumah.","author":{"@type":"Organization","name":"XL Home Solo Raya"},"publisher":{"@type":"Organization","name":"XL Home Solo Raya"},"datePublished":"2026-08-10","dateModified":"2026-11-18","mainEntityOfPage":"https://xlhomesolo.com/kecepatan-wifi-ideal-keluarga/"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Berapa kecepatan WiFi yang ideal untuk keluarga di rumah?","acceptedAnswer":{"@type":"Answer","text":"Untuk keluarga standar 3–4 orang dengan aktivitas streaming 4K, WFH Zoom, dan sekolah daring bersamaan, kecepatan ideal adalah 100–250 Mbps (seperti paket Spark 250 Mbps). Untuk keluarga kecil 1–2 orang, kecepatan 20–50 Mbps sudah cukup. Sedangkan keluarga besar 5–7 orang dengan smart home disarankan 250–400 Mbps."}},{"@type":"Question","name":"Berapa Mbps WiFi yang dibutuhkan untuk 5 orang?","acceptedAnswer":{"@type":"Answer","text":"Untuk 5 orang dengan rata-rata 10–15 perangkat aktif (HP, laptop, Smart TV, CCTV), kebutuhan bandwidth minimal adalah 150–250 Mbps agar koneksi tidak berebut saat streaming dan meeting online berjalan serentak."}},{"@type":"Question","name":"Apakah rumah dengan IP Camera / CCTV butuh kecepatan lebih tinggi?","acceptedAnswer":{"@type":"Answer","text":"Ya. Setiap kamera CCTV IP mengonsumsi bandwidth upload 2–4 Mbps terus-menerus. Jika di rumah ada 4 unit CCTV, setidaknya dibutuhkan cadangan bandwidth upload 10–16 Mbps. Menggunakan XL Home Fiber sangat ideal karena koneksinya stabil dan tanpa FUP."}},{"@type":"Question","name":"Kenapa anak yang hobi main game online butuh paket minimal 250 Mbps?","acceptedAnswer":{"@type":"Answer","text":"Game online kompetitif seperti Valorant, Mobile Legends, atau Roblox sangat sensitif terhadap latency (ping) dan jitter. Jika ada anggota keluarga lain sedang streaming YouTube 4K di paket kecil, ping game akan melonjak (lag). Paket 250 Mbps memberikan headroom bandwidth yang lega sehingga ping tetap stabil di bawah 20ms."}},{"@type":"Question","name":"Berapa biaya paket WiFi keluarga paling rekomendasi di Solo Raya?","acceptedAnswer":{"@type":"Answer","text":"Paket paling laris dan terbaik untuk keluarga di Solo Raya adalah XL Home Spark 250 Mbps seharga Rp 229.000/bulan (100% Bebas Biaya Pasang, 100% Tanpa FUP). Hubungi WhatsApp Sales Resmi di 0877-7899-9141 untuk pemasangan."}}]}],
+  schemas: [{"@context":"https://schema.org","@type":"Article","headline":"Berapa Kecepatan WiFi Ideal untuk Keluarga? [Tabel Mbps 2026]","description":"Kecepatan WiFi ideal keluarga: tabel lengkap 1-2, 3-4, 5+ orang & aktivitas. Cari tahu 20-400 Mbps cukup untuk berapa orang di rumah.","author":{"@type":"Organization","name":"XL Home Solo Raya"},"publisher":{"@type":"Organization","name":"XL Home Solo Raya"},"datePublished":"2026-08-10","dateModified":"2026-11-18","mainEntityOfPage":"https://xlhomesolo.com/kecepatan-wifi-ideal-keluarga/"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Berapa kecepatan WiFi yang ideal untuk keluarga di rumah?","acceptedAnswer":{"@type":"Answer","text":"Untuk keluarga standar 3–4 orang dengan aktivitas streaming 4K, WFH Zoom, dan sekolah daring bersamaan, kecepatan ideal adalah 100–250 Mbps (seperti paket Spark 250 Mbps). Untuk keluarga kecil 1–2 orang, kecepatan 20–50 Mbps sudah cukup. Sedangkan keluarga besar 5–7 orang dengan smart home disarankan 250–400 Mbps."}},{"@type":"Question","name":"Berapa Mbps WiFi yang dibutuhkan untuk 5 orang?","acceptedAnswer":{"@type":"Answer","text":"Untuk 5 orang dengan rata-rata 10–15 perangkat aktif (HP, laptop, Smart TV, CCTV), kebutuhan bandwidth minimal adalah 150–250 Mbps agar koneksi tidak berebut saat streaming dan meeting online berjalan serentak."}},{"@type":"Question","name":"Apakah rumah dengan IP Camera / CCTV butuh kecepatan lebih tinggi?","acceptedAnswer":{"@type":"Answer","text":"Ya. Setiap kamera CCTV IP mengonsumsi bandwidth upload 2–4 Mbps terus-menerus. Jika di rumah ada 4 unit CCTV, setidaknya dibutuhkan cadangan bandwidth upload 10–16 Mbps. Menggunakan XL Home Fiber sangat ideal karena koneksinya stabil dan tanpa FUP."}},{"@type":"Question","name":"Kenapa anak yang hobi main game online butuh paket minimal 250 Mbps?","acceptedAnswer":{"@type":"Answer","text":"Game online tidak butuh kecepatan besar, tapi butuh koneksi yang tidak berebut dengan perangkat lain. Kalau ada anggota keluarga yang streaming YouTube 4K di paket kecil, game bisa lag. Paket 250 Mbps memberi ruang bandwidth yang lega untuk semua perangkat sekaligus."}},{"@type":"Question","name":"Berapa biaya paket WiFi keluarga paling rekomendasi di Solo Raya?","acceptedAnswer":{"@type":"Answer","text":"Paket paling laris dan terbaik untuk keluarga di Solo Raya adalah XL Home Spark 250 Mbps seharga Rp 229.000/bulan (100% Bebas Biaya Pasang, 100% Tanpa FUP). Hubungi WhatsApp Sales Resmi di 0877-7899-9141 untuk pemasangan."}}]}],
 
-  faqs: [{"q":"Berapa kecepatan WiFi yang ideal untuk keluarga di rumah?","a":"Untuk keluarga standar 3–4 orang dengan aktivitas streaming 4K, WFH Zoom, dan sekolah daring bersamaan, kecepatan ideal adalah 100–250 Mbps (seperti paket Spark 250 Mbps). Untuk keluarga kecil 1–2 orang, kecepatan 20–50 Mbps sudah cukup. Sedangkan keluarga besar 5–7 orang dengan smart home disarankan 250–400 Mbps."},{"q":"Berapa Mbps WiFi yang dibutuhkan untuk 5 orang?","a":"Untuk 5 orang dengan rata-rata 10–15 perangkat aktif (HP, laptop, Smart TV, CCTV), kebutuhan bandwidth minimal adalah 150–250 Mbps agar koneksi tidak berebut saat streaming dan meeting online berjalan serentak."},{"q":"Apakah rumah dengan IP Camera / CCTV butuh kecepatan lebih tinggi?","a":"Ya. Setiap kamera CCTV IP mengonsumsi bandwidth upload 2–4 Mbps terus-menerus. Jika di rumah ada 4 unit CCTV, setidaknya dibutuhkan cadangan bandwidth upload 10–16 Mbps. Menggunakan XL Home Fiber sangat ideal karena koneksinya stabil dan tanpa FUP."},{"q":"Kenapa anak yang hobi main game online butuh paket minimal 250 Mbps?","a":"Game online kompetitif seperti Valorant, Mobile Legends, atau Roblox sangat sensitif terhadap latency (ping) dan jitter. Jika ada anggota keluarga lain sedang streaming YouTube 4K di paket kecil, ping game akan melonjak (lag). Paket 250 Mbps memberikan headroom bandwidth yang lega sehingga ping tetap stabil di bawah 20ms."},{"q":"Berapa biaya paket WiFi keluarga paling rekomendasi di Solo Raya?","a":"Paket paling laris dan terbaik untuk keluarga di Solo Raya adalah XL Home Spark 250 Mbps seharga Rp 229.000/bulan (100% Bebas Biaya Pasang, 100% Tanpa FUP). Hubungi WhatsApp Sales Resmi di 0877-7899-9141 untuk pemasangan."}],
+  faqs: [{"q":"Berapa kecepatan WiFi yang ideal untuk keluarga di rumah?","a":"Untuk keluarga standar 3–4 orang dengan aktivitas streaming 4K, WFH Zoom, dan sekolah daring bersamaan, kecepatan ideal adalah 100–250 Mbps (seperti paket Spark 250 Mbps). Untuk keluarga kecil 1–2 orang, kecepatan 20–50 Mbps sudah cukup. Sedangkan keluarga besar 5–7 orang dengan smart home disarankan 250–400 Mbps."},{"q":"Berapa Mbps WiFi yang dibutuhkan untuk 5 orang?","a":"Untuk 5 orang dengan rata-rata 10–15 perangkat aktif (HP, laptop, Smart TV, CCTV), kebutuhan bandwidth minimal adalah 150–250 Mbps agar koneksi tidak berebut saat streaming dan meeting online berjalan serentak."},{"q":"Apakah rumah dengan IP Camera / CCTV butuh kecepatan lebih tinggi?","a":"Ya. Setiap kamera CCTV IP mengonsumsi bandwidth upload 2–4 Mbps terus-menerus. Jika di rumah ada 4 unit CCTV, setidaknya dibutuhkan cadangan bandwidth upload 10–16 Mbps. Menggunakan XL Home Fiber sangat ideal karena koneksinya stabil dan tanpa FUP."},{"q":"Kenapa anak yang hobi main game online butuh paket minimal 250 Mbps?","a":"Game online tidak butuh kecepatan besar, tapi butuh koneksi yang tidak berebut dengan perangkat lain. Kalau ada anggota keluarga yang streaming YouTube 4K di paket kecil, game bisa lag. Paket 250 Mbps memberi ruang bandwidth yang lega untuk semua perangkat sekaligus."},{"q":"Berapa biaya paket WiFi keluarga paling rekomendasi di Solo Raya?","a":"Paket paling laris dan terbaik untuk keluarga di Solo Raya adalah XL Home Spark 250 Mbps seharga Rp 229.000/bulan (100% Bebas Biaya Pasang, 100% Tanpa FUP). Hubungi WhatsApp Sales Resmi di 0877-7899-9141 untuk pemasangan."}],
 
   hero: {"crumb":"<a href=\"https://xlhomesolo.com/\">Beranda</a> / Kecepatan WiFi Ideal Keluarga","h1":"Berapa Kecepatan WiFi yang Ideal untuk Keluarga di Rumah? (Tabel Mbps 2026)","sub":"Panduan memilih kecepatan internet rumah tangga yang pas sesuai jumlah orang dan aktivitas harian tanpa tebak-tebak & bebas FUP.","meta":"Diperbarui 18 November 2026 • Tim Sales Resmi XL Home Solo Raya"},
 
@@ -730,7 +730,7 @@ ARTIKEL["kecepatan-wifi-ideal-keluarga"] = {
   <ul>
     <li><strong>Streaming Netflix / YouTube 4K Ultra HD:</strong> Membutuhkan <strong>25–35 Mbps</strong> per Smart TV. Jika rumah Anda memiliki 2 Smart TV yang menyala bersamaan, sudah terpakai 50–70 Mbps murni.</li>
     <li><strong>Video Call / Zoom Meeting WFH (HD):</strong> Membutuhkan <strong>5–10 Mbps</strong> download dan <strong>5–10 Mbps</strong> upload stabil.</li>
-    <li><strong>Gaming Online (Valorant, Mobile Legends, Genshin Impact):</strong> Hanya memakai <strong>3–5 Mbps</strong>, namun wajib memiliki latency stabil (<20ms). Paket berkecepatan 250 Mbps+ memastikan ping game tidak terganggu saat TV sedang memutar video.</li>
+    <li><strong>Gaming Online (Valorant, Mobile Legends, Genshin Impact):</strong> Hanya memakai <strong>3–5 Mbps</strong>, namun butuh koneksi yang tidak berebut. Paket 250 Mbps+ membantu game tetap lancar saat TV sedang memutar video.</li>
     <li><strong>CCTV IP Camera Rumah (Cloud Recording):</strong> Memakan <strong>2–4 Mbps</strong> upload konstan per unit kamera 24 jam sehari.</li>
     <li><strong>Browsing, Social Media (Instagram, TikTok):</strong> Membutuhkan <strong>3–5 Mbps</strong> per ponsel.</li>
   </ul>
@@ -922,7 +922,7 @@ ARTIKEL["internet-rakyat-vs-xl-home"] = {
           <td style="padding:10px; font-weight:700; color:#037e64;">Luas &amp; Aktif di 5 Wilayah: Solo, Sukoharjo, Karanganyar, Boyolali, Klaten</td>
         </tr>
         <tr style="background:#f8fafc;">
-          <td style="padding:10px; font-weight:700;">Kestabilan Ping &amp; Cuaca</td>
+          <td style="padding:10px; font-weight:700;">Pengaruh Cuaca</td>
           <td style="padding:10px;">Rentan interferensi sinyal radio saat hujan deras</td>
           <td style="padding:10px; font-weight:700; color:#037e64;">Sangat Stabil (Kabel optik kebal cuaca dan hujan deras)</td>
         </tr>
@@ -933,7 +933,7 @@ ARTIKEL["internet-rakyat-vs-xl-home"] = {
   <h2>1. Memahami Teknologi: 5G FWA vs Fiber Optik Murni (FTTH)</h2>
   <p>Pembeda paling fundamental antara kedua penyedia layanan ini terletak pada media transmisi data:</p>
   <ul>
-    <li><strong>Internet Rakyat menggunakan teknologi 5G FWA (Fixed Wireless Access):</strong> Internet dikirimkan melalui gelombang radio frekuensi 1,4 GHz dari menara pemancar ke antena/modem penerima di atap rumah Anda. Keuntungannya adalah biaya gelar infrastruktur sangat murah. Namun, kelemahannya adalah kapasitas menara dibagi (<em>shared bandwidth</em>) bersama seluruh pengguna di radius pemancar tersebut. Jika banyak tetangga memakai internet bersamaan atau terjadi cuaca ekstrem, kecepatan dan ping bisa berfluktuasi secara tajam.</li>
+    <li><strong>Internet Rakyat menggunakan teknologi 5G FWA (Fixed Wireless Access):</strong> Internet dikirimkan melalui gelombang radio frekuensi 1,4 GHz dari menara pemancar ke antena/modem penerima di atap rumah Anda. Keuntungannya adalah biaya gelar infrastruktur sangat murah. Namun, kelemahannya adalah kapasitas menara dibagi (<em>shared bandwidth</em>) bersama seluruh pengguna di radius pemancar tersebut. Jika banyak tetangga memakai internet bersamaan atau terjadi cuaca ekstrem, kecepatan bisa berfluktuasi.</li>
     <li><strong>XL Home menggunakan kabel Fiber Optik Murni (Fiber To The Home):</strong> Sinyal internet ditransmisikan menggunakan serat kaca optik fisik berkecepatan cahaya langsung dari tiang distribusi (ODP) ke modem di ruang keluarga Anda. Kabel optik memiliki kapasitas pita data raksasa, dan 100% kebal terhadap gangguan gelombang radio atau petir saat musim hujan di Solo.</li>
   </ul>
 
@@ -959,7 +959,7 @@ ARTIKEL["internet-rakyat-vs-xl-home"] = {
       <ul style="padding-left:18px; font-size:13.5px; color:#1e293b; line-height:1.6;">
         <li>Keluarga aktif dengan 3–8 orang anggota rumah atau usaha online.</li>
         <li>Membutuhkan koneksi super mulus untuk meeting Zoom WFH, video call, dan Smart TV streaming 4K tanpa buffering.</li>
-        <li>Gamers kompetitif yang membutuhkan ping rendah stabil (&lt;15ms) ke server game.</li>
+        <li>Gamer yang butuh koneksi stabil untuk main online.</li>
         <li>Ingin kepastian pasang cepat dalam 1–3 hari kerja tanpa antre berbulan-bulan.</li>
       </ul>
     </div>
@@ -1024,9 +1024,9 @@ ARTIKEL["250-mbps-untuk-berapa-orang"] = {
 
   ogImage: "/images/banner-xlsatu-jadi-xlhome.jpg",
 
-  schemas: [{"@context":"https://schema.org","@type":"Article","headline":"250 Mbps untuk Berapa Orang? Panduan Lengkap + Tabel Aktivitas","description":"Kecepatan 250 Mbps sangat ideal untuk 6 hingga 10 orang anggota keluarga atau 15 hingga 25 perangkat aktif sekaligus tanpa buffering, lengkap dengan simulasi pemakaian per aktivitas.","author":{"@type":"Organization","name":"XL Home Solo Raya"},"publisher":{"@type":"Organization","name":"XL Home Solo Raya"},"datePublished":"2026-09-17","dateModified":"2026-11-12","mainEntityOfPage":"https://xlhomesolo.com/250-mbps-untuk-berapa-orang/"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"250 Mbps untuk berapa orang?","acceptedAnswer":{"@type":"Answer","text":"Kecepatan internet 250 Mbps sangat ideal untuk 6 hingga 10 orang anggota keluarga atau 15 hingga 25 perangkat aktif sekaligus tanpa risiko buffering. Sangat cukup untuk 4-5 TV 4K, Zoom meeting bersamaan, dan gaming kompetitif."}},{"@type":"Question","name":"Apakah 250 Mbps cukup untuk streaming 4K di beberapa TV?","acceptedAnswer":{"@type":"Answer","text":"Ya. Satu streaming 4K butuh 15—25 Mbps, jadi 250 Mbps menampung 4—5 TV 4K yang menyala bersamaan dan masih sisa untuk HP dan laptop. Untuk 1—2 TV 4K plus pemakaian normal, 250 Mbps sangat longgar."}},{"@type":"Question","name":"Apakah 250 Mbps cukup untuk gaming sambil streaming?","acceptedAnswer":{"@type":"Answer","text":"Cukup. Gaming online hanya butuh 5—25 Mbps — yang penting latensi rendah khas fiber optik. Sisa 200+ Mbps masih menampung streaming 4K dan video call di perangkat lain tanpa rebutan."}},{"@type":"Question","name":"Kapan 250 Mbps kurang dan perlu naik ke 350—400 Mbps?","acceptedAnswer":{"@type":"Answer","text":"Naik kelas kalau penghuni 10+ orang dengan pemakaian berat serentak setiap malam, ada kreator yang upload file besar rutin, atau rumah kos dengan puluhan perangkat aktif. Kalau untuk rumah tangga menengah, 250 Mbps sudah sweet spot paling hemat."}},{"@type":"Question","name":"Berapa harga paket XL Home 250 Mbps di Solo Raya?","acceptedAnswer":{"@type":"Answer","text":"Paket XL Home Spark 250 Mbps (kecepatan normal 100 Mbps + Speed Booster promo hingga 250 Mbps) dibanderol hanya Rp229.000/bulan (belum PPN), sudah termasuk gratis biaya instalasi Rp 0 dan pinjam modem WiFi fiber optik."}}]}],
+  schemas: [{"@context":"https://schema.org","@type":"Article","headline":"250 Mbps untuk Berapa Orang? Panduan Lengkap + Tabel Aktivitas","description":"Kecepatan 250 Mbps sangat ideal untuk 6 hingga 10 orang anggota keluarga atau 15 hingga 25 perangkat aktif sekaligus tanpa buffering, lengkap dengan simulasi pemakaian per aktivitas.","author":{"@type":"Organization","name":"XL Home Solo Raya"},"publisher":{"@type":"Organization","name":"XL Home Solo Raya"},"datePublished":"2026-09-17","dateModified":"2026-11-12","mainEntityOfPage":"https://xlhomesolo.com/250-mbps-untuk-berapa-orang/"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"250 Mbps untuk berapa orang?","acceptedAnswer":{"@type":"Answer","text":"Kecepatan internet 250 Mbps sangat ideal untuk 6 hingga 10 orang anggota keluarga atau 15 hingga 25 perangkat aktif sekaligus tanpa risiko buffering. Sangat cukup untuk 4-5 TV 4K, Zoom meeting bersamaan, dan gaming kompetitif."}},{"@type":"Question","name":"Apakah 250 Mbps cukup untuk streaming 4K di beberapa TV?","acceptedAnswer":{"@type":"Answer","text":"Ya. Satu streaming 4K butuh 15—25 Mbps, jadi 250 Mbps menampung 4—5 TV 4K yang menyala bersamaan dan masih sisa untuk HP dan laptop. Untuk 1—2 TV 4K plus pemakaian normal, 250 Mbps sangat longgar."}},{"@type":"Question","name":"Apakah 250 Mbps cukup untuk gaming sambil streaming?","acceptedAnswer":{"@type":"Answer","text":"Cukup. Gaming online hanya butuh 5—25 Mbps. Sisa 200+ Mbps masih menampung streaming 4K dan video call di perangkat lain tanpa rebutan."}},{"@type":"Question","name":"Kapan 250 Mbps kurang dan perlu naik ke 350—400 Mbps?","acceptedAnswer":{"@type":"Answer","text":"Naik kelas kalau penghuni 10+ orang dengan pemakaian berat serentak setiap malam, ada kreator yang upload file besar rutin, atau rumah kos dengan puluhan perangkat aktif. Kalau untuk rumah tangga menengah, 250 Mbps sudah sweet spot paling hemat."}},{"@type":"Question","name":"Berapa harga paket XL Home 250 Mbps di Solo Raya?","acceptedAnswer":{"@type":"Answer","text":"Paket XL Home Spark 250 Mbps (kecepatan normal 100 Mbps + Speed Booster promo hingga 250 Mbps) dibanderol hanya Rp229.000/bulan (belum PPN), sudah termasuk gratis biaya instalasi Rp 0 dan pinjam modem WiFi fiber optik."}}]}],
 
-  faqs: [{"q":"250 Mbps untuk berapa orang?","a":"Kecepatan internet 250 Mbps sangat ideal untuk 6 hingga 10 orang anggota keluarga atau 15 hingga 25 perangkat aktif sekaligus tanpa risiko buffering. Sangat cukup untuk 4-5 TV 4K, Zoom meeting bersamaan, dan gaming kompetitif."},{"q":"Apakah 250 Mbps cukup untuk streaming 4K di beberapa TV?","a":"Ya. Satu streaming 4K butuh 15—25 Mbps, jadi 250 Mbps menampung 4—5 TV 4K yang menyala bersamaan dan masih sisa untuk HP dan laptop. Untuk 1—2 TV 4K plus pemakaian normal, 250 Mbps sangat longgar."},{"q":"Apakah 250 Mbps cukup untuk gaming sambil streaming?","a":"Cukup. Gaming online hanya butuh 5—25 Mbps — yang penting latensi rendah khas fiber optik. Sisa 200+ Mbps masih menampung streaming 4K dan video call di perangkat lain tanpa rebutan."},{"q":"Kapan 250 Mbps kurang dan perlu naik ke 350—400 Mbps?","a":"Naik kelas kalau penghuni 10+ orang dengan pemakaian berat serentak setiap malam, ada kreator yang upload file besar rutin, atau rumah kos dengan puluhan perangkat aktif. Kalau untuk rumah tangga menengah, 250 Mbps sudah sweet spot paling hemat."},{"q":"Berapa harga paket XL Home 250 Mbps di Solo Raya?","a":"Paket XL Home Spark 250 Mbps (kecepatan normal 100 Mbps + Speed Booster promo hingga 250 Mbps) dibanderol hanya Rp229.000/bulan (belum PPN), sudah termasuk gratis biaya instalasi Rp 0 dan pinjam modem WiFi fiber optik."}],
+  faqs: [{"q":"250 Mbps untuk berapa orang?","a":"Kecepatan internet 250 Mbps sangat ideal untuk 6 hingga 10 orang anggota keluarga atau 15 hingga 25 perangkat aktif sekaligus tanpa risiko buffering. Sangat cukup untuk 4-5 TV 4K, Zoom meeting bersamaan, dan gaming kompetitif."},{"q":"Apakah 250 Mbps cukup untuk streaming 4K di beberapa TV?","a":"Ya. Satu streaming 4K butuh 15—25 Mbps, jadi 250 Mbps menampung 4—5 TV 4K yang menyala bersamaan dan masih sisa untuk HP dan laptop. Untuk 1—2 TV 4K plus pemakaian normal, 250 Mbps sangat longgar."},{"q":"Apakah 250 Mbps cukup untuk gaming sambil streaming?","a":"Cukup. Gaming online hanya butuh 5—25 Mbps. Sisa 200+ Mbps masih menampung streaming 4K dan video call di perangkat lain tanpa rebutan."},{"q":"Kapan 250 Mbps kurang dan perlu naik ke 350—400 Mbps?","a":"Naik kelas kalau penghuni 10+ orang dengan pemakaian berat serentak setiap malam, ada kreator yang upload file besar rutin, atau rumah kos dengan puluhan perangkat aktif. Kalau untuk rumah tangga menengah, 250 Mbps sudah sweet spot paling hemat."},{"q":"Berapa harga paket XL Home 250 Mbps di Solo Raya?","a":"Paket XL Home Spark 250 Mbps (kecepatan normal 100 Mbps + Speed Booster promo hingga 250 Mbps) dibanderol hanya Rp229.000/bulan (belum PPN), sudah termasuk gratis biaya instalasi Rp 0 dan pinjam modem WiFi fiber optik."}],
 
   hero: {"crumb":"<a href=\"https://xlhomesolo.com/\">Beranda</a> / 250 Mbps untuk Berapa Orang","h1":"250 Mbps untuk Berapa Orang? Panduan Lengkap + Tabel Aktivitas","sub":"Hitungan jujur: berapa pengguna aktif, berapa TV 4K, dan simulasi kebutuhan — plus paket XL Home Spark 250 Mbps Solo Raya.","meta":"Diperbarui 12 November 2026 • Tim XL Home Solo Raya"},
 
@@ -1043,7 +1043,7 @@ ARTIKEL["250-mbps-untuk-berapa-orang"] = {
     </p>
     <ul style="margin: 0; padding-left: 20px; line-height: 1.6; font-size: 14px; color: #1e3a2b;">
       <li><strong>Streaming 4K:</strong> Mampu memutar 4—5 Smart TV layar 4K secara bersamaan (kebutuhan 15–25 Mbps/TV).</li>
-      <li><strong>WFH & Zoom:</strong> Meeting video HD lancar untuk beberapa orang sekaligus dengan latensi fiber rendah.</li>
+      <li><strong>WFH & Zoom:</strong> Meeting video HD lancar untuk beberapa orang sekaligus.</li>
       <li><strong>Gaming Pro:</strong> Koneksi fiber yang stabil dan 100% tanpa FUP.</li>
       <li><strong>CCTV & Smart Home:</strong> Sisa bandwidth sangat longgar untuk standby puluhan sensor IoT dan CCTV cloud.</li>
     </ul>
@@ -1058,7 +1058,7 @@ ARTIKEL["250-mbps-untuk-berapa-orang"] = {
     <tr><td>Streaming 4K (Netflix/YouTube/Disney+)</td><td>15—25 Mbps</td></tr>
     <tr><td>Streaming HD 1080p</td><td>5—8 Mbps</td></tr>
     <tr><td>Video call / meeting online (HD)</td><td>3—4 Mbps</td></tr>
-    <tr><td>Gaming online</td><td>5—25 Mbps (yang penting ping rendah)</td></tr>
+    <tr><td>Gaming online</td><td>5—25 Mbps</td></tr>
     <tr><td>Browsing & media sosial</td><td>1—5 Mbps</td></tr>
     <tr><td>Smart home / sensor / standby</td><td>di bawah 1 Mbps</td></tr>
   </table>
@@ -1838,7 +1838,7 @@ ARTIKEL['wfh-angkringan-solo-xl-home'] = {
     <p>Budaya bekerja jarak jauh <em>(work from anywhere)</em> di Solo Raya berkembang sangat pesat. Mulai dari kafe di sepanjang Jalan Slamet Riyadi, wedangan modern Manahan, hingga area hunian di Solo Baru, Colomadu, dan Jebres kini ramai diisi para <em>freelancer</em>, tim startup, dan profesional digital.</p>
 
     <h2>Tantangan Koneksi Saat Bekerja Remote</h2>
-    <p>Mengandalkan WiFi publik di ruang terbuka sering kali menghadapi kendala serius: koneksi lambat saat ramai pengunjung, ping tinggi saat Zoom meeting, hingga risiko keamanan data perbankan atau proyek rahasia kantor. Sebaliknya, terus-menerus melakukan <em>tethering</em> dari ponsel seluler pribadi akan membuat paket data boncos dalam beberapa hari.</p>
+    <p>Mengandalkan WiFi publik di ruang terbuka sering kali menghadapi kendala serius: koneksi lambat saat ramai pengunjung, Zoom meeting patah-patah, hingga risiko keamanan data perbankan atau proyek rahasia kantor. Sebaliknya, terus-menerus melakukan <em>tethering</em> dari ponsel seluler pribadi akan membuat paket data boncos dalam beberapa hari.</p>
 
     <h2>Solusi Cerdas: Ekosistem Internet XL Home Fiber</h2>
     <p>Sebagai evolusi dari inovasi konvergensi XL SATU, XL Home memberikan solusi terpadu bagi warga Solo Raya yang mendambakan produktivitas maksimal:</p>
@@ -1858,7 +1858,7 @@ ARTIKEL['wfh-angkringan-solo-xl-home'] = {
         <ul>
           <li><strong>Fiber Optik 100% Tanpa FUP</strong> di rumah — koneksi stabil sepanjang bulan.</li>
           <li><strong>Bonus Kuota Seluler Bersama</strong> untuk dipakai laptop saat kerja di kafe/angkringan.</li>
-          <li><strong>Ping Rendah & Super Stabil</strong> untuk meeting internasional & push code GitHub.</li>
+          <li><strong>Koneksi Stabil</strong> untuk meeting internasional & push code GitHub.</li>
           <li><strong>Satu Tagihan Terpadu</strong> yang jauh lebih hemat hingga ratusan ribu rupiah per bulan.</li>
         </ul>
       </div>
@@ -2005,7 +2005,7 @@ ARTIKEL['rahasia-fup-internet-rumah'] = {
       <strong>Bebas Batasan Kuota:</strong> <strong>XL Home Fiber</strong> (d/h XL SATU Fiber) memberikan jaminan transparansi <strong>100% Tanpa FUP</strong>. Anda membayar biaya langganan flat untuk kecepatan penuh tanpa penurunan kualitas di tanggal tua.
     </div>
 
-    <p>Pernahkah Anda mengalami fenomena aneh di rumah: saat awal bulan internet terasa sangat kencang, namun tepat memasuki minggu ketiga atau akhir bulan, streaming YouTube mendadak buffering berulang kali, panggilan video Zoom patah-patah, dan ping game online melonjak drastis?</p>
+    <p>Pernahkah Anda mengalami fenomena aneh di rumah: saat awal bulan internet terasa sangat kencang, namun tepat memasuki minggu ketiga atau akhir bulan, streaming YouTube mendadak buffering berulang kali, panggilan video Zoom patah-patah, dan game online nge-lag?</p>
 
     <p>Fenomena ini bukan sekadar kebetulan teknis semata, melainkan akibat dari kebijakan terselubung yang disebut <strong>FUP (Fair Usage Policy)</strong> atau Batas Pemakaian Wajar.</p>
 
@@ -2176,10 +2176,6 @@ ARTIKEL['eksperimen-game-streaming-zoom-bersamaan'] = {
       a: "Sangat sanggup! Dengan kecepatan hingga 250 Mbps dan koneksi fiber yang stabil, koneksi dapat menampung hingga 15-20 perangkat secara bersamaan untuk game online, streaming 4K, dan video conference."
     },
     {
-      q: "Berapa ping internet XL Home Fiber saat bermain game online seperti Valorant atau Mobile Legends?",
-      a: "Rata-rata ping jaringan fiber optik murni XL Home di kawasan Solo Raya berkisar antara 8 ms hingga 18 ms ke server Jakarta/Singapura, bebas jitter dan rubber-banding."
-    },
-    {
       q: "Apakah kecepatan upload XL Home sama cepatnya dengan download?",
       a: "Ya! XL Home Fiber memakai kabel fiber optik langsung ke rumah dengan koneksi yang stabil, sehingga meeting video dan kirim file besar tidak saling berebut bandwidth."
     },
@@ -2197,10 +2193,10 @@ ARTIKEL['eksperimen-game-streaming-zoom-bersamaan'] = {
   headerCta: 'https://wa.me/6287778999141?text=Halo%20Sales%20XL%20Home%20Solo,%20saya%20mau%20pasang%20paket%20Spark%20250%20Mbps%20untuk%20game%20dan%20keluarga',
   bodyHtml: `
     <div class="info-box">
-      <strong>Hasil Pengujian Riil:</strong> Paket <strong>XL Home Fiber Spark 250 Mbps</strong> (evolusi resmi XL SATU Fiber) diuji pada kondisi beban ekstrem multi-perangkat. Hasilnya: <em>ping</em> game tetap hijau stabil, streaming 4K tanpa buffering, dan video call Zoom jernih tanpa putus.
+      <strong>Hasil Pengujian Riil:</strong> Paket <strong>XL Home Fiber Spark 250 Mbps</strong> (evolusi resmi XL SATU Fiber) diuji pada kondisi beban ekstrem multi-perangkat. Hasilnya: game tetap lancar, streaming 4K tanpa buffering, dan video call Zoom jernih tanpa putus.
     </div>
 
-    <p>Memilih paket WiFi untuk keluarga dengan berbagai macam kebutuhan sering kali memicu konflik harian. Anak sulung butuh koneksi tanpa jeda dan <em>ping</em> rendah untuk bertanding <em>game online</em> kompetitif. Ibu dan anak kedua gemar maraton drama seri resolusi 4K di Smart TV ruang keluarga. Sementara itu, ayah harus melakukan presentasi video penting via Zoom dengan rekan kerja kantor.</p>
+    <p>Memilih paket WiFi untuk keluarga dengan berbagai macam kebutuhan sering kali memicu konflik harian. Anak sulung butuh koneksi tanpa jeda untuk bertanding <em>game online</em> kompetitif. Ibu dan anak kedua gemar maraton drama seri resolusi 4K di Smart TV ruang keluarga. Sementara itu, ayah harus melakukan presentasi video penting via Zoom dengan rekan kerja kantor.</p>
 
     <p>Pertanyaan besarnya: <strong>Apakah ada satu paket internet rumah yang kuat menopang ketiga aktivitas rakus kuota dan bandwidth ini secara bersamaan tanpa penurunan performa?</strong></p>
 
@@ -2211,7 +2207,7 @@ ARTIKEL['eksperimen-game-streaming-zoom-bersamaan'] = {
       <div class="step-num"><i class="fas fa-gamepad" style="font-size: 14px;"></i></div>
       <div>
         <h4>Skenario 1: PC Gaming Kompetitif (Genshin Impact & Valorant)</h4>
-        <p>Menjalankan pertandingan online intensif sambil melakukan background download update game di Steam. Target uji: Memastikan <em>in-game latency</em> tetap di bawah 20ms tanpa gejala patah-patah (<em>jitter</em> atau <em>rubber-banding</em>).</p>
+        <p>Menjalankan pertandingan online intensif sambil melakukan background download update game di Steam. Target uji: memastikan game tetap lancar tanpa patah-patah.</p>
       </div>
     </div>
 
@@ -2234,7 +2230,6 @@ ARTIKEL['eksperimen-game-streaming-zoom-bersamaan'] = {
     <h2>Hasil Uji Coba: Mengapa XL Home Begitu Tangguh?</h2>
     <p>Seluruh ketiga aktivitas dijalankan serentak selama 2 jam nonstop. Hasilnya sangat mengesankan:</p>
     <ul>
-      <li><strong>Latency Gaming Stabil di 12-16 ms:</strong> Jaringan fiber optik murni 100% dari tiang hingga ke dalam rumah menjamin transmisi paket data langsung ke gateway server tanpa hambatan sinyal radio.</li>
       <li><strong>Zero Buffering di Smart TV 4K:</strong> Alokasi bandwidth 250 Mbps memberikan ruang lega (<em>headroom</em>) yang jauh melampaui kebutuhan rata-rata streaming 4K (yang umumnya hanya menyerap 25-30 Mbps).</li>
       <li><strong>Koneksi Zoom Jernih Berkat Upload yang Stabil:</strong> Koneksi fiber optik langsung ke rumah membuat kirim video kamera berjalan mulus tanpa mengorbankan perangkat lain.</li>
     </ul>
@@ -2266,10 +2261,6 @@ ARTIKEL['eksperimen-game-streaming-zoom-bersamaan'] = {
     <div class="faq-item">
       <h3>Apakah paket XL Home Spark 250 Mbps sanggup untuk multi-device berat secara bersamaan?</h3>
       <p>Sangat sanggup! Dengan kecepatan hingga 250 Mbps dan koneksi fiber yang stabil, koneksi dapat menampung hingga 15-20 perangkat secara bersamaan untuk game online, streaming 4K, dan video conference.</p>
-    </div>
-    <div class="faq-item">
-      <h3>Berapa ping internet XL Home Fiber saat bermain game online seperti Valorant atau Mobile Legends?</h3>
-      <p>Rata-rata ping jaringan fiber optik murni XL Home di kawasan Solo Raya berkisar antara 8 ms hingga 18 ms ke server Jakarta/Singapura, bebas jitter dan rubber-banding.</p>
     </div>
     <div class="faq-item">
       <h3>Apakah kecepatan upload XL Home sama cepatnya dengan download?</h3>
@@ -2563,7 +2554,7 @@ ARTIKEL["cara-berhenti-langganan-indihome-biznet-pindah-xl-home-solo"] = {
   <h2>Keuntungan Memilih XL Home Fiber Solo Raya</h2>
 
   <ul>
-    <li><strong>100% True Unlimited Tanpa FUP:</strong> Nonton streaming 4K di Smart TV, gaming latensi rendah, download ribuan GB tanpa pernah khawatir kecepatan turun di akhir bulan.</li>
+    <li><strong>100% True Unlimited Tanpa FUP:</strong> Nonton streaming 4K di Smart TV, gaming online, download ribuan GB tanpa pernah khawatir kecepatan turun di akhir bulan.</li>
     <li><strong>Gratis Biaya Pasang Rp 0:</strong> Pendaftaran lewat Layanan Sales Resmi tidak dipungut biaya registrasi sepeser pun.</li>
     <li><strong>Modem WiFi Gigabit Dual-Band Gratis:</strong> Dipinjamkan perangkat modern berkecepatan tinggi yang mendukung frekuensi 2.4 GHz dan 5 GHz secara simultan.</li>
     <li><strong>Sales & Support Lokal Solo Raya Responsif:</strong> Dikelola langsung oleh tim sales lokal Solo Raya via WhatsApp <a href="https://wa.me/6287778999141" style="font-weight:700; color:#2563eb;">0877-7899-9141</a>, bukan bot mesin yang memusingkan.</li>
@@ -3642,7 +3633,7 @@ ARTIKEL["perbedaan-paket-layanan-xl-home"] = {
     <p>Apapun sebutan yang Anda gunakan, kualitas layanan internet kabel ini memiliki keunggulan mutlak dibanding provider kabel konvensional:</p>
     <ol>
       <li><strong>100% Unlimited Tanpa FUP:</strong> Bebas dari batasan kuota pemakaian wajar. Kecepatan tidak akan pernah diturunkan secara sepihak di akhir bulan.</li>
-      <li><strong>kecepatan stabil:</strong> Kecepatan <em>Download</em> dan <em>Upload</em> setara. Sangat stabil untuk video call Zoom, live streaming TikTok/YouTube, upload konten berat, hingga gaming tanpa lonjakan ping.</li>
+      <li><strong>kecepatan stabil:</strong> Kecepatan <em>Download</em> dan <em>Upload</em> setara. Sangat stabil untuk video call Zoom, live streaming TikTok/YouTube, upload konten berat, hingga gaming online.</li>
       <li><strong>GRATIS Biaya Pemasangan:</strong> Tidak dikenakan biaya penarikan kabel atau biaya sewa router modem untuk pemasangan paket promo bulan ini.</li>
       <li><strong>Dukungan Sales Lokal Solo Raya:</strong> Kami memiliki tim sales dan teknisi lokal yang sigap melayani wilayah Kota Surakarta, Sukoharjo, Karanganyar, Boyolali, dan Klaten.</li>
     </ol>
@@ -3990,7 +3981,7 @@ ARTIKEL["panduan-fiber-vs-wireless"] = {
           "name": "Apa perbedaan utama internet fiber optic dan wireless?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Fiber optic menggunakan kabel serat kaca yang ditarik langsung ke rumah, memberikan kecepatan stabil 100-400 Mbps murni tanpa FUP dan latency sangat rendah (3-8ms). Wireless menggunakan sinyal radio nirkabel (FWA), ideal untuk lokasi perumahan baru atau pinggiran kota yang belum terjangkau tiang kabel fiber."
+            "text": "Fiber optic menggunakan kabel serat kaca yang ditarik langsung ke rumah, memberikan kecepatan stabil 100-400 Mbps murni tanpa FUP. Wireless menggunakan sinyal radio nirkabel (FWA), ideal untuk lokasi perumahan baru atau pinggiran kota yang belum terjangkau tiang kabel fiber."
           }
         },
         {
@@ -4330,7 +4321,7 @@ ARTIKEL["panduan-warna-tiang-wifi-xl-home-jarak-kabel"] = {
       <div class="step-num">1</div>
       <div>
         <h4>Zona Ideal: Jarak 0 – 100 Meter (Sangat Direkomendasikan)</h4>
-        <p>Jarak tiang berada tepat di depan rumah atau seberang jalan. Redaman optik sangat rendah (di bawah -18 dBm), ping game super rendah, dan instalasi teknisi bisa selesai dalam waktu 1 jam saja.</p>
+        <p>Jarak tiang berada tepat di depan rumah atau seberang jalan. Redaman optik sangat rendah (di bawah -18 dBm), dan instalasi teknisi bisa selesai dalam waktu 1 jam saja.</p>
       </div>
     </div>
 
@@ -4485,10 +4476,10 @@ ARTIKEL["wifi-untuk-live-streaming-jualan-solo"] = {
         <div class="info-box" style="background:#eff6ff; border-left:4px solid #2563eb; padding:18px 20px; border-radius:8px; margin:0 0 24px 0;">
       <strong style="color:#1e40af; font-size:16px;">🏆 Rekomendasi Provider WiFi Terbaik untuk Live Streaming Jualan di Solo Raya (Update 2026)</strong>
       <p style="margin:8px 0 10px 0; color:#1e293b; font-size:14.5px; line-height:1.65;">
-        Untuk siaran langsung TikTok Shop Live &amp; Shopee Live tanpa patah-patah (<em>anti-lag</em>), kunci teknis utamanya adalah <strong>Kecepatan Upload yang Stabil</strong>, <strong>Latency/Ping Rendah (&lt; 20ms)</strong>, dan <strong>100% Bebas FUP</strong>. Berikut urutan rekomendasi provider di Solo Raya:
+        Untuk siaran langsung TikTok Shop Live &amp; Shopee Live tanpa patah-patah (<em>anti-lag</em>), kunci teknis utamanya adalah <strong>Kecepatan Upload yang Stabil</strong> dan <strong>100% Bebas FUP</strong>. Berikut urutan rekomendasi provider di Solo Raya:
       </p>
       <ol style="margin:0; padding-left:18px; color:#1e293b; font-size:14px; line-height:1.7;">
-        <li><strong>XL Home Fiber Spark 250 Mbps (Pilihan #1 Paling Direkomendasikan &amp; Best Value):</strong> Kecepatan hingga 250 Mbps, 100% bebas FUP, ping stabil &lt;15ms. Biaya hanya <strong>Rp 229.000/bln</strong> (Gratis Pasang Rp 0). Sanggup menopang hingga 4–6 akun live streaming resolusi Full HD 1080p 60fps serentak tanpa <em>dropped frame</em>!</li>
+        <li><strong>XL Home Fiber Spark 250 Mbps (Pilihan #1 Paling Direkomendasikan &amp; Best Value):</strong> Kecepatan hingga 250 Mbps, 100% bebas FUP. Biaya hanya <strong>Rp 229.000/bln</strong> (Gratis Pasang Rp 0). Sanggup menopang hingga 4–6 akun live streaming resolusi Full HD 1080p 60fps serentak tanpa <em>dropped frame</em>!</li>
         <li><strong>Biznet Home:</strong> Koneksi fiber yang mapan, paket mulai Rp 250rb/bln (100 Mbps); paket termurahnya wajib bayar 3 bulan di awal.</li>
         <li><strong>MyRepublic:</strong> Kecepatan upload-nya kuat (juara Upload Speed Opensignal, Okt 2026), cocok untuk gamer/seller, paket MyRepublic Neo mulai Rp233.100/bln (belum PPN, Jan 2026); cek dulu ketersediaan jaringannya di alamat Anda.</li>
         <li><strong>IndiHome / EZnet:</strong> Pilihan paket dan ketentuan pemakaian berbeda-beda; tanyakan kecepatan upload dan batas pemakaian sebelum dipakai live berjam-jam setiap hari.</li>
@@ -5654,7 +5645,7 @@ ARTIKEL["wifi-tanpa-kabel-solo"] = {
       <div class="compare-card">
         <h4 style="color: #2563eb;"><i class="fas fa-network-wired"></i> Kapan Tetap Harus Memilih Fiber Optik?</h4>
         <ul>
-          <li>Jika di depan pagar rumah Anda sudah berdiri tiang ODP kabel fiber optik, memilih <strong>XL Home Fiber</strong> tetap menjadi opsi nomor satu untuk latency ping ultra-rendah (<10ms) dan kecepatan stabil 100-400 Mbps.</li>
+          <li>Jika di depan pagar rumah Anda sudah berdiri tiang ODP kabel fiber optik, memilih <strong>XL Home Fiber</strong> tetap menjadi opsi nomor satu untuk kecepatan stabil 100-400 Mbps.</li>
           <li>Namun, jika tiang fiber belum tersedia atau jarak kabel melebihi batas 200 meter, <strong>WiFi Tanpa Kabel</strong> adalah solusi terbaik tanpa kompromi!</li>
         </ul>
       </div>
@@ -6365,7 +6356,7 @@ ARTIKEL["pasang-wifi-perumahan-gremet-manahan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Promo Biaya Pasang Rp 0:</strong> Gratis biaya instalasi teknisi dan sudah dipinjamkan modem router Wi-Fi fiber canggih siap pakai.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -6525,7 +6516,7 @@ ARTIKEL["pasang-wifi-perumahan-klodran-indah-colomadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Promo Biaya Pasang Rp 0:</strong> Gratis biaya instalasi teknisi dan sudah dipinjamkan modem router Wi-Fi fiber canggih siap pakai.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -6685,7 +6676,7 @@ ARTIKEL["pasang-wifi-perumahan-adi-sucipto-jajar"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Promo Biaya Pasang Rp 0:</strong> Gratis biaya instalasi teknisi dan sudah dipinjamkan modem router Wi-Fi fiber canggih siap pakai.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -6845,7 +6836,7 @@ ARTIKEL["pasang-wifi-perumahan-gading-permai-grogol"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Promo Biaya Pasang Rp 0:</strong> Gratis biaya instalasi teknisi dan sudah dipinjamkan modem router Wi-Fi fiber canggih siap pakai.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -7005,7 +6996,7 @@ ARTIKEL["pasang-wifi-perumahan-ngringo-indah-jaten"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Promo Biaya Pasang Rp 0:</strong> Gratis biaya instalasi teknisi dan sudah dipinjamkan modem router Wi-Fi fiber canggih siap pakai.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -7165,7 +7156,7 @@ ARTIKEL["pasang-wifi-perumahan-griya-klumprit-mojolaban"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Promo Biaya Pasang Rp 0:</strong> Gratis biaya instalasi teknisi dan sudah dipinjamkan modem router Wi-Fi fiber canggih siap pakai.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -7325,7 +7316,7 @@ ARTIKEL["pasang-wifi-perumahan-permata-plesungan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Promo Biaya Pasang Rp 0:</strong> Gratis biaya instalasi teknisi dan sudah dipinjamkan modem router Wi-Fi fiber canggih siap pakai.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -7485,7 +7476,7 @@ ARTIKEL["pasang-wifi-perumahan-jaten-permai-indah"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Promo Biaya Pasang Rp 0:</strong> Gratis biaya instalasi teknisi dan sudah dipinjamkan modem router Wi-Fi fiber canggih siap pakai.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -7645,7 +7636,7 @@ ARTIKEL["pasang-wifi-perumahan-viena-solo-baru"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Promo Biaya Pasang Rp 0:</strong> Gratis biaya instalasi teknisi dan sudah dipinjamkan modem router Wi-Fi fiber canggih siap pakai.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -7805,7 +7796,7 @@ ARTIKEL["pasang-wifi-perumahan-griya-salaam-banyudono"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Promo Biaya Pasang Rp 0:</strong> Gratis biaya instalasi teknisi dan sudah dipinjamkan modem router Wi-Fi fiber canggih siap pakai.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -7965,7 +7956,7 @@ ARTIKEL["pasang-wifi-perumahan-griya-yasa-gentan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -8125,7 +8116,7 @@ ARTIKEL["pasang-wifi-perumahan-griya-teratai-triyagan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -8285,7 +8276,7 @@ ARTIKEL["pasang-wifi-perumahan-parama-residence-nguter"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -8445,7 +8436,7 @@ ARTIKEL["pasang-wifi-perumahan-gardena-palm-asri-mojolaban"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -8605,7 +8596,7 @@ ARTIKEL["pasang-wifi-perumahan-gentan-citra-indah"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -8765,7 +8756,7 @@ ARTIKEL["pasang-wifi-perumahan-kelapa-gading-purbayan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -8925,7 +8916,7 @@ ARTIKEL["pasang-wifi-perumahan-joho-mojolaban"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -9085,7 +9076,7 @@ ARTIKEL["pasang-wifi-perumahan-singopuran-kartasura"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -9245,7 +9236,7 @@ ARTIKEL["pasang-wifi-perumahan-bulakrejo-sukoharjo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -9405,7 +9396,7 @@ ARTIKEL["pasang-wifi-perumahan-pelangi-mojosongo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -9565,7 +9556,7 @@ ARTIKEL["pasang-wifi-perumahan-solo-elok-mojosongo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -9725,7 +9716,7 @@ ARTIKEL["pasang-wifi-perumahan-peni-regency-kadipiro"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -9885,7 +9876,7 @@ ARTIKEL["pasang-wifi-perumahan-danukusuman-serengan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -10045,7 +10036,7 @@ ARTIKEL["pasang-wifi-perumahan-griya-tiara-ardi-mojosongo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -10205,7 +10196,7 @@ ARTIKEL["pasang-wifi-perumahan-griya-rosari-indah-mojosongo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -10365,7 +10356,7 @@ ARTIKEL["pasang-wifi-perumahan-inna-graha-bowan-uns"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -10525,7 +10516,7 @@ ARTIKEL["pasang-wifi-perumahan-pratama-mojosongo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -10685,7 +10676,7 @@ ARTIKEL["pasang-wifi-perumahan-blulukan-regency-colomadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -10845,7 +10836,7 @@ ARTIKEL["pasang-wifi-perumahan-samirukun-plesungan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -11005,7 +10996,7 @@ ARTIKEL["pasang-wifi-perumahan-josroyo-indah-jaten"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -11165,7 +11156,7 @@ ARTIKEL["pasang-wifi-perumahan-gedongan-indah-colomadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -11325,7 +11316,7 @@ ARTIKEL["pasang-wifi-perumahan-loh-agung-jaten"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -11485,7 +11476,7 @@ ARTIKEL["pasang-wifi-perumahan-rc-ngringo-jaten"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -11645,7 +11636,7 @@ ARTIKEL["pasang-wifi-perumahan-bsb-tasikmadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -11805,7 +11796,7 @@ ARTIKEL["pasang-wifi-perumahan-korpri-popongan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -11965,7 +11956,7 @@ ARTIKEL["pasang-wifi-perumahan-kopassus-bolon"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -12125,7 +12116,7 @@ ARTIKEL["pasang-wifi-perumahan-bumi-saraswati-tasikmadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -12285,7 +12276,7 @@ ARTIKEL["pasang-wifi-perumahan-ngasem-baru-colomadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -12445,7 +12436,7 @@ ARTIKEL["pasang-wifi-perumahan-griya-karangmojo-tasikmadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -12605,7 +12596,7 @@ ARTIKEL["pasang-wifi-perumahan-griyan-baru-baturan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -12765,7 +12756,7 @@ ARTIKEL["pasang-wifi-perumahan-indra-indah-bolon"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -12925,7 +12916,7 @@ ARTIKEL["pasang-wifi-perumahan-primkop-au-ngemplak"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -13085,7 +13076,7 @@ ARTIKEL["pasang-wifi-perumahan-pondok-baru-permai-ngesrep"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -13245,7 +13236,7 @@ ARTIKEL["pasang-wifi-perumahan-puri-pratama-gagaksipat"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -13405,7 +13396,7 @@ ARTIKEL["pasang-wifi-perumahan-puspa-indah-kudu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -13565,7 +13556,7 @@ ARTIKEL["pasang-wifi-perumahan-seroja-telukan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -13725,7 +13716,7 @@ ARTIKEL["pasang-wifi-perumahan-bale-singopuran"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -13885,7 +13876,7 @@ ARTIKEL["pasang-wifi-perumahan-gentan-wiyakta"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -14045,7 +14036,7 @@ ARTIKEL["pasang-wifi-perumahan-mulya-indah-purbayan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -14205,7 +14196,7 @@ ARTIKEL["pasang-wifi-perumahan-tiga-serangkai-cemani"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -14365,7 +14356,7 @@ ARTIKEL["pasang-wifi-perumahan-taman-anggrek-kartasura"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -14525,7 +14516,7 @@ ARTIKEL["pasang-wifi-perumahan-khansa-view-pabelan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -14685,7 +14676,7 @@ ARTIKEL["pasang-wifi-perumahan-taman-kuantan-gonilan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -14845,7 +14836,7 @@ ARTIKEL["pasang-wifi-perumahan-brentwood-telukan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -15005,7 +14996,7 @@ ARTIKEL["pasang-wifi-perumahan-kalila-purbayan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -15165,7 +15156,7 @@ ARTIKEL["pasang-wifi-perumahan-bmc-purbayan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -15325,7 +15316,7 @@ ARTIKEL["pasang-wifi-perumahan-sentosa-makamhaji"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -15485,7 +15476,7 @@ ARTIKEL["pasang-wifi-perumahan-queen-garden-waru"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -15645,7 +15636,7 @@ ARTIKEL["pasang-wifi-perumahan-griya-gumpang-kartasura"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -15805,7 +15796,7 @@ ARTIKEL["pasang-wifi-perumahan-pondok-asri-gumpang"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -15965,7 +15956,7 @@ ARTIKEL["pasang-wifi-perumahan-santika-land-kudu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -16125,7 +16116,7 @@ ARTIKEL["pasang-wifi-perumahan-chrisma-banyuanyar"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -16285,7 +16276,7 @@ ARTIKEL["pasang-wifi-perumahan-pucang-mojo-solo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -16445,7 +16436,7 @@ ARTIKEL["pasang-wifi-perumahan-cluster-sumber-solo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -16605,7 +16596,7 @@ ARTIKEL["pasang-wifi-perumahan-safira-panularan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -16765,7 +16756,7 @@ ARTIKEL["pasang-wifi-perumahan-nila-graha-karangasem"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -16925,7 +16916,7 @@ ARTIKEL["pasang-wifi-perumahan-turisari-mangkubumen"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -17085,7 +17076,7 @@ ARTIKEL["pasang-wifi-perumahan-pondok-baru-permai-pajang"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -17245,7 +17236,7 @@ ARTIKEL["pasang-wifi-perumahan-jasmine-regency-nusukan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -17405,7 +17396,7 @@ ARTIKEL["pasang-wifi-perumahan-fajar-indah-jajar"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -17565,7 +17556,7 @@ ARTIKEL["pasang-wifi-perumahan-solo-bunga-mojosongo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -17725,7 +17716,7 @@ ARTIKEL["pasang-wifi-perumahan-grand-mutiara-gondangrejo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -17885,7 +17876,7 @@ ARTIKEL["pasang-wifi-perumahan-puri-papahan-tasikmadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -18045,7 +18036,7 @@ ARTIKEL["pasang-wifi-perumahan-bumi-graha-jaten"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -18205,7 +18196,7 @@ ARTIKEL["pasang-wifi-perumahan-puri-pratama-bolon"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -18365,7 +18356,7 @@ ARTIKEL["pasang-wifi-perumahan-taman-paulan-colomadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -18525,7 +18516,7 @@ ARTIKEL["pasang-wifi-perumahan-graha-pesona-jaten"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -18685,7 +18676,7 @@ ARTIKEL["pasang-wifi-perumahan-balemadu-colomadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -18845,7 +18836,7 @@ ARTIKEL["pasang-wifi-perumahan-royal-residence-gajahan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -19005,7 +18996,7 @@ ARTIKEL["pasang-wifi-perumahan-grandisa-townhouse-gedongan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -19165,7 +19156,7 @@ ARTIKEL["pasang-wifi-perumahan-quality-regency-gagaksipat"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -19325,7 +19316,7 @@ ARTIKEL["pasang-wifi-perumahan-griya-nusa-indah-gagaksipat"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -19485,7 +19476,7 @@ ARTIKEL["pasang-wifi-perumahan-klewer-indah-sawit"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -19645,7 +19636,7 @@ ARTIKEL["pasang-wifi-perumahan-asabri-gagaksipat"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -19743,7 +19734,7 @@ ARTIKEL["pasang-wifi-xl-home-cemani"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -19843,7 +19834,7 @@ ARTIKEL["pasang-wifi-xl-home-sanggrahan-grogol"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -19943,7 +19934,7 @@ ARTIKEL["pasang-wifi-xl-home-gonilan-kartasura"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -20043,7 +20034,7 @@ ARTIKEL["pasang-wifi-xl-home-bumi-laweyan"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -20143,7 +20134,7 @@ ARTIKEL["pasang-wifi-xl-home-pajang-solo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -20242,7 +20233,7 @@ ARTIKEL["pasang-wifi-xl-home-mangkubumen-solo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -20341,7 +20332,7 @@ ARTIKEL["pasang-wifi-xl-home-joyosuran-solo"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -20440,7 +20431,7 @@ ARTIKEL["pasang-wifi-xl-home-cangakan-karanganyar"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -20539,7 +20530,7 @@ ARTIKEL["pasang-wifi-xl-home-blulukan-colomadu"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -20638,7 +20629,7 @@ ARTIKEL["pasang-wifi-xl-home-donohudan-boyolali"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>
@@ -20737,7 +20728,7 @@ ARTIKEL["pasang-wifi-xl-home-sambon-banyudono"] = {
     <p>Berikut keunggulan utama layanan internet fiber optik XL Home dibandingkan provider kabel tembaga atau modem kuota seluler:</p>
     <ul style="line-height:1.8; font-size:15px; color:#333; margin-left:20px;">
       <li><strong>100% Bebas FUP (True Unlimited):</strong> Pemakaian kuota tanpa batas. Kecepatan internet tetap stabil dari awal hingga akhir bulan tanpa batasan pemakaian wajar.</li>
-      <li><strong>kecepatan stabil &amp; Latensi Rendah:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
+      <li><strong>Kecepatan Stabil:</strong> Sangat ideal untuk WFH, video conference, CCTV rumah online, live streaming jualan, dan download file berukuran besar.</li>
       <li><strong>Pilihan Paket Terjangkau &amp; Promo Hemat:</strong> Paket hemat mulai Rp 185.000/bln dan promo bebas biaya instalasi untuk paket Spark 250 Mbps ke atas.</li>
       <li><strong>Layanan Tim Sales &amp; Teknisi Lokal:</strong> Ditangani langsung oleh tim sales dan teknisi resmi perwakilan Solo Raya, menjamin respon survei tiang ODP dan penanganan cepat.</li>
     </ul>

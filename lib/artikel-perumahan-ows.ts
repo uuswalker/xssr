@@ -657,7 +657,7 @@ const PERUMAHAN_OWS_PRIORITAS_1: PerumahanOwsSpec[] = [
     kotaFull: "Kabupaten Sukoharjo",
     landmarks: "Jl. Raya Telukan, kawasan industri & komersial Grogol, The Park Mall Solo Baru, dan RS Indriati",
     karakter: "klaster hunian modern di Telukan, Grogol yang diminati keluarga muda berkat akses strategis antara Solo Baru dan Sukoharjo Kota",
-    profilWarga: "keluarga muda, pekerja profesional, dan gamer/streamer yang butuh latency ping rendah",
+    profilWarga: "keluarga muda, pekerja profesional, dan gamer/streamer yang butuh koneksi stabil",
     kecamatanSlug: "pasang-wifi-xl-home-grogol",
     kecamatanLabel: "Pasang WiFi Grogol Sukoharjo",
     kotaSlug: "wifi-sukoharjo",
@@ -984,7 +984,7 @@ export function buildPerumahanArticle(p: PerumahanOwsSpec): Artikel {
     <div class="info-box" style="background:#f0fdf4; border-left:4px solid #037e64; padding:16px 20px; border-radius:8px; margin:24px 0;">
       <strong style="color:#037e64; font-size:16px;">Kenapa Warga ${p.namaPendek} Memilih XL Home Fiber?</strong>
       <ul style="margin:8px 0 0 18px; line-height:1.7; font-size:14px; color:#333;">
-        <li><strong>100% Fiber Optik Murni (FTTH):</strong> Ping stabil rendah untuk gaming, video call Zoom/Teams, dan live streaming jualan tanpa buffering.</li>
+        <li><strong>100% Fiber Optik Murni (FTTH):</strong> Koneksi stabil untuk gaming, video call Zoom/Teams, dan live streaming jualan tanpa buffering.</li>
         <li><strong>Bebas Batas Kuota (Zero FUP):</strong> Kecepatan tidak pernah diturunkan di akhir bulan berapa pun pemakaian keluarga Anda.</li>
         <li><strong>Gratis Biaya Pasang Rp 0:</strong> Berlaku untuk paket Spark 250 Mbps ke atas (hemat biaya instalasi di awal).</li>
         <li><strong>Anti Pungli &amp; Transparan:</strong> Pendaftaran resmi langsung dibantu Sales Solo Raya (0877-7899-9141) tanpa biaya siluman.</li>
