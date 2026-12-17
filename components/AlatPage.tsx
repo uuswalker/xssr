@@ -6,6 +6,7 @@ import ArticleHero from "@/components/ArticleHero";
 import ScrollReveal from "@/components/animations/ScrollReveal";
 import type { Alat } from "@/lib/alat";
 import { PAGE_CSS } from "@/lib/page-css";
+import CekJaringanCta from "@/components/CekJaringanCta";
 
 export default function AlatPage({ data, tool }: { data: Alat; tool: ReactNode }) {
   const css = PAGE_CSS[data.slug] || "";
@@ -15,6 +16,7 @@ export default function AlatPage({ data, tool }: { data: Alat; tool: ReactNode }
       <main>
         {css && <style dangerouslySetInnerHTML={{ __html: css }} />}
         {data.hero && <ArticleHero hero={data.hero} />}
+        <CekJaringanCta slug={data.slug} posisi="atas" />
         <article className="article-body">
           <ScrollReveal>
             <div dangerouslySetInnerHTML={{ __html: data.beforeHtml }} />
@@ -26,6 +28,7 @@ export default function AlatPage({ data, tool }: { data: Alat; tool: ReactNode }
             <div dangerouslySetInnerHTML={{ __html: data.afterHtml }} />
           </ScrollReveal>
         </article>
+        <CekJaringanCta slug={data.slug} posisi="bawah" />
       </main>
       <Footer />
       <WaFloat />

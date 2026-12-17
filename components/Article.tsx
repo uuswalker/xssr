@@ -6,6 +6,7 @@ import ScrollReveal from "@/components/animations/ScrollReveal";
 import SiloSoloHub from "@/components/SiloSoloHub";
 import AreaNotice from "@/components/AreaNotice";
 import ArtikelTerkait from "@/components/ArtikelTerkait";
+import CekJaringanCta from "@/components/CekJaringanCta";
 import type { Artikel } from "@/lib/artikel";
 import { PAGE_CSS } from "@/lib/page-css";
 
@@ -21,12 +22,14 @@ export default function Article({ data }: { data: Artikel }) {
         )}
         {data.hero && <ArticleHero hero={data.hero} />}
         <AreaNotice />
+        <CekJaringanCta slug={data.slug} posisi="atas" />
         <ScrollReveal>
           <article
             className="article-body"
             dangerouslySetInnerHTML={{ __html: data.bodyHtml }}
           />
         </ScrollReveal>
+        <CekJaringanCta slug={data.slug} posisi="bawah" />
         <SiloSoloHub />
         <ArtikelTerkait currentSlug={data.slug} />
       </main>
