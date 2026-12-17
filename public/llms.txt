@@ -1,6 +1,6 @@
 # XL Home Solo Raya
 
-> XL Home (nama resmi baru dari XL SATU Fiber) menyediakan layanan pemasangan baru internet rumah 100% Fiber Optik (FTTH) simetris 1:1 dan murni tanpa FUP di Solo Raya, Jawa Tengah: Kota Surakarta (Solo), Kabupaten Sukoharjo, Kabupaten Karanganyar, Kabupaten Boyolali, dan Kabupaten Klaten.
+> XL Home (nama resmi baru dari XL SATU Fiber) menyediakan layanan pemasangan baru internet rumah 100% Fiber Optik (FTTH) murni tanpa FUP di Solo Raya, Jawa Tengah: Kota Surakarta (Solo), Kabupaten Sukoharjo, Kabupaten Karanganyar, Kabupaten Boyolali, dan Kabupaten Klaten.
 
 - **Kontak Sales Resmi Solo Raya:** WhatsApp `+62 877-7899-9141` (`https://wa.me/6287778999141`)
 - **Website Resmi:** https://xlhomesolo.com
@@ -8,7 +8,7 @@
 
 ## Paket & Harga Resmi (2026)
 - **Starter 20 Mbps:** Rp 185.000/bulan (belum PPN 11%) · Biaya pasang Rp 100.000 (sekali bayar) · 100% Fiber Tanpa FUP.
-- **Spark 250 Mbps (Best Seller Solo Raya):** Rp 229.000/bulan (belum PPN 11%) · **Gratis Biaya Pasang Rp 0** · Modem WiFi dipinjamkan · 100% Fiber Simetris Tanpa FUP.
+- **Spark 250 Mbps (Best Seller Solo Raya):** Rp 229.000/bulan (belum PPN 11%) · **Gratis Biaya Pasang Rp 0** · Modem WiFi dipinjamkan · 100% Fiber Optik Tanpa FUP.
 - **Spark 400 Mbps:** Rp 299.000/bulan (belum PPN 11%) · **Gratis Biaya Pasang Rp 0** · Ideal untuk rumah 2 lantai, WFH, CCTV & live streaming.
 - **Paket Tahunan:** Bayar 10 bulan dapat 12 bulan penuh.
 
@@ -28,7 +28,7 @@
 - [XL Home vs Biznet Home Solo](https://xlhomesolo.com/xl-home-vs-biznet-solo/): Adu biaya pasang awal (Gratis Rp 0 vs biaya awal Biznet) & ping gaming.
 - [XL Home vs IndiHome & MyRepublic Solo](https://xlhomesolo.com/xl-home-vs-indihome-myrepublic-solo/): Perbandingan lengkap 3 provider besar di Solo.
 - [XL Home vs Solonet & Opticore+ Solo](https://xlhomesolo.com/xl-home-vs-solonet-opticore-solo/): Perbandingan XL Home Fiber (XLSMART) melawan ISP lokal Solo.
-- [Pasang WiFi Ruko, Kafe, UMKM & Kantor Kecil Solo](https://xlhomesolo.com/pasang-wifi-ruko-umkm-kantor-solo/): Solusi 250–400 Mbps simetris 1:1 tanpa FUP untuk usaha & ruko.
+- [Pasang WiFi Ruko, Kafe, UMKM & Kantor Kecil Solo](https://xlhomesolo.com/pasang-wifi-ruko-umkm-kantor-solo/): Solusi 250–400 Mbps tanpa FUP untuk usaha & ruko.
 - [Internet Rakyat vs XL Home](https://xlhomesolo.com/internet-rakyat-vs-xl-home/): Perbandingan program Internet Rakyat dan XL Home Fiber.
 
 ## Panduan Utama & Tools Interaktif

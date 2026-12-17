@@ -394,7 +394,7 @@ export function KotaProviderCompare({ city }: { city: City }) {
               </h4>
               <p style={{ margin: 0, fontSize: 14, color: "#1e3a2b", lineHeight: 1.6 }}>
                 <strong>Harga:</strong> Mulai Rp185.000/bln (Starter 20 Mbps) hingga Rp229.000/bln (Spark 250 Mbps Best Seller).<br />
-                <strong>Keunggulan:</strong> 100% Fiber Optic simetris 1:1, <strong>Murni Tanpa Batas FUP</strong> seumur hidup, dan <strong>Gratis Biaya Pasang Rp0</strong> (pinjam modem Gigabit Dual Band gratis).
+                <strong>Keunggulan:</strong> 100% Fiber Optic, <strong>Murni Tanpa Batas FUP</strong> seumur hidup, dan <strong>Gratis Biaya Pasang Rp0</strong> (pinjam modem Gigabit Dual Band gratis).
               </p>
             </div>
 

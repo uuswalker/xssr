@@ -187,7 +187,7 @@ const PERUMAHAN_OWS_PRIORITAS_1: PerumahanOwsSpec[] = [
     kotaFull: "Kabupaten Karanganyar",
     landmarks: "Kampus Universitas Sebelas Maret (UNS) Kentingan, Jembatan Jurug, Palur Plasa, dan kawasan Jati Jaten",
     karakter: "perumahan akademisi dan keluarga di Desa Jati yang sangat dekat dengan Kampus UNS serta pusat pendidikan di Solo Timur",
-    profilWarga: "dosen, tenaga pendidik, peneliti, mahasiswa pascasarjana, dan keluarga yang butuh upload simetris kencang untuk Zoom serta riset",
+    profilWarga: "dosen, tenaga pendidik, peneliti, mahasiswa pascasarjana, dan keluarga yang butuh upload yang stabil kencang untuk Zoom serta riset",
     kecamatanSlug: "pasang-wifi-xl-home-jaten",
     kecamatanLabel: "Pasang WiFi Jaten Karanganyar",
     kotaSlug: "wifi-karanganyar",
@@ -925,7 +925,7 @@ export function buildPerumahanArticle(p: PerumahanOwsSpec): Artikel {
     },
     {
       q: `Apakah internet XL Home di ${p.namaPendek} ada batasan kuota (FUP)?`,
-      a: `Tidak ada FUP sama sekali (100% Unlimited murni). Kecepatan download dan upload simetris 1:1 tetap stabil sepanjang bulan meski dipakai streaming 4K, Zoom WFH, CCTV online, dan gaming bersamaan di jam sibuk malam hari.`,
+      a: `Tidak ada FUP sama sekali (100% Unlimited murni). Kecepatan tetap stabil sepanjang bulan meski dipakai streaming 4K, Zoom WFH, CCTV online, dan gaming bersamaan di jam sibuk malam hari.`,
     },
     {
       q: `Berapa lama proses pemasangan baru WiFi di ${p.nama}?`,
@@ -972,14 +972,14 @@ export function buildPerumahanArticle(p: PerumahanOwsSpec): Artikel {
         <li><strong>Status Jaringan:</strong> Terverifikasi <strong>100% FTTH (Fiber Optic)</strong> aktif di kawasan ${p.nama}, ${p.kelurahan}.</li>
         <li><strong>Paket Paling Hemat:</strong> <strong>Starter 20 Mbps</strong> — Rp 185.000/bln (belum PPN 11%), biaya pasang Rp 100.000.</li>
         <li><strong>Paket Best Seller Keluarga:</strong> <strong>Spark 250 Mbps</strong> — Rp 229.000/bln (belum PPN 11%), <strong>Gratis Biaya Pasang Rp 0</strong>.</li>
-        <li><strong>Keunggulan Utama:</strong> Unlimited murni <strong>tanpa FUP</strong>, kecepatan simetris 1:1, dan pendaftaran pasang baru 100% online via WhatsApp Sales Resmi <strong>0877-7899-9141</strong>.</li>
+        <li><strong>Keunggulan Utama:</strong> Unlimited murni <strong>tanpa FUP</strong>, kecepatan stabil, dan pendaftaran pasang baru 100% online via WhatsApp Sales Resmi <strong>0877-7899-9141</strong>.</li>
       </ul>
     </div>
 
     <h2>Internet 100% Fiber Optik (FTTH) Resmi Aktif di ${p.nama} ${p.kelurahan}</h2>
     <p><strong>${p.nama}</strong> di ${p.kelurahan}, Kecamatan ${p.kecamatan}, ${p.kotaFull} merupakan ${p.karakter}. Lokasinya yang dekat dengan <strong>${p.landmarks}</strong> membuat kawasan ini dihuni oleh ${p.profilWarga}.</p>
 
-    <p>Kabar baik bagi seluruh warga ${p.namaPendek}: jaringan <strong>XL Home Fiber (100% FTTH / Fiber To The Home)</strong> kini sudah tergelar langsung menggunakan kabel serat optik murni hingga ke rumah — bukan jaringan tembaga lama ataupun koneksi wireless yang rentan gangguan cuaca. Dengan kecepatan simetris 1:1 dan jaminan <strong>bebas FUP</strong>, koneksi tetap ngebut baik pagi saat WFH maupun malam saat jam sibuk keluarga.</p>
+    <p>Kabar baik bagi seluruh warga ${p.namaPendek}: jaringan <strong>XL Home Fiber (100% FTTH / Fiber To The Home)</strong> kini sudah tergelar langsung menggunakan kabel serat optik murni hingga ke rumah — bukan jaringan tembaga lama ataupun koneksi wireless yang rentan gangguan cuaca. Dengan kecepatan stabil dan jaminan <strong>bebas FUP</strong>, koneksi tetap ngebut baik pagi saat WFH maupun malam saat jam sibuk keluarga.</p>
 
     <div class="info-box" style="background:#f0fdf4; border-left:4px solid #037e64; padding:16px 20px; border-radius:8px; margin:24px 0;">
       <strong style="color:#037e64; font-size:16px;">Kenapa Warga ${p.namaPendek} Memilih XL Home Fiber?</strong>
@@ -1022,7 +1022,7 @@ export function buildPerumahanArticle(p: PerumahanOwsSpec): Artikel {
             <li>Lega untuk 4–8 perangkat bersamaan</li>
             <li>Streaming Smart TV 4K + CCTV + Gaming</li>
             <li><strong>Gratis Biaya Pasang Rp 0</strong></li>
-            <li>100% Fiber Simetris Tanpa FUP</li>
+            <li>100% Fiber Tanpa FUP</li>
           </ul>
         </div>
         <a href="${wa250}" target="_blank" rel="noopener noreferrer" style="display:block; text-align:center; background:#037e64; color:#fff; padding:10px 14px; border-radius:8px; font-weight:700; text-decoration:none; font-size:14px;">Daftar 250 Mbps (229rb)</a>
@@ -1038,7 +1038,7 @@ export function buildPerumahanArticle(p: PerumahanOwsSpec): Artikel {
             <li>Cocok untuk 8–15 perangkat / rumah 2 lantai</li>
             <li>Upload kilat untuk live TikTok/Shopee &amp; WFH</li>
             <li><strong>Gratis Biaya Pasang Rp 0</strong></li>
-            <li>100% Fiber Simetris Tanpa FUP</li>
+            <li>100% Fiber Tanpa FUP</li>
           </ul>
         </div>
         <a href="${wa400}" target="_blank" rel="noopener noreferrer" style="display:block; text-align:center; background:#037e64; color:#fff; padding:10px 14px; border-radius:8px; font-weight:700; text-decoration:none; font-size:14px;">Daftar 400 Mbps (299rb)</a>
@@ -1060,11 +1060,6 @@ export function buildPerumahanArticle(p: PerumahanOwsSpec): Artikel {
             <td style="padding:10px 12px; font-weight:600;">Batasan Kuota (FUP)</td>
             <td style="padding:10px 12px; color:#037e64; font-weight:700;">100% Tanpa FUP (Unlimited Murni)</td>
             <td style="padding:10px 12px; color:#64748b;">Kecepatan turun di akhir bulan</td>
-          </tr>
-          <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;">
-            <td style="padding:10px 12px; font-weight:600;">Rasio Download : Upload</td>
-            <td style="padding:10px 12px; color:#037e64; font-weight:700;">Simetris 1:1</td>
-            <td style="padding:10px 12px; color:#64748b;">Asimetris (upload jauh lebih kecil)</td>
           </tr>
           <tr style="border-bottom:1px solid #e2e8f0;">
             <td style="padding:10px 12px; font-weight:600;">Biaya Pasang (250 Mbps+)</td>

@@ -46,7 +46,7 @@ const SOLO_FAQS = [
   },
   {
     q: "Apa perbedaan XL Home dan Internet Rakyat di Solo?",
-    a: 'XL Home menggunakan jaringan fiber optik Link Net kecepatan hingga 1000 Mbps tanpa FUP dan simetris 1:1. Internet Rakyat adalah program subsidi dengan kecepatan terbatas. Baca <a href="/internet-rakyat-vs-xl-home/">perbandingan Internet Rakyat vs XL Home</a> untuk detail lengkap.',
+    a: 'XL Home menggunakan jaringan fiber optik Link Net kecepatan hingga 1000 Mbps tanpa FUP. Internet Rakyat adalah program subsidi dengan kecepatan terbatas. Baca <a href="/internet-rakyat-vs-xl-home/">perbandingan Internet Rakyat vs XL Home</a> untuk detail lengkap.',
   },
 ];
 
@@ -233,7 +233,7 @@ export default function Page() {
           
           <p>
             Layanan resmi pasang WiFi internet rumah fiber optic di Kota Solo (Surakarta) &amp; sekitarnya. 
-            Koneksi 100% Fiber Simetris tanpa batas FUP, gratis biaya instalasi teknisi, dan modem WiFi dipinjamkan cuma-cuma.
+            Koneksi 100% Fiber tanpa batas FUP, gratis biaya instalasi teknisi, dan modem WiFi dipinjamkan cuma-cuma.
           </p>
 
           <div className="benefit-pills">
@@ -280,7 +280,7 @@ export default function Page() {
               Berapa Biaya &amp; Rekomendasi Pasang WiFi di Solo 2026?
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.7" }}>
-              Biaya pasang WiFi di Solo (Surakarta) tahun 2026 termurah mulai <strong>Rp 185.000/bulan</strong> untuk kecepatan 20 Mbps (Paket XL Home Starter, biaya pasang Rp 100.000 belum PPN). Untuk pemakaian keluarga dan streaming 4K bebas lemot, rekomendasi terbaik adalah <strong>Paket Spark 250 Mbps seharga Rp 229.000/bulan</strong> (100% Fiber Optic simetris tanpa batasan kuota FUP).
+              Biaya pasang WiFi di Solo (Surakarta) tahun 2026 termurah mulai <strong>Rp 185.000/bulan</strong> untuk kecepatan 20 Mbps (Paket XL Home Starter, biaya pasang Rp 100.000 belum PPN). Untuk pemakaian keluarga dan streaming 4K bebas lemot, rekomendasi terbaik adalah <strong>Paket Spark 250 Mbps seharga Rp 229.000/bulan</strong> (100% Fiber Optic tanpa batasan kuota FUP).
             </p>
             <div className="ai-grid">
               <div className="ai-grid-box">
@@ -374,7 +374,7 @@ export default function Page() {
                       <strong>Gratis Rp 0</strong> (250 Mbps+)<br/><span style={{ fontSize: "11px", color: "#64748b" }}>20 Mbps biaya pasang Rp 100rb</span>
                     </td>
                     <td>
-                      Simetris 1:1
+                      20–1000 Mbps
                     </td>
                   </tr>
                   <tr>
@@ -382,21 +382,21 @@ export default function Page() {
                     <td>Rp 280.000+ (30 Mbps)</td>
                     <td className="matrix-cell-muted">Ada Batas FUP</td>
                     <td>Rp 150rb - Rp 500rb</td>
-                    <td>Asimetris 1:3</td>
+                    <td>Cek situs resmi</td>
                   </tr>
                   <tr>
                     <td>Biznet Solo</td>
-                    <td>Rp 250.000+ (30 Mbps)</td>
+                    <td>Rp 250.000 (100 Mbps)</td>
                     <td>Tanpa FUP</td>
                     <td className="matrix-cell-muted">Beli Modem / Pasang</td>
-                    <td>Simetris 1:1</td>
+                    <td>100–500 Mbps</td>
                   </tr>
                   <tr>
                     <td>MyRepublic Solo</td>
                     <td>Rp 200.000-an (30 Mbps)</td>
                     <td>Tanpa FUP</td>
                     <td>Promo Tertentu</td>
-                    <td>Simetris 1:1</td>
+                    <td>Cek situs resmi</td>
                   </tr>
                 </tbody>
               </table>

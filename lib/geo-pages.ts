@@ -560,7 +560,7 @@ export function getGeoArticle(slug: string) {
   const faqs: FaqItem[] = [
     {
       q: `Apakah XL Home dan XL SATU di ${areaName} adalah layanan yang sama?`,
-      a: `Ya, XL SATU kini telah resmi bertransformasi menjadi XL Home Fiber. Seluruh infrastruktur kabel fiber optik, perangkat modem WiFi, dan tim operasional di ${areaName} (${cityName}) kini semakin ditingkatkan dengan kecepatan simetris 1:1, bebas batas FUP, dan promo pendaftaran lebih terjangkau.`
+      a: `Ya, XL SATU kini telah resmi bertransformasi menjadi XL Home Fiber. Seluruh infrastruktur kabel fiber optik, perangkat modem WiFi, dan tim operasional di ${areaName} (${cityName}) kini semakin ditingkatkan dengan kecepatan stabil, bebas batas FUP, dan promo pendaftaran lebih terjangkau.`
     },
     {
       q: `Apakah jaringan fiber optik XL Home / XL SATU sudah menjangkau seluruh ${areaName}?`,
@@ -683,7 +683,7 @@ export function getGeoArticle(slug: string) {
     <p>Mencari provider internet rumah yang andal, cepat, dan terjangkau di <strong>${areaName} (${cityName})</strong> kini semakin mudah. Sebagai ${info.character}, kebutuhan koneksi internet stabil berkecepatan tinggi kini menjadi kebutuhan pokok untuk aktivitas harian — mulai dari bekerja dari rumah (WFH), belajar daring, streaming hiburan tanpa jeda, hingga mengoperasikan perangkat smart home.</p>
 
     <div class="info-box">
-      <strong>Info Transformasi Resmi:</strong> XL SATU kini resmi bertransformasi menjadi <strong>XL Home Fiber</strong> dengan jaringan fiber optik lebih stabil dan kecepatan simetris. Khusus warga ${areaName}: Dapatkan promo <strong>GRATIS Biaya Instalasi (Hemat Rp 99.000)</strong> serta internet fiber optik <strong>100% Tanpa FUP</strong> dari awal hingga akhir bulan!
+      <strong>Info Transformasi Resmi:</strong> XL SATU kini resmi bertransformasi menjadi <strong>XL Home Fiber</strong> dengan jaringan fiber optik lebih stabil dan kecepatan stabil. Khusus warga ${areaName}: Dapatkan promo <strong>GRATIS Biaya Instalasi (Hemat Rp 99.000)</strong> serta internet fiber optik <strong>100% Tanpa FUP</strong> dari awal hingga akhir bulan!
     </div>
 
     <h2>Cakupan Area Fiber XL Home (d/h XL SATU) di ${areaName}</h2>
@@ -731,7 +731,7 @@ export function getGeoArticle(slug: string) {
         <ul>
           <li><strong>Ada Batas FUP Mencekik:</strong> Kecepatan dipangkas drastis 50% - 80% di akhir bulan (seperti paket hemat yang hanya ber-FUP 120GB).</li>
           <li><strong>Biaya Pasang Mahal:</strong> Dikenakan biaya instalasi Rp 250.000 hingga Rp 500.000 di awal pendaftaran.</li>
-          <li><strong>Upload Asimetris Lemah:</strong> Rasio 1:3 hingga 1:5 yang membuat live streaming, meeting Zoom, dan CCTV sering macet.</li>
+          <li><strong>Upload Kecil:</strong> Kecepatan upload yang jauh lebih kecil dari download membuat live streaming, meeting Zoom, dan CCTV sering macet.</li>
           <li><strong>Pelayanan Lambat:</strong> Komplain dialihkan ke robot CS pusat tanpa penanganan teknisi lokal hari itu juga.</li>
         </ul>
       </div>
@@ -740,7 +740,7 @@ export function getGeoArticle(slug: string) {
         <ul>
           <li><strong>100% Murni Tanpa FUP:</strong> Bebas kuota sejati dari tanggal 1 sampai 31 tanpa penurunan kecepatan sama sekali.</li>
           <li><strong>GRATIS Biaya Pasang Rp 0:</strong> Bebas biaya instalasi (Hemat Rp 99.000 s/d Rp 500.000 dibanding provider lain).</li>
-          <li><strong>Jaringan Fiber Simetris 1:1:</strong> Kecepatan download & upload setara, sangat kencang dan stabil.</li>
+          <li><strong>Jaringan Fiber</strong> Kabel fiber optik langsung ke rumah, kencang dan stabil.</li>
           <li><strong>Bonus Kuota HP Bersama:</strong> Kuota seluler sekeluarga yang bisa dipakai di luar rumah.</li>
           <li><strong>Tim Sales & Support Lokal Solo Raya:</strong> Layanan ramah dan koordinasi cepat langsung via WhatsApp.</li>
         </ul>
@@ -809,7 +809,7 @@ export function getGeoArticle(slug: string) {
     <h2>Pertanyaan yang Sering Ditanyakan (FAQ) ${areaName}</h2>
     <div class="faq-item">
       <h3>Apakah XL Home dan XL SATU di ${areaName} adalah layanan yang sama?</h3>
-      <p>Ya, XL SATU kini telah resmi bertransformasi menjadi XL Home Fiber. Seluruh infrastruktur kabel fiber optik, perangkat modem WiFi, dan tim operasional di ${areaName} (${cityName}) kini semakin ditingkatkan dengan kecepatan simetris 1:1, bebas batas FUP, dan promo pendaftaran lebih terjangkau.</p>
+      <p>Ya, XL SATU kini telah resmi bertransformasi menjadi XL Home Fiber. Seluruh infrastruktur kabel fiber optik, perangkat modem WiFi, dan tim operasional di ${areaName} (${cityName}) kini semakin ditingkatkan dengan kecepatan stabil, bebas batas FUP, dan promo pendaftaran lebih terjangkau.</p>
     </div>
     <div class="faq-item">
       <h3>Apakah jaringan fiber optik XL Home / XL SATU sudah menjangkau seluruh ${areaName}?</h3>
@@ -839,7 +839,7 @@ export function getGeoArticle(slug: string) {
     <h2>Panduan & Rekomendasi Solusi Khusus</h2>
     <p>Temukan solusi internet terbaik sesuai kebutuhan Anda di ${areaName}:</p>
     <ul>
-      <li><a href="/wifi-untuk-live-streaming-jualan-solo/">WiFi untuk Live Streaming Jualan Solo (TikTok & Shopee Live Simetris 1:1)</a></li>
+      <li><a href="/wifi-untuk-live-streaming-jualan-solo/">WiFi untuk Live Streaming Jualan Solo (TikTok & Shopee Live)</a></li>
       <li><a href="/biaya-pasang-wifi-pertama-kali-solo/">Biaya Pasang WiFi Pertama Kali Solo 2026: Perbandingan Lengkap All Provider</a></li>
       <li><a href="/panduan-wifi-kos-solo/">Panduan WiFi Kos Mahasiswa & Kontrakan (UNS, UMS & Sekitarnya)</a></li>
       <li><a href="/paket-wifi-tahunan-bayar-10-dapat-12/">Paket Tahunan Bayar 10 Dapat 12 Bulan (Hemat Biaya 2 Bulan Penuh)</a></li>
@@ -861,7 +861,7 @@ export function getGeoArticle(slug: string) {
 
   // Standard high-CTR hook under 58 chars
   let pageTitle = `Pasang WiFi ${areaName} Mulai 185rb [Bebas Pasang]`;
-  let heroH1 = `Pasang WiFi ${areaName} Murah 2026: 100% Fiber Simetris Tanpa FUP`;
+  let heroH1 = `Pasang WiFi ${areaName} Murah 2026: 100% Fiber Tanpa FUP`;
   let pageDesc = `Promo pasang WiFi ${areaName} 2026 mulai 185rb/bln! 100% Fiber optic tanpa FUP. Gratis pasang Rp 0 teknisi. Cek coverage & daftar via WA: 0877-7899-9141.`;
 
   if (areaSlug === "solo-baru") {
@@ -874,8 +874,8 @@ export function getGeoArticle(slug: string) {
     pageDesc = `Promo pasang WiFi Kartasura dekat UMS & UIN mulai 185rb/bln! Fiber optic 100% tanpa FUP, gratis pasang Rp 0. Chat WhatsApp sales: 0877-7899-9141.`;
   } else if (areaSlug === "klaten-kota") {
     pageTitle = `Pasang WiFi Klaten Kota Mulai 185rb [Bebas Pasang]`;
-    heroH1 = `Pasang WiFi Klaten Kota Murah 2026: 100% Fiber Simetris Tanpa FUP`;
-    pageDesc = `Pasang WiFi Klaten Kota 2026 mulai 185rb/bln! 100% Fiber optic simetris tanpa FUP area komuter & ruko Jl. Pemuda. Gratis pasang! WA: 0877-7899-9141.`;
+    heroH1 = `Pasang WiFi Klaten Kota Murah 2026: 100% Fiber Tanpa FUP`;
+    pageDesc = `Pasang WiFi Klaten Kota 2026 mulai 185rb/bln! 100% Fiber optic tanpa FUP area komuter & ruko Jl. Pemuda. Gratis pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "boyolali-kota") {
     pageTitle = `Pasang WiFi Boyolali Kota Mulai 185rb [Bebas Pasang]`;
     heroH1 = `Pasang WiFi Boyolali Kota Murah 2026: 100% Fiber Tanpa FUP Pusat Kota`;
@@ -886,7 +886,7 @@ export function getGeoArticle(slug: string) {
     pageDesc = `Promo pasang WiFi Colomadu 2026 mulai 185rb/bln! 100% Fiber perumahan Fajar Indah, Malangjiwan, Klodran, Baturan. Bebas pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "grogol") {
     pageTitle = `Pasang WiFi Grogol Sukoharjo Mulai 185rb [Bebas Pasang]`;
-    heroH1 = `Pasang WiFi Grogol Sukoharjo Murah 2026: 100% Fiber Simetris`;
+    heroH1 = `Pasang WiFi Grogol Sukoharjo Murah 2026: 100% Fiber`;
     pageDesc = `Promo pasang WiFi Grogol Sukoharjo 2026 mulai 185rb/bln! 100% Fiber tanpa FUP Telukan, Madegondo & Langenharjo. Bebas pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "baki") {
     pageTitle = `Pasang WiFi Baki Sukoharjo Mulai 185rb [Bebas Pasang]`;
@@ -910,24 +910,24 @@ export function getGeoArticle(slug: string) {
     pageDesc = `Promo pasang WiFi Delanggu Klaten 2026 mulai 185rb/bln! Jangkauan dekat Stasiun Delanggu & Jl. Raya Solo-Jogja. Bebas pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "prambanan") {
     pageTitle = `Pasang WiFi Prambanan Klaten Mulai 185rb [Bebas Pasang]`;
-    heroH1 = `Pasang WiFi Prambanan Klaten Murah 2026: 100% Fiber Simetris Cepat`;
+    heroH1 = `Pasang WiFi Prambanan Klaten Murah 2026: 100% Fiber Cepat`;
     pageDesc = `Promo pasang WiFi Prambanan Klaten 2026 mulai 185rb/bln! Solusi fiber cepat dekat Candi Prambanan & Klaten Barat. Bebas pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "laweyan") {
     pageTitle = `Pasang WiFi Laweyan Solo Mulai 185rb [Bebas Pasang]`;
     heroH1 = `Pasang WiFi Laweyan Solo Murah 2026: 100% Fiber Sentra Batik & Rumah`;
-    pageDesc = `Pasang WiFi Laweyan Solo murah 2026 mulai 185rb/bln! 100% Fiber simetris tanpa FUP Kampung Batik Laweyan & Pajang. Bebas pasang! WA: 0877-7899-9141.`;
+    pageDesc = `Pasang WiFi Laweyan Solo murah 2026 mulai 185rb/bln! 100% Fiber tanpa FUP Kampung Batik Laweyan & Pajang. Bebas pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "jebres") {
     pageTitle = `Pasang WiFi Jebres Solo Mulai 185rb [Bebas Pasang]`;
     heroH1 = `Pasang WiFi Jebres Solo Murah 2026: 100% Fiber Tanpa FUP Kos & Rumah`;
     pageDesc = `Pasang WiFi Jebres Solo 2026 mulai 185rb/bln! Cover area kampus UNS, ISI, RS Moewardi & Mojosongo. Bebas FUP & bebas pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "banjarsari") {
     pageTitle = `Pasang WiFi Banjarsari Solo Mulai 185rb [Bebas Pasang]`;
-    heroH1 = `Pasang WiFi Banjarsari Solo Murah 2026: 100% Fiber Simetris`;
+    heroH1 = `Pasang WiFi Banjarsari Solo Murah 2026: 100% Fiber`;
     pageDesc = `Pasang WiFi Banjarsari Solo 2026 mulai 185rb/bln! Jangkauan Manahan, Banyuanyar, Kadipiro & Nusukan. Bebas biaya pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "pasar-kliwon") {
     pageTitle = `Pasang WiFi Pasar Kliwon Solo Mulai 185rb [Bebas Pasang]`;
     heroH1 = `Pasang WiFi Pasar Kliwon Solo Murah 2026: 100% Fiber Grosir & Rumah`;
-    pageDesc = `Pasang WiFi Pasar Kliwon Solo 2026 mulai 185rb/bln! Internet simetris untuk grosir kain, Kauman & Semanggi. Bebas pasang! WA: 0877-7899-9141.`;
+    pageDesc = `Pasang WiFi Pasar Kliwon Solo 2026 mulai 185rb/bln! Internet fiber untuk grosir kain, Kauman & Semanggi. Bebas pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "mojolaban") {
     pageTitle = `Pasang WiFi Mojolaban Sukoharjo Mulai 185rb [Bebas Pasang]`;
     heroH1 = `Pasang WiFi Mojolaban Sukoharjo Murah 2026: 100% Fiber Tanpa FUP`;
@@ -938,7 +938,7 @@ export function getGeoArticle(slug: string) {
     pageDesc = `Promo pasang WiFi Banyudono Boyolali 2026 mulai 185rb/bln! Jangkauan Pengging, Ketaon & batas Kartasura. 100% Bebas pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "gondangrejo") {
     pageTitle = `Pasang WiFi Gondangrejo Mulai 185rb [Bebas Pasang]`;
-    heroH1 = `Pasang WiFi Gondangrejo Murah 2026: 100% Fiber Simetris`;
+    heroH1 = `Pasang WiFi Gondangrejo Murah 2026: 100% Fiber`;
     pageDesc = `Pasang WiFi Gondangrejo Karanganyar 2026 mulai 185rb/bln! Cover Plesungan, Jeruksawit & pintu tol Gondangrejo. Bebas pasang! WA: 0877-7899-9141.`;
   } else if (areaSlug === "palur") {
     pageTitle = `Pasang WiFi Palur Solo Raya Mulai 185rb [Bebas Pasang]`;

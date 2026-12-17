@@ -159,7 +159,7 @@ export default function VideoMatematika250MbpsPage() {
             <ul style={{ margin: 0, paddingLeft: 20, color: "#334155", fontSize: 14.5, lineHeight: 1.75 }}>
               <li><strong>Paket Starter 20 Mbps:</strong> Bulanan Rp 185.000 + biaya pasang Rp 100.000 = <strong>Rp 285.000</strong> di bulan pertama (belum PPN 11%).</li>
               <li><strong>Paket Spark 250 Mbps (Best Seller Solo Raya):</strong> Bulanan Rp 229.000 + <strong>Gratis Biaya Pasang Rp 0</strong> = <strong>Rp 229.000</strong> di bulan pertama (belum PPN 11%) — <strong>lebih hemat Rp 56.000</strong> dengan kecepatan 12× lebih tinggi.</li>
-              <li><strong>Keunggulan FTTH XL Home:</strong> 100% Fiber Optik simetris 1:1, 0% FUP (Unlimited murni), dan sudah tergelar di 231+ perumahan Solo, Sukoharjo, Karanganyar &amp; Boyolali.</li>
+              <li><strong>Keunggulan FTTH XL Home:</strong> 100% Fiber Optik, 0% FUP (Unlimited murni), dan sudah tergelar di 231+ perumahan Solo, Sukoharjo, Karanganyar &amp; Boyolali.</li>
             </ul>
             <div style={{ marginTop: 16, display: "flex", flexWrap: "wrap", gap: 8 }}>
               <Link href="/promo-perumahan-solo/" style={{ color: "#037e64", fontWeight: 700, fontSize: 13.5 }}>Lihat 231 Perumahan FTTH Solo Raya →</Link>

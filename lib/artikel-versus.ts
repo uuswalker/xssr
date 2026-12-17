@@ -319,7 +319,7 @@ export function registerVersusArticles(target: Record<string, Artikel>): void {
         ${cta("Cek Jaringan XL Home di Alamat Anda", "Gratis. Kirim share lokasi, kami cek fiber atau wireless yang tersedia.", "Halo Sales XL Home Solo, saya bandingkan dengan IconNet. Mau cek jaringan XL Home di rumah saya")}
         ${sumber([
           "IconNet: situs resmi iconnet.id dan aplikasi PLN Mobile (alur pendaftaran dengan ID pelanggan PLN).",
-          "Kecepatan upload-download simetris IconNet: GoodStats, perbandingan provider internet rumah 2025.",
+          "Klaim upload sama dengan download IconNet: GoodStats, perbandingan provider internet rumah 2025.",
           SRC_XL,
           SRC_OPENSIGNAL,
         ])}

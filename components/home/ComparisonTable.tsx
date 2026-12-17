@@ -11,7 +11,7 @@ const EFFICIENCY_METRICS = [
     ratio: "Rp 916",
     ratioLabel: "Paling Hemat di Solo Raya 🏆",
     isWinner: true,
-    badges: ["Pasang Rp 0 (Gratis)", "100% Fiber Simetris", "Bebas FUP"],
+    badges: ["Pasang Rp 0 (Gratis)", "100% Fiber", "Bebas FUP"],
   },
   {
     provider: "Provider \"M\"",

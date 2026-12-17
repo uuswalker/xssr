@@ -93,7 +93,7 @@ export default function VideoXlSatuJadiXlHomePage() {
               Tentang Perubahan Nama XL SATU ke XL Home
             </h2>
             <p style={{ color: "#334155", fontSize: 14.5, lineHeight: 1.7, margin: "0 0 14px" }}>
-              Layanan internet rumah fiber optik <strong>XL SATU</strong> kini resmi kembali menggunakan nama <strong>XL Home</strong> dengan dukungan infrastruktur jaringan XLSMART yang lebih stabil, simetris 1:1, dan bebas FUP di seluruh Solo Raya.
+              Layanan internet rumah fiber optik <strong>XL SATU</strong> kini resmi kembali menggunakan nama <strong>XL Home</strong> dengan dukungan infrastruktur jaringan XLSMART yang lebih stabil, dan bebas FUP di seluruh Solo Raya.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
               <Link href="/perubahan-resmi-xl-home/" style={{ color: "#037e64", fontWeight: 700, fontSize: 14 }}>Baca Artikel Lengkap XL Home Itu Apa →</Link>
