@@ -59,6 +59,16 @@ export interface LeadPayload {
   providerSaatIni?: string | null;
 }
 
+// Sumber kunjungan (disimpan Trackers.tsx): "meta-iklan", "google-iklan",
+// UTM gabungan, atau "organik". Ikut tercatat di kolom Halaman Sheet + notif.
+function sumberLead(): string {
+  try {
+    return sessionStorage.getItem("xlsr_utm") || "organik";
+  } catch {
+    return "organik";
+  }
+}
+
 function basePayload(
   tipe: LeadPayload["tipe"],
   f: {
@@ -103,7 +113,7 @@ function basePayload(
       f.lat != null && f.lng != null
         ? `https://www.google.com/maps?q=${f.lat},${f.lng}`
         : "",
-    halaman: window.location.pathname,
+    halaman: window.location.pathname + " • " + sumberLead(),
     referrer: document.referrer || "",
     peminatSekitar: f.peminatSekitar || null,
     providerSaatIni: f.providerSaatIni || null,

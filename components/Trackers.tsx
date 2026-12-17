@@ -36,6 +36,13 @@ export default function Trackers() {
       const parts = [utmSource, utmMedium, utmCampaign].filter(Boolean);
       currentUtm = parts.join("-");
       sessionStorage.setItem("xlsr_utm", currentUtm);
+    } else if (urlParams.get("fbclid")) {
+      // Klik iklan Meta tanpa UTM: tetap kenali sebagai iklan Meta
+      currentUtm = "meta-iklan";
+      sessionStorage.setItem("xlsr_utm", currentUtm);
+    } else if (urlParams.get("gclid") || urlParams.get("gbraid") || urlParams.get("wbraid")) {
+      currentUtm = "google-iklan";
+      sessionStorage.setItem("xlsr_utm", currentUtm);
     }
 
     // Eager attach UTM ke semua tautan WA Sales yang sudah ada di DOM
