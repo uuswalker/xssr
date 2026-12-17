@@ -8,13 +8,22 @@ import { waLink } from "@/lib/site";
  * Komponen server murni: tidak menambah bundle klien / tidak memengaruhi LCP.
  */
 
-// Top 5 halaman organik (GSC 28 hari s/d 16 Des 2026). Tambah slug di sini untuk memperluas.
+// Halaman organik dengan klik/niat tertinggi (GSC 28 hari s/d 16 Des 2026). Tambah slug di sini untuk memperluas.
 export const CTA_CEK_SLUGS = new Set<string>([
   "wifi-tanpa-fup-unlimited",
   "perbedaan-paket-layanan-xl-home",
   "proses-pendaftaran-pemasangan-xl-home-fiber",
   "xl-home-vs-indihome-myrepublic-solo",
   "panduan-warna-tiang-wifi-xl-home-jarak-kabel",
+  // Tambahan 17 Des: niat lokal/komersial tinggi
+  "internet-rakyat-vs-xl-home",
+  "cara-cek-jaringan-xl-home-di-depan-rumah",
+  // Halaman perbandingan & usaha yang ditulis ulang
+  "xl-home-vs-biznet-solo",
+  "xl-home-vs-iconnet-solo",
+  "xl-home-vs-eznet-solo",
+  "xl-home-vs-solonet-opticore-solo",
+  "pasang-wifi-ruko-umkm-kantor-solo",
 ]);
 
 const CSS = `

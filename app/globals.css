@@ -1862,6 +1862,8 @@
   .cl-divider::before { left: 0; }
   .cl-divider::after { right: 0; }
   .cl-label { display: block; font-size: 13px; font-weight: 600; color: var(--color-ink-2); margin: 14px 0 6px 0; }
+  .cl-label-opsional { font-weight: 500; color: var(--color-ink-3, #64748b); font-size: 12px; }
+  .cl-opsional-note { margin: 4px 0 2px; padding: 10px 12px; border-radius: 10px; background: #f0fdf8; border: 1px solid #a7f3d0; color: #065f46; font-size: 13px; line-height: 1.5; }
   .cl-input {
     width: 100%; padding: 12px 14px; border: 1.5px solid var(--color-rule); border-radius: 10px;
     font-size: 14px; box-sizing: border-box;

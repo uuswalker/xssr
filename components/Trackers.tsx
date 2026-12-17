@@ -14,7 +14,7 @@ function appendUtmToWaHref(href: string, utm: string): string {
     const url = new URL(href);
     let text = url.searchParams.get("text") || "";
     if (!text.includes("[Sumber:")) {
-      text = text ? `${text} [Sumber: ${utm}]` : `Halo Sales XL Home Solo [Sumber: ${utm}]`;
+      text = text ? `${text}\n\n[Sumber: ${utm}]` : `Halo Sales XL Home Solo\n\n[Sumber: ${utm}]`;
       url.searchParams.set("text", text);
     }
     return url.toString();
@@ -39,11 +39,12 @@ export default function Trackers() {
     }
 
     // Eager attach UTM ke semua tautan WA Sales yang sudah ada di DOM
-    if (currentUtm) {
+    {
+      const sumberAwal = `web ${window.location.pathname}${currentUtm ? " • " + currentUtm : ""}`;
       document.querySelectorAll<HTMLAnchorElement>('a[href*="wa.me"]').forEach((a) => {
         if (a.getAttribute("data-wa-type") === "support") return;
         if (SUPPORT_WA_NUMBERS.some((num) => a.href.includes(num))) return;
-        a.href = appendUtmToWaHref(a.href, currentUtm!);
+        a.href = appendUtmToWaHref(a.href, sumberAwal);
       });
     }
 
@@ -59,11 +60,11 @@ export default function Trackers() {
         SUPPORT_WA_NUMBERS.some((num) => l.href.includes(num));
       if (isSupport) return;
 
-      // Sisipkan UTM ke pesan WA jika ada
+      // Selalu sisipkan penanda sumber ke pesan WA (halaman asal + UTM bila ada),
+      // supaya sales & AI WA tahu chat ini datang dari web, dari artikel mana.
       const activeUtm = currentUtm || sessionStorage.getItem("xlsr_utm");
-      if (activeUtm) {
-        l.href = appendUtmToWaHref(l.href, activeUtm);
-      }
+      const sumber = `web ${window.location.pathname}${activeUtm ? " • " + activeUtm : ""}`;
+      l.href = appendUtmToWaHref(l.href, sumber);
 
       const linkText = (l.textContent || "").trim().slice(0, 100) || l.className || "wa_link";
 

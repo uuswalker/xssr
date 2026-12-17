@@ -1,643 +1,654 @@
 import type { Artikel } from "./artikel";
 
+/**
+ * Halaman perbandingan & bisnis (Solo Raya).
+ * Ditulis ulang 17 Des 2026: semua angka kompetitor diambil dari sumber resmi /
+ * media yang bisa dicek (lihat kotak "Sumber data" di tiap halaman). Klaim yang
+ * tidak bisa dibuktikan (mis. "simetris 1:1", harga ISP lokal perkiraan,
+ * jumlah perumahan, durasi pasang pasti) sengaja TIDAK dipakai.
+ */
+
 const WA_SALES = "https://wa.me/6287778999141?text=";
+const DIPERBARUI = "Diperbarui 17 Desember 2026";
+const DATE_MOD = "2026-12-17";
+
+// ---------- helper tampilan ----------
+const S = {
+  box: "background:#f0fdf4; border:1.5px solid #037e64; border-radius:12px; padding:18px 20px; margin:16px 0 24px;",
+  boxTitle: "margin:0 0 10px; font-size:16px; font-weight:800; color:#0f172a;",
+  ul: "margin:0; padding-left:20px; font-size:14.5px; color:#334155; line-height:1.7;",
+  table: "width:100%; border-collapse:collapse; font-size:14px; background:#fff; border:1px solid #e2e8f0;",
+  th: "padding:10px 12px; text-align:left;",
+  td: "padding:10px 12px; vertical-align:top;",
+  note: "font-size:12.5px; color:#64748b; margin:6px 0 24px; line-height:1.6;",
+  src: "background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:12px 16px; font-size:12.5px; color:#475569; line-height:1.6; margin:24px 0;",
+  chip: "background:#f1f5f9; color:#0f172a; padding:8px 12px; border-radius:6px; font-size:13px; text-decoration:none; display:inline-block; min-height:20px;",
+};
+
+function box(title: string, items: string[]): string {
+  return `
+        <div class="featured-snippet-box" style="${S.box}">
+          <p style="${S.boxTitle}">${title}</p>
+          <ul style="${S.ul}">
+            ${items.map((i) => `<li>${i}</li>`).join("\n            ")}
+          </ul>
+        </div>`;
+}
+
+function table(headers: string[], rows: string[][]): string {
+  return `
+        <div style="overflow-x:auto; margin:16px 0 8px;">
+          <table style="${S.table}">
+            <thead>
+              <tr style="background:#037e64; color:#fff;">
+                ${headers.map((h) => `<th style="${S.th}">${h}</th>`).join("")}
+              </tr>
+            </thead>
+            <tbody>
+              ${rows
+                .map(
+                  (r, i) =>
+                    `<tr style="border-bottom:1px solid #e2e8f0;${i % 2 ? " background:#f8fafc;" : ""}">${r
+                      .map((c, j) => `<td style="${S.td}${j === 0 ? " font-weight:600;" : ""}">${c}</td>`)
+                      .join("")}</tr>`
+                )
+                .join("\n              ")}
+            </tbody>
+          </table>
+        </div>`;
+}
+
+function cta(judul: string, sub: string, waText: string): string {
+  return `
+        <div class="cta-box" style="background:linear-gradient(135deg, #037e64 0%, #025946 100%); color:#fff; padding:28px; border-radius:12px; text-align:center; margin:32px 0;">
+          <h3 style="color:#fff; font-size:21px; margin-bottom:8px;">${judul}</h3>
+          <p style="color:#e2e8f0; font-size:15px; margin-bottom:20px;">${sub}</p>
+          <a href="${WA_SALES}${encodeURIComponent(waText)}" target="_blank" rel="noopener noreferrer" style="background:#fff; color:#037e64; padding:13px 24px; border-radius:8px; font-weight:700; text-decoration:none; display:inline-block;">Chat Sales Resmi WA (0877-7899-9141)</a>
+        </div>`;
+}
+
+function related(links: [string, string][]): string {
+  return `
+        <h2>Perbandingan &amp; Panduan Lain di Solo Raya</h2>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          ${links.map(([href, t]) => `<a href="${href}" style="${S.chip}">${t}</a>`).join("\n          ")}
+        </div>`;
+}
+
+function sumber(items: string[]): string {
+  return `
+        <div style="${S.src}">
+          <strong>Sumber data (dicek 17 Desember 2026):</strong>
+          <ul style="margin:6px 0 0; padding-left:18px;">
+            ${items.map((i) => `<li>${i}</li>`).join("\n            ")}
+          </ul>
+          Harga provider bisa berubah sewaktu-waktu dan berbeda per wilayah. Pastikan lagi di situs resmi masing-masing sebelum memutuskan.
+        </div>`;
+}
+
+// ---------- fakta XL Home (sumber: lib/paket.ts, harga resmi Solo Raya) ----------
+const XL_PAKET_ROWS: string[][] = [
+  ["Starter 20 Mbps", "Rp185.000/bln", "Biaya pasang Rp100.000"],
+  ["Spark 250 Mbps*", "Rp229.000/bln", "Gratis pasang"],
+  ["Spark 300 Mbps*", "Rp239.000/bln", "Gratis pasang"],
+  ["Spark 400 Mbps*", "Rp299.000/bln", "Gratis pasang"],
+  ["Spark 500 Mbps", "Rp399.000/bln", "Gratis pasang"],
+  ["Spark 1000 Mbps", "Rp899.000/bln", "Gratis pasang"],
+];
+const XL_PAKET_TABLE =
+  table(["Paket XL Home Fiber", "Harga (belum PPN 11%)", "Biaya pasang"], XL_PAKET_ROWS) +
+  `
+        <p style="${S.note}">*Spark 250 = kecepatan normal 100 Mbps + Speed Booster hingga 250 Mbps; Spark 300 = 200 Mbps + booster hingga 300 Mbps; Spark 400 = 300 Mbps + booster hingga 400 Mbps (booster berlaku periode promo tertentu). Semua paket fiber XL Home tanpa FUP.</p>`;
+
+const ALUR_DAFTAR = `
+        <h2>Alur Resmi Pasang Baru XL Home di Solo Raya</h2>
+        <ol style="margin-left:20px; line-height:1.8; font-size:15px; color:#333;">
+          <li><strong>Registrasi &amp; cek lokasi</strong> lewat WhatsApp sales resmi <strong>0877-7899-9141</strong> atau <a href="/cek-jaringan/" style="color:#037e64; font-weight:700;">cek jaringan online</a> (cukup share lokasi).</li>
+          <li><strong>Verifikasi KTP</strong> pemohon lewat tautan resmi XL.</li>
+          <li><strong>Bayar tagihan pertama</strong> lewat kanal resmi XL sebelum pemasangan. Jangan titip uang tunai ke siapa pun.</li>
+          <li><strong>Penjadwalan teknisi</strong> sesuai waktu yang Anda pilih.</li>
+          <li><strong>Pemasangan &amp; aktivasi</strong> di rumah Anda.</li>
+        </ol>`;
+
+const OPENSIGNAL = `Menurut laporan Opensignal <em>Fixed Broadband Experience</em> Indonesia (Oktober 2026, data Juli–September 2026), XL Home meraih penghargaan <strong>Download Speed</strong> dan <strong>Reliability</strong> nasional untuk layanan fixed-line. Untuk <strong>Upload Speed</strong>, MyRepublic di posisi pertama dan XL Home di posisi kedua.`;
+
+const SRC_OPENSIGNAL = `Opensignal, Indonesia Fixed Broadband Experience Report, Oktober 2026 (insights.opensignal.com).`;
+const SRC_XL = `Harga XL Home: daftar harga resmi sales XL Home Solo Raya (belum PPN 11%).`;
 
 export function registerVersusArticles(target: Record<string, Artikel>): void {
   const articles: Artikel[] = [
-    // ================= 1. XL HOME VS EZNET SOLO =================
-    {
-      slug: "xl-home-vs-eznet-solo",
-      title: "XL Home vs EZnet Telkomsel Solo 2026: Adu Harga, FUP & Speed",
-      description: "Bingung pilih XL Home atau EZnet Telkomsel di Solo Raya? Bandingkan harga 150rb vs 185rb/229rb, aturan FUP, kecepatan 10 Mbps vs 250 Mbps & biaya pasang Rp 0!",
-      keywords: [
-        "xl home vs eznet solo",
-        "perbandingan xl home dan eznet",
-        "eznet solo vs xl home",
-        "wifi murah solo eznet atau xl home",
-        "kelebihan kekurangan eznet telkomsel solo",
-        "pasang wifi murah tanpa fup solo",
-      ],
-      ogTitle: "XL Home vs EZnet Telkomsel Solo 2026: Adu Harga, FUP & Speed",
-      ogDescription: "Bandingkan jujur XL Home Fiber vs EZnet Telkomsel di Solo Raya: harga bulanan, kecepatan 10 Mbps vs 250 Mbps, kebijakan FUP, dan total biaya bulan pertama.",
-      ogImage: "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
-      schemas: [
+    // ================= 1. XL HOME VS EZNET =================
+    (() => {
+      const faqs = [
         {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          headline: "XL Home vs EZnet Telkomsel Solo 2026: Mana Lebih Untung untuk Rumah Anda?",
-          description: "Perbandingan lengkap XL Home Fiber vs EZnet Telkomsel di Solo Raya (harga, FUP, kecepatan upload/download, dan biaya instalasi).",
-          author: { "@type": "Organization", name: "XL Home Solo Raya" },
-          publisher: { "@type": "Organization", name: "XL Home Solo Raya" },
-          datePublished: "2026-11-29",
-          dateModified: "2026-11-29",
-          mainEntityOfPage: "https://xlhomesolo.com/xl-home-vs-eznet-solo/",
+          q: "Berapa harga EZnet Telkomsel di Solo?",
+          a: "Menurut FAQ resmi Telkomsel, EZnet kecepatan hingga 10 Mbps dihargai Rp150.000/bulan untuk wilayah Jawa dan Bali. Halaman utama EZnet menyebut harga mulai Rp170.000. Tanyakan harga final (termasuk PPN dan biaya awal) saat mendaftar.",
         },
         {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: [
-            {
-              "@type": "Question",
-              name: "Mana lebih murah di bulan pertama: XL Home atau EZnet Telkomsel?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "EZnet menawarkan tarif dasar sekitar Rp 150.000/bln (kecepatan dasar ~10 Mbps + biaya pasang + PPN). Namun untuk kecepatan tinggi, XL Home Spark 250 Mbps (Rp 229.000/bln belum PPN) sudah GRATIS biaya pasang Rp 0 sehingga jauh lebih hemat per Mbps dan lebih lega untuk keluarga.",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "Apakah XL Home lebih cepat daripada EZnet di Solo Raya?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Ya. XL Home menyediakan paket mulai 20 Mbps (Rp 185.000/bln) hingga 250 Mbps (Rp 229.000/bln) dengan rasio simetris 1:1 dan 100% Tanpa FUP, sedangkan EZnet difokuskan untuk pemakaian ringan kecepatan dasar.",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "Kapan sebaiknya pilih XL Home dibanding EZnet?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Pilih XL Home jika di rumah ada 3+ perangkat aktif, Smart TV, CCTV, anak sekolah/WFH, atau ingin bebas FUP seumur hidup. Pilih EZnet hanya jika lokasi Anda belum terjangkau tiang fiber XL Home.",
-              },
-            },
-          ],
-        },
-      ],
-      faqs: [
-        {
-          q: "Mana lebih murah di bulan pertama: XL Home atau EZnet Telkomsel?",
-          a: "EZnet menawarkan tarif dasar sekitar Rp 150.000/bln (kecepatan dasar ~10 Mbps + biaya pasang + PPN). Namun untuk kecepatan tinggi, XL Home Spark 250 Mbps (Rp 229.000/bln belum PPN) sudah GRATIS biaya pasang Rp 0 sehingga jauh lebih hemat per Mbps dan lebih lega untuk keluarga.",
+          q: "Lebih cepat mana, XL Home atau EZnet?",
+          a: "Untuk kecepatan, XL Home menawarkan pilihan jauh lebih tinggi: mulai 20 Mbps (Rp185.000/bln) sampai 1000 Mbps, sedangkan paket EZnet yang tercantum di FAQ resmi adalah hingga 10 Mbps. Paket XL Home Spark 250 Mbps (Rp229.000/bln, belum PPN) gratis biaya pasang.",
         },
         {
-          q: "Apakah XL Home lebih cepat daripada EZnet di Solo Raya?",
-          a: "Ya. XL Home menyediakan paket mulai 20 Mbps (Rp 185.000/bln) hingga 250 Mbps (Rp 229.000/bln) dengan rasio simetris 1:1 dan 100% Tanpa FUP, sedangkan EZnet difokuskan untuk pemakaian ringan kecepatan dasar.",
+          q: "Kapan EZnet lebih masuk akal dibanding XL Home?",
+          a: "Kalau pemakaian sangat ringan (1–2 HP untuk chat dan sosial media) dan anggaran paling utama, atau alamat Anda belum terjangkau jaringan XL Home. Untuk keluarga dengan Smart TV, belajar online, atau WFH, kecepatan 10 Mbps cepat terasa sesak.",
         },
-        {
-          q: "Kapan sebaiknya pilih XL Home dibanding EZnet?",
-          a: "Pilih XL Home jika di rumah ada 3+ perangkat aktif, Smart TV, CCTV, anak sekolah/WFH, atau ingin bebas FUP seumur hidup. Pilih EZnet hanya jika lokasi Anda belum terjangkau tiang fiber XL Home.",
+      ];
+      return {
+        slug: "xl-home-vs-eznet-solo",
+        title: "XL Home vs EZnet Telkomsel Solo 2026: Harga, Speed & Mana Cocok",
+        description: "EZnet 10 Mbps Rp150rb (Jawa-Bali) vs XL Home 20 Mbps Rp185rb atau 250 Mbps Rp229rb gratis pasang. Bandingkan jujur untuk rumah di Solo Raya, plus kapan EZnet lebih cocok.",
+        keywords: [
+          "xl home vs eznet solo",
+          "perbandingan xl home dan eznet",
+          "eznet solo",
+          "harga eznet telkomsel",
+          "wifi murah solo eznet atau xl home",
+        ],
+        ogTitle: "XL Home vs EZnet Telkomsel Solo 2026: Harga, Speed & Mana Cocok",
+        ogDescription: "Perbandingan jujur XL Home vs EZnet di Solo Raya: harga resmi, kecepatan, biaya pasang, dan siapa yang cocok pilih masing-masing.",
+        ogImage: "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
+        schemas: [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: "XL Home vs EZnet Telkomsel Solo 2026: Harga, Speed & Mana Cocok",
+            description: "Perbandingan XL Home dan EZnet Telkomsel untuk rumah di Solo Raya berdasarkan harga resmi.",
+            author: { "@type": "Organization", name: "XL Home Solo Raya" },
+            publisher: { "@type": "Organization", name: "XL Home Solo Raya" },
+            datePublished: "2026-11-29",
+            dateModified: DATE_MOD,
+            mainEntityOfPage: "https://xlhomesolo.com/xl-home-vs-eznet-solo/",
+          },
+        ],
+        faqs,
+        hero: {
+          crumb: "<a href='https://xlhomesolo.com/'>Beranda</a> / <a href='/artikel/'>Artikel</a> / XL Home vs EZnet Solo",
+          h1: "XL Home vs EZnet Telkomsel di Solo Raya: Mana yang Pas untuk Rumah Anda?",
+          sub: "Dua-duanya internet rumah murah, tapi kelasnya beda. Ini perbandingan berdasarkan harga resmi, bukan kira-kira.",
+          meta: `${DIPERBARUI} · Perbandingan ISP Solo Raya`,
         },
-      ],
-      hero: {
-        crumb: "<a href='https://xlhomesolo.com/'>Beranda</a> / <a href='/artikel/'>Artikel</a> / XL Home vs EZnet Solo",
-        h1: "XL Home vs EZnet Telkomsel Solo 2026: Perbandingan Jujur Harga, Speed & FUP",
-        sub: "Jangan salah pilih WiFi murah di Solo Raya! Simak perbandingan detail XL Home Fiber vs EZnet Telkomsel sebelum mendaftar.",
-        meta: "Diperbarui 29 November 2026 · Perbandingan ISP Solo Raya",
-      },
-      headerCta: WA_SALES + encodeURIComponent("Halo Sales XL Home Solo, saya sedang bandingkan XL Home vs EZnet dan mau cek jaringan fiber di rumah saya"),
-      bodyHtml: `
-        <div class="featured-snippet-box" style="background:#f0fdf4; border:1.5px solid #037e64; border-radius:12px; padding:18px 20px; margin:16px 0 24px;">
-          <p style="margin:0 0 10px; font-size:16px; font-weight:800; color:#0f172a;">📌 Vonis Cepat: XL Home vs EZnet Telkomsel di Solo Raya (2026)</p>
-          <ul style="margin:0; padding-left:20px; font-size:14px; color:#334155; line-height:1.7;">
-            <li><strong>Kecepatan &amp; Value per Rupiah:</strong> <strong>XL Home menang telak</strong> — selisih tipis di harga bulanan, dapat <strong>20 Mbps (Rp 185rb)</strong> hingga <strong>250 Mbps (Rp 229rb, Gratis Pasang Rp 0)</strong> vs kecepatan dasar EZnet (~10 Mbps).</li>
-            <li><strong>Aturan FUP:</strong> XL Home Fiber <strong>100% Unlimited Tanpa FUP</strong> (kecepatan tetap penuh sampai akhir bulan).</li>
-            <li><strong>Rasio Upload:</strong> XL Home <strong>simetris 1:1</strong> — unggul jauh untuk Zoom, CCTV, dan live jualan dibanding koneksi asimetris.</li>
-          </ul>
-        </div>
+        headerCta: WA_SALES + encodeURIComponent("Halo Sales XL Home Solo, saya sedang bandingkan XL Home vs EZnet dan mau cek jaringan di rumah saya"),
+        bodyHtml: `${box("📌 Ringkasan Singkat", [
+          "<strong>EZnet (Telkomsel):</strong> paket hingga 10 Mbps, Rp150.000/bulan untuk Jawa–Bali menurut FAQ resmi Telkomsel.",
+          "<strong>XL Home Fiber:</strong> mulai 20 Mbps Rp185.000/bln (pasang Rp100rb), atau Spark 250 Mbps Rp229.000/bln <strong>gratis pasang</strong> (belum PPN 11%).",
+          "<strong>Intinya:</strong> selisih sekitar Rp35–80 ribu per bulan, tapi kecepatan yang didapat bisa 2× sampai 10× lebih besar di XL Home.",
+        ])}
 
-        <h2>Tabel Perbandingan XL Home Fiber vs EZnet Telkomsel (Solo Raya 2026)</h2>
-        <div style="overflow-x:auto; margin:16px 0 28px;">
-          <table style="width:100%; border-collapse:collapse; font-size:14px; background:#fff; border:1px solid #e2e8f0;">
-            <thead>
-              <tr style="background:#037e64; color:#fff; text-align:left;">
-                <th style="padding:10px 12px;">Aspek</th>
-                <th style="padding:10px 12px;">XL Home Fiber (FTTH)</th>
-                <th style="padding:10px 12px;">EZnet (Telkomsel)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr style="border-bottom:1px solid #e2e8f0;">
-                <td style="padding:10px 12px; font-weight:600;">Harga Mulai</td>
-                <td style="padding:10px 12px;">Rp 185.000/bln (20 Mbps) · <strong>Rp 229.000/bln (250 Mbps)</strong></td>
-                <td style="padding:10px 12px;">~Rp 150.000/bln (kecepatan dasar ~10 Mbps)</td>
-              </tr>
-              <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;">
-                <td style="padding:10px 12px; font-weight:600;">Biaya Pasang Baru</td>
-                <td style="padding:10px 12px; color:#037e64; font-weight:700;">Gratis Rp 0 (paket 250 Mbps+) / Rp 100rb (20 Mbps)</td>
-                <td style="padding:10px 12px;">Ada biaya PSB di tagihan awal</td>
-              </tr>
-              <tr style="border-bottom:1px solid #e2e8f0;">
-                <td style="padding:10px 12px; font-weight:600;">Kebijakan FUP</td>
-                <td style="padding:10px 12px; color:#037e64; font-weight:700;">100% Tanpa FUP (Unlimited Murni)</td>
-                <td style="padding:10px 12px;">Pemakaian wajar / profil ringan</td>
-              </tr>
-              <tr style="background:#f8fafc;">
-                <td style="padding:10px 12px; font-weight:600;">Cocok Untuk</td>
-                <td style="padding:10px 12px;">Keluarga, WFH, Smart TV 4K, Gaming, Kos &amp; UMKM</td>
-                <td style="padding:10px 12px;">Browsing ringan 1–2 HP di area belum ada XL Home</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <h2>Apa Itu EZnet?</h2>
+        <p>EZnet adalah internet rumah dari Telkomsel untuk segmen yang paling mementingkan harga. Telkomsel menyebutnya didukung jaringan fiber optik, dan sejak 2026 EZnet juga tersedia dalam varian wireless (FWA). Paket yang tercantum di FAQ resmi Telkomsel adalah <strong>hingga 10 Mbps</strong> dengan harga Rp150.000/bulan untuk Jawa dan Bali. Di halaman utamanya, EZnet ditulis "mulai Rp170.000", jadi pastikan harga final saat mendaftar.</p>
+        <p>10 Mbps cukup untuk 1–2 HP yang dipakai chat, sosial media, dan YouTube resolusi standar. Begitu ada Smart TV, anak sekolah online, atau orang yang meeting Zoom di jam yang sama, kecepatan sebesar itu mulai terasa berebut.</p>
 
-        <h2>Kesimpulan: Mana yang Harus Anda Pilih?</h2>
-        <p>Jika rumah Anda di Surakarta, Sukoharjo, Karanganyar, atau Boyolali sudah masuk jangkauan kabel fiber <strong>XL Home</strong>, selisih puluhan ribu rupiah memberi lonjakan kecepatan hingga <strong>10×–25× lipat</strong> (Spark 250 Mbps Rp 229rb/bln, Gratis Pasang Rp 0) tanpa FUP. Cek lokasi rumah Anda dulu secara gratis di <a href="/cek-jaringan/" style="color:#037e64; font-weight:700;">Cek Jaringan Fiber Solo Raya</a>.</p>
+        <h2>Harga &amp; Paket XL Home Fiber di Solo Raya</h2>
+        ${XL_PAKET_TABLE}
 
-        <div class="cta-box" style="background:linear-gradient(135deg, #037e64 0%, #025946 100%); color:#fff; padding:28px; border-radius:12px; text-align:center; margin:32px 0;">
-          <h3 style="color:#fff; font-size:22px; margin-bottom:8px;">Cek Apakah Rumah Anda Tercover XL Home 250 Mbps!</h3>
-          <p style="color:#e2e8f0; font-size:15px; margin-bottom:20px;">Gratis biaya pasang Rp 0 untuk paket 250 Mbps+. Kirim share location via WA sekarang.</p>
-          <a href="${WA_SALES}${encodeURIComponent("Halo Sales XL Home Solo, saya mau cek jaringan FTTH dan promo paket 250 Mbps gratis pasang")}" target="_blank" rel="noopener noreferrer" style="background:#fff; color:#037e64; padding:12px 24px; border-radius:8px; font-weight:700; text-decoration:none; display:inline-block;">Chat Sales Resmi WA (0877-7899-9141)</a>
-        </div>
+        <h2>Perbandingan Langsung</h2>
+        ${table(
+          ["Aspek", "XL Home Fiber", "EZnet (Telkomsel)"],
+          [
+            ["Paket termurah", "20 Mbps — Rp185.000/bln", "10 Mbps — Rp150.000/bln (Jawa–Bali)"],
+            ["Paket di bawah Rp250 ribu", "Spark 250 Mbps — Rp229.000/bln", "Belum ada pilihan kecepatan lebih tinggi di FAQ resmi"],
+            ["Biaya pasang", "Gratis untuk 250 Mbps ke atas; Rp100rb untuk 20 Mbps", "Tanyakan saat daftar"],
+            ["Kuota", "Tanpa FUP", "Tanyakan ketentuan pemakaian saat daftar"],
+            ["Cocok untuk", "Keluarga 3+ orang, Smart TV, WFH, sekolah online, CCTV", "1–2 orang, pemakaian ringan, anggaran paling ketat"],
+          ]
+        )}
+        <p style="${S.note}">Harga XL Home belum termasuk PPN 11%. Angka EZnet sesuai FAQ resmi Telkomsel.</p>
 
-        <h2>Perbandingan Provider Lain di Solo Raya</h2>
-        <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <a href="/xl-home-vs-iconnet-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs Iconnet PLN Solo</a>
-          <a href="/xl-home-vs-biznet-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs Biznet Home Solo</a>
-          <a href="/xl-home-vs-indihome-myrepublic-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs IndiHome &amp; MyRepublic</a>
-          <a href="/promo-perumahan-solo/" style="background:#f0fdf4; color:#037e64; border:1px solid #037e64; padding:6px 12px; border-radius:6px; font-size:13px; font-weight:600; text-decoration:none;">Cek 231 Perumahan FTTH Solo Raya</a>
-        </div>
+        <h2>Hitungan Sederhana: Rupiah per Mbps</h2>
+        <p>Dengan EZnet 10 Mbps di Rp150.000, Anda membayar sekitar <strong>Rp15.000 per Mbps</strong>. Dengan XL Home Starter 20 Mbps di Rp185.000, sekitar <strong>Rp9.250 per Mbps</strong>. Kalau memilih Spark 250 Mbps (kecepatan normal 100 Mbps + booster hingga 250 Mbps) di Rp229.000, bahkan dengan patokan 100 Mbps saja hitungannya sekitar <strong>Rp2.290 per Mbps</strong>, dan biaya pasangnya gratis.</p>
+
+        <h2>Jadi, Pilih Mana?</h2>
+        <ul style="line-height:1.8; font-size:15px; color:#333;">
+          <li><strong>Pilih EZnet</strong> kalau pemakaian sangat ringan, cuma 1–2 HP, dan setiap puluhan ribu rupiah benar-benar menentukan.</li>
+          <li><strong>Pilih XL Home</strong> kalau di rumah ada 3 orang lebih, Smart TV, laptop kerja, atau CCTV. Selisih biaya bulanannya kecil dibanding tambahan kecepatan yang didapat.</li>
+          <li><strong>Belum tahu jaringan mana yang masuk ke rumah?</strong> Cek dulu. Kalau tiang fiber XL Home belum sampai, ada <a href="/wifi-tanpa-kabel-solo/" style="color:#037e64; font-weight:700;">XL Home Wireless</a> mulai Rp650rb untuk 4 bulan (belum PPN), dengan perangkat indoor + outdoor yang dipasang teknisi.</li>
+        </ul>
+
+        <p>${OPENSIGNAL}</p>
+        ${ALUR_DAFTAR}
+        ${cta("Cek Dulu Jaringan di Rumah Anda", "Gratis, tanpa kewajiban pasang. Kirim share lokasi lewat WhatsApp.", "Halo Sales XL Home Solo, saya bandingkan dengan EZnet. Mau cek jaringan XL Home di rumah saya")}
+        ${sumber([
+          "EZnet: FAQ resmi Telkomsel “Berapa biaya berlangganan EZnet by Telkomsel” dan halaman telkomsel.com/eznet.",
+          "Varian EZnet fiber &amp; FWA: Bisnis.com, 22 April 2026.",
+          SRC_XL,
+          SRC_OPENSIGNAL,
+        ])}
+        ${related([
+          ["/xl-home-vs-biznet-solo/", "XL Home vs Biznet"],
+          ["/xl-home-vs-iconnet-solo/", "XL Home vs IconNet"],
+          ["/xl-home-vs-indihome-myrepublic-solo/", "XL Home vs IndiHome &amp; MyRepublic"],
+          ["/internet-rakyat-vs-xl-home/", "Internet Rakyat vs XL Home"],
+          ["/berapa-mbps-untuk-berapa-orang/", "Berapa Mbps untuk Berapa Orang"],
+        ])}
       `,
-    },
+      };
+    })(),
 
-    // ================= 2. XL HOME VS ICONNET SOLO =================
-    {
-      slug: "xl-home-vs-iconnet-solo",
-      title: "XL Home vs Iconnet PLN Solo 2026: Adu Kecepatan, Harga & Stabilitas",
-      description: "Perbandingan lengkap XL Home Fiber vs Iconnet PLN di Solo, Sukoharjo & Karanganyar 2026: harga per Mbps, kecepatan simetris 1:1, biaya pasang Rp 0 & layanan teknisi.",
-      keywords: [
-        "xl home vs iconnet solo",
-        "iconnet vs xl home karanganyar sukoharjo",
-        "perbandingan xl home dan iconnet pln",
-        "bagus mana xl home atau iconnet",
-        "pasang wifi solo iconnet atau xl home",
-      ],
-      ogTitle: "XL Home vs Iconnet PLN Solo 2026: Adu Kecepatan, Harga & Stabilitas",
-      ogDescription: "Pilih XL Home Fiber atau Iconnet PLN di Solo Raya? Cek adu harga, kecepatan 250 Mbps, kebijakan tanpa FUP, dan kecepatan respon teknisi.",
-      ogImage: "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
-      schemas: [
+    // ================= 2. XL HOME VS ICONNET =================
+    (() => {
+      const faqs = [
         {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          headline: "XL Home vs Iconnet PLN Solo 2026: Mana Lebih Stabil untuk Perumahan?",
-          description: "Perbandingan jujur XL Home Fiber vs Iconnet PLN di Solo Raya: harga, kecepatan, FUP, dan proses pasang baru.",
-          author: { "@type": "Organization", name: "XL Home Solo Raya" },
-          publisher: { "@type": "Organization", name: "XL Home Solo Raya" },
-          datePublished: "2026-11-29",
-          dateModified: "2026-11-29",
-          mainEntityOfPage: "https://xlhomesolo.com/xl-home-vs-iconnet-solo/",
+          q: "Berapa harga IconNet di Solo?",
+          a: "Harga dan kecepatan IconNet (PLN Icon Plus) berbeda per wilayah dan sering berubah karena promo. Cara paling akurat adalah cek langsung di aplikasi PLN Mobile atau situs resmi IconNet dengan alamat rumah Anda.",
         },
         {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: [
-            {
-              "@type": "Question",
-              name: "Mana yang lebih cepat di harga Rp 200 ribuan: XL Home atau Iconnet?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Di kisaran Rp 229.000/bulan (belum PPN 11%), XL Home Spark menawarkan kecepatan hingga 250 Mbps dengan gratis biaya pasang Rp 0 dan 100% Tanpa FUP, jauh lebih tinggi dibanding paket harga setara di kelas 20–50 Mbps.",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "Bagaimana perbandingan respon teknisi di Solo, Sukoharjo & Karanganyar?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Pendaftaran XL Home Solo Raya dibantu langsung oleh sales lokal via WhatsApp 0877-7899-9141 mulai dari cek port ODP hingga jadwal instalasi 1–2 hari kerja tanpa antre panjang.",
-              },
-            },
-          ],
-        },
-      ],
-      faqs: [
-        {
-          q: "Mana yang lebih cepat di harga Rp 200 ribuan: XL Home atau Iconnet?",
-          a: "Di kisaran Rp 229.000/bulan (belum PPN 11%), XL Home Spark menawarkan kecepatan hingga 250 Mbps dengan gratis biaya pasang Rp 0 dan 100% Tanpa FUP, jauh lebih tinggi dibanding paket harga setara di kelas 20–50 Mbps.",
+          q: "Apa kelebihan IconNet?",
+          a: "IconNet memakai jaringan fiber milik PLN Icon Plus dan memasarkan kecepatan upload sama dengan download. Pendaftarannya terhubung dengan ID pelanggan PLN lewat aplikasi PLN Mobile.",
         },
         {
-          q: "Bagaimana perbandingan respon teknisi di Solo, Sukoharjo & Karanganyar?",
-          a: "Pendaftaran XL Home Solo Raya dibantu langsung oleh sales lokal via WhatsApp 0877-7899-9141 mulai dari cek port ODP hingga jadwal instalasi 1–2 hari kerja tanpa antre panjang.",
+          q: "Apa kelebihan XL Home dibanding IconNet di Solo Raya?",
+          a: "XL Home punya paket Spark 250 Mbps Rp229.000/bln (belum PPN) dengan gratis biaya pasang, tanpa FUP, dan didampingi sales lokal Solo Raya dari cek lokasi sampai teknisi datang. Menurut Opensignal (Oktober 2026), XL Home juga meraih penghargaan Download Speed dan Reliability nasional untuk fixed-line.",
         },
-      ],
-      hero: {
-        crumb: "<a href='https://xlhomesolo.com/'>Beranda</a> / <a href='/artikel/'>Artikel</a> / XL Home vs Iconnet Solo",
-        h1: "XL Home vs Iconnet PLN Solo 2026: Adu Kecepatan, Harga & Stabilitas",
-        sub: "Panduan memilih antara XL Home Fiber dan Iconnet PLN untuk perumahan di Solo, Sukoharjo, Karanganyar & Boyolali.",
-        meta: "Diperbarui 29 November 2026 · Perbandingan ISP Solo Raya",
-      },
-      headerCta: WA_SALES + encodeURIComponent("Halo Sales XL Home Solo, saya sedang bandingkan XL Home vs Iconnet PLN dan mau cek tiang fiber"),
-      bodyHtml: `
-        <div class="featured-snippet-box" style="background:#f0fdf4; border:1.5px solid #037e64; border-radius:12px; padding:18px 20px; margin:16px 0 24px;">
-          <p style="margin:0 0 10px; font-size:16px; font-weight:800; color:#0f172a;">📌 Ringkasan Cepat: XL Home vs Iconnet PLN di Solo Raya</p>
-          <ul style="margin:0; padding-left:20px; font-size:14px; color:#334155; line-height:1.7;">
-            <li><strong>Speed di Budget Rp 200rb-an:</strong> XL Home Spark kasih hingga <strong>250 Mbps (Rp 229rb/bln)</strong> dengan <strong>Gratis Pasang Rp 0</strong>.</li>
-            <li><strong>Stabilitas &amp; Simetris:</strong> Jaringan 100% FTTH XL Home simetris 1:1 dan murni <strong>bebas FUP</strong>.</li>
-            <li><strong>Cakupan Perumahan:</strong> Lebih dari <strong>231 perumahan di Solo Raya</strong> sudah terverifikasi jaringan FTTH aktif XL Home.</li>
-          </ul>
-        </div>
+      ];
+      return {
+        slug: "xl-home-vs-iconnet-solo",
+        title: "XL Home vs IconNet PLN Solo 2026: Harga, Upload & Cara Daftar",
+        description: "Bandingkan XL Home dan IconNet PLN untuk rumah di Solo Raya: harga XL Home 250 Mbps Rp229rb gratis pasang, kelebihan IconNet, cara daftar masing-masing, dan cara memilih.",
+        keywords: [
+          "xl home vs iconnet solo",
+          "iconnet solo",
+          "perbandingan iconnet dan xl home",
+          "iconnet pln atau xl home",
+          "wifi pln solo",
+        ],
+        ogTitle: "XL Home vs IconNet PLN Solo 2026: Harga, Upload & Cara Daftar",
+        ogDescription: "Perbandingan jujur XL Home vs IconNet di Solo Raya, lengkap dengan cara mengecek harga IconNet di alamat Anda.",
+        ogImage: "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
+        schemas: [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: "XL Home vs IconNet PLN Solo 2026: Harga, Upload & Cara Daftar",
+            description: "Perbandingan XL Home dan IconNet PLN untuk rumah di Solo Raya.",
+            author: { "@type": "Organization", name: "XL Home Solo Raya" },
+            publisher: { "@type": "Organization", name: "XL Home Solo Raya" },
+            datePublished: "2026-11-29",
+            dateModified: DATE_MOD,
+            mainEntityOfPage: "https://xlhomesolo.com/xl-home-vs-iconnet-solo/",
+          },
+        ],
+        faqs,
+        hero: {
+          crumb: "<a href='https://xlhomesolo.com/'>Beranda</a> / <a href='/artikel/'>Artikel</a> / XL Home vs IconNet Solo",
+          h1: "XL Home vs IconNet PLN di Solo Raya: Perbandingan Jujur Sebelum Pasang",
+          sub: "IconNet punya kelebihan sendiri, XL Home juga. Ini cara membandingkannya dengan benar untuk alamat Anda.",
+          meta: `${DIPERBARUI} · Perbandingan ISP Solo Raya`,
+        },
+        headerCta: WA_SALES + encodeURIComponent("Halo Sales XL Home Solo, saya sedang bandingkan XL Home vs IconNet dan mau cek jaringan di rumah saya"),
+        bodyHtml: `${box("📌 Ringkasan Singkat", [
+          "<strong>IconNet (PLN Icon Plus):</strong> internet fiber dengan jaringan milik PLN, daftar lewat PLN Mobile, memasarkan upload sama dengan download. Harga berbeda per wilayah.",
+          "<strong>XL Home Fiber:</strong> Spark 250 Mbps Rp229.000/bln <strong>gratis pasang</strong>, tanpa FUP, didampingi sales lokal Solo Raya (harga belum PPN 11%).",
+          "<strong>Cara memilih:</strong> cek dua-duanya di alamat Anda, lalu bandingkan total biaya bulan pertama dan kecepatan normal (bukan hanya angka promo).",
+        ])}
 
-        <h2>Perbandingan Head-to-Head XL Home vs Iconnet PLN (2026)</h2>
-        <div style="overflow-x:auto; margin:16px 0 28px;">
-          <table style="width:100%; border-collapse:collapse; font-size:14px; background:#fff; border:1px solid #e2e8f0;">
-            <thead>
-              <tr style="background:#037e64; color:#fff; text-align:left;">
-                <th style="padding:10px 12px;">Kriteria</th>
-                <th style="padding:10px 12px;">XL Home Fiber</th>
-                <th style="padding:10px 12px;">Iconnet (PLN Icon Plus)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr style="border-bottom:1px solid #e2e8f0;">
-                <td style="padding:10px 12px; font-weight:600;">Paket Hemat</td>
-                <td style="padding:10px 12px;">Starter 20 Mbps — Rp 185.000/bln (pasang Rp 100rb)</td>
-                <td style="padding:10px 12px;">Kisaran Rp 200rb-an (20–35 Mbps)</td>
-              </tr>
-              <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;">
-                <td style="padding:10px 12px; font-weight:600;">Paket Best Seller</td>
-                <td style="padding:10px 12px; color:#037e64; font-weight:700;">Spark 250 Mbps — Rp 229.000/bln (Gratis Pasang Rp 0)</td>
-                <td style="padding:10px 12px;">Kecepatan 50–100 Mbps di tarif lebih tinggi</td>
-              </tr>
-              <tr style="border-bottom:1px solid #e2e8f0;">
-                <td style="padding:10px 12px; font-weight:600;">Kebijakan FUP</td>
-                <td style="padding:10px 12px; color:#037e64; font-weight:700;">100% Bebas FUP</td>
-                <td style="padding:10px 12px;">Unlimited sesuai ketentuan pemakaian wajar</td>
-              </tr>
-              <tr style="background:#f8fafc;">
-                <td style="padding:10px 12px; font-weight:600;">Koordinasi Pasang</td>
-                <td style="padding:10px 12px; color:#037e64; font-weight:700;">Langsung via Sales Lokal Solo Raya (1–2 hari kerja)</td>
-                <td style="padding:10px 12px;">Melalui antrean aplikasi / mitra regional</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <h2>Mengenal IconNet</h2>
+        <p>IconNet adalah layanan internet rumah dari PLN Icon Plus, anak usaha PLN. Jaringannya memanfaatkan infrastruktur fiber milik grup PLN. Pendaftarannya terhubung dengan <strong>ID pelanggan PLN</strong> melalui aplikasi PLN Mobile atau situs resmi IconNet: Anda memilih alamat, mengecek ketersediaan, memilih paket, lalu membayar biaya pasang sebelum dijadwalkan teknisi.</p>
+        <p>Salah satu poin yang ditonjolkan IconNet adalah kecepatan <strong>upload yang sama dengan download</strong>. Ini berguna untuk yang sering kirim file besar, live streaming, atau memantau CCTV dari luar rumah.</p>
+        <p>Yang perlu Anda cek sendiri: harga IconNet berbeda per wilayah dan sering ada promo yang berubah. Kami tidak mencantumkan angka IconNet di sini supaya tidak menyesatkan. Cek di PLN Mobile dengan alamat rumah Anda.</p>
 
-        <div class="cta-box" style="background:linear-gradient(135deg, #037e64 0%, #025946 100%); color:#fff; padding:28px; border-radius:12px; text-align:center; margin:32px 0;">
-          <h3 style="color:#fff; font-size:22px; margin-bottom:8px;">Mau Speed 250 Mbps Harga 229rb + Gratis Pasang?</h3>
-          <p style="color:#e2e8f0; font-size:15px; margin-bottom:20px;">Cek port ODP depan rumah Anda di Solo, Sukoharjo, Karanganyar &amp; Boyolali dalam hitungan menit.</p>
-          <a href="${WA_SALES}${encodeURIComponent("Halo Sales XL Home Solo, saya mau cek jaringan FTTH dan daftar paket Spark 250 Mbps")}" target="_blank" rel="noopener noreferrer" style="background:#fff; color:#037e64; padding:12px 24px; border-radius:8px; font-weight:700; text-decoration:none; display:inline-block;">Chat Sales Resmi WA (0877-7899-9141)</a>
-        </div>
+        <h2>Harga &amp; Paket XL Home Fiber di Solo Raya</h2>
+        ${XL_PAKET_TABLE}
 
-        <h2>Perbandingan Provider Lain di Solo Raya</h2>
-        <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <a href="/xl-home-vs-eznet-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs EZnet Telkomsel</a>
-          <a href="/xl-home-vs-biznet-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs Biznet Home Solo</a>
-          <a href="/xl-home-vs-indihome-myrepublic-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs IndiHome &amp; MyRepublic</a>
-          <a href="/cek-jaringan/" style="background:#f0fdf4; color:#037e64; border:1px solid #037e64; padding:6px 12px; border-radius:6px; font-size:13px; font-weight:600; text-decoration:none;">Cek Jaringan Fiber Online</a>
-        </div>
-      `,
-    },
+        <h2>Perbandingan Langsung</h2>
+        ${table(
+          ["Aspek", "XL Home Fiber", "IconNet (PLN Icon Plus)"],
+          [
+            ["Jaringan", "Fiber optik XL Home (FTTH)", "Fiber optik grup PLN"],
+            ["Paket populer", "Spark 250 Mbps — Rp229.000/bln, gratis pasang", "Cek per wilayah di PLN Mobile"],
+            ["Upload", "Juara 2 nasional Upload Speed (Opensignal, Okt 2026)", "Dipasarkan sama dengan download"],
+            ["Kuota", "Tanpa FUP", "Unlimited, tanyakan ketentuannya"],
+            ["Cara daftar", "WhatsApp sales lokal Solo Raya, atau cek jaringan online", "Aplikasi PLN Mobile / situs IconNet, butuh ID pelanggan PLN"],
+            ["Pilihan kalau fiber belum masuk", "XL Home Wireless (FWA) mulai Rp650rb/4 bulan", "Tanyakan ke IconNet"],
+          ]
+        )}
+        <p style="${S.note}">Harga XL Home belum termasuk PPN 11%.</p>
 
-    // ================= 3. XL HOME VS BIZNET SOLO =================
-    {
-      slug: "xl-home-vs-biznet-solo",
-      title: "XL Home vs Biznet Home Solo 2026: Adu Biaya Pasang, Ping & Speed",
-      description: "Bandingkan XL Home Fiber vs Biznet Home di Solo Baru, Colomadu & Solo Kota 2026: total biaya bulan pertama (Gratis Pasang Rp 0 vs biaya awal Biznet), speed 250 Mbps & tanpa FUP!",
-      keywords: [
-        "xl home vs biznet solo",
-        "biznet vs xl home solo baru colomadu",
-        "biaya pasang biznet vs xl home solo",
-        "perbandingan xl home dan biznet home",
-        "wifi gaming wfh solo biznet atau xl home",
-      ],
-      ogTitle: "XL Home vs Biznet Home Solo 2026: Adu Biaya Pasang, Ping & Speed",
-      ogDescription: "Sama-sama fiber cepat tanpa FUP, tapi beda jauh di biaya bulan pertama! Cek perbandingan jujur XL Home vs Biznet Home di Solo Raya.",
-      ogImage: "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
-      schemas: [
-        {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          headline: "XL Home vs Biznet Home Solo 2026: Perbandingan Total Biaya Awal & Performa",
-          description: "Adu tuntas XL Home Fiber vs Biznet Home di Solo Raya: biaya instalasi awal, sewa/beli modem, kecepatan simetris, dan jangkauan perumahan.",
-          author: { "@type": "Organization", name: "XL Home Solo Raya" },
-          publisher: { "@type": "Organization", name: "XL Home Solo Raya" },
-          datePublished: "2026-11-29",
-          dateModified: "2026-11-29",
-          mainEntityOfPage: "https://xlhomesolo.com/xl-home-vs-biznet-solo/",
-        },
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: [
-            {
-              "@type": "Question",
-              name: "Berapa selisih biaya awal pasang XL Home vs Biznet di Solo?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "XL Home Spark 250 Mbps (Rp 229.000/bln belum PPN) memberikan GRATIS biaya pasang Rp 0 dan modem WiFi fiber dipinjamkan tanpa biaya beli perangkat. Di Biznet Home, pelanggan umumnya perlu menyiapkan biaya instalasi dan/atau perangkat awal yang membuat pengeluaran bulan pertama jauh lebih tinggi.",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "Apakah XL Home stabil untuk gaming dan live streaming seperti Biznet?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Ya. XL Home menggunakan 100% kabel FTTH fiber optik dengan kecepatan simetris 1:1 dan tanpa FUP, sehingga ping gaming tetap rendah (<20ms) dan upload live TikTok/Shopee berjalan lancar.",
-              },
-            },
-          ],
-        },
-      ],
-      faqs: [
-        {
-          q: "Berapa selisih biaya awal pasang XL Home vs Biznet di Solo?",
-          a: "XL Home Spark 250 Mbps (Rp 229.000/bln belum PPN) memberikan GRATIS biaya pasang Rp 0 dan modem WiFi fiber dipinjamkan tanpa biaya beli perangkat. Di Biznet Home, pelanggan umumnya perlu menyiapkan biaya instalasi dan/atau perangkat awal yang membuat pengeluaran bulan pertama jauh lebih tinggi.",
-        },
-        {
-          q: "Apakah XL Home stabil untuk gaming dan live streaming seperti Biznet?",
-          a: "Ya. XL Home menggunakan 100% kabel FTTH fiber optik dengan kecepatan simetris 1:1 dan tanpa FUP, sehingga ping gaming tetap rendah (<20ms) dan upload live TikTok/Shopee berjalan lancar.",
-        },
-      ],
-      hero: {
-        crumb: "<a href='https://xlhomesolo.com/'>Beranda</a> / <a href='/artikel/'>Artikel</a> / XL Home vs Biznet Solo",
-        h1: "XL Home vs Biznet Home Solo 2026: Adu Biaya Awal, Speed & Ping Gaming",
-        sub: "Sama-sama 100% fiber cepat tanpa FUP — lihat berapa ratus ribu yang bisa Anda hemat di bulan pertama dengan XL Home.",
-        meta: "Diperbarui 29 November 2026 · Perbandingan ISP Solo Raya",
-      },
-      headerCta: WA_SALES + encodeURIComponent("Halo Sales XL Home Solo, saya sedang bandingkan XL Home vs Biznet dan mau cek coverage di alamat saya"),
-      bodyHtml: `
-        <div class="featured-snippet-box" style="background:#f0fdf4; border:1.5px solid #037e64; border-radius:12px; padding:18px 20px; margin:16px 0 24px;">
-          <p style="margin:0 0 10px; font-size:16px; font-weight:800; color:#0f172a;">📌 Inti Perbandingan: XL Home vs Biznet Home di Solo Raya</p>
-          <ul style="margin:0; padding-left:20px; font-size:14px; color:#334155; line-height:1.7;">
-            <li><strong>Hemat Biaya Awal Ratusan Ribu:</strong> XL Home Spark 250 Mbps (Rp 229rb/bln) = <strong>Gratis Pasang Rp 0 + Modem Dipinjamkan</strong>. Biznet umumnya membebankan biaya instalasi/perangkat awal Rp 250rb–500rb+.</li>
-            <li><strong>Performa Setara:</strong> Keduanya 100% fiber optik simetris 1:1 tanpa FUP, ping rendah untuk gaming &amp; WFH.</li>
-            <li><strong>Cakupan Gang &amp; Klaster:</strong> Jaringan FTTH XL Home masuk hingga ratusan klaster perumahan di Solo, Sukoharjo, Karanganyar &amp; Boyolali.</li>
-          </ul>
-        </div>
-
-        <h2>Tabel Perbandingan XL Home Fiber vs Biznet Home (Solo Raya 2026)</h2>
-        <div style="overflow-x:auto; margin:16px 0 28px;">
-          <table style="width:100%; border-collapse:collapse; font-size:14px; background:#fff; border:1px solid #e2e8f0;">
-            <thead>
-              <tr style="background:#037e64; color:#fff; text-align:left;">
-                <th style="padding:10px 12px;">Faktor</th>
-                <th style="padding:10px 12px;">XL Home Fiber</th>
-                <th style="padding:10px 12px;">Biznet Home</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr style="border-bottom:1px solid #e2e8f0;">
-                <td style="padding:10px 12px; font-weight:600;">Biaya Pasang &amp; Modem</td>
-                <td style="padding:10px 12px; color:#037e64; font-weight:700;">Gratis Rp 0 (250 Mbps+) &amp; Modem Dipinjamkan</td>
-                <td style="padding:10px 12px;">Biaya instalasi / beli atau sewa modem di awal</td>
-              </tr>
-              <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;">
-                <td style="padding:10px 12px; font-weight:600;">Harga Bulanan Populer</td>
-                <td style="padding:10px 12px;"><strong>Rp 229.000/bln</strong> (Spark 250 Mbps) · Rp 299.000/bln (400 Mbps)</td>
-                <td style="padding:10px 12px;">Mulai ~Rp 250.000/bln+ (tergantung zona/paket)</td>
-              </tr>
-              <tr style="border-bottom:1px solid #e2e8f0;">
-                <td style="padding:10px 12px; font-weight:600;">Koneksi &amp; FUP</td>
-                <td style="padding:10px 12px; color:#037e64; font-weight:700;">100% Fiber Simetris 1:1 · Tanpa FUP</td>
-                <td style="padding:10px 12px;">Fiber Simetris · Tanpa FUP</td>
-              </tr>
-              <tr style="background:#f8fafc;">
-                <td style="padding:10px 12px; font-weight:600;">Paket Hemat Pemula</td>
-                <td style="padding:10px 12px; color:#037e64; font-weight:700;">Ada Starter 20 Mbps Rp 185.000/bln</td>
-                <td style="padding:10px 12px;">Tidak ada paket sub-200rb</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="cta-box" style="background:linear-gradient(135deg, #037e64 0%, #025946 100%); color:#fff; padding:28px; border-radius:12px; text-align:center; margin:32px 0;">
-          <h3 style="color:#fff; font-size:22px; margin-bottom:8px;">Pindah atau Pasang Baru XL Home Tanpa Biaya Awal Mahal!</h3>
-          <p style="color:#e2e8f0; font-size:15px; margin-bottom:20px;">Nikmati speed 250–400 Mbps simetris bebas FUP dengan Gratis Biaya Pasang Rp 0 di Solo Raya.</p>
-          <a href="${WA_SALES}${encodeURIComponent("Halo Sales XL Home Solo, saya mau pasang baru XL Home Spark 250 Mbps gratis biaya pasang")}" target="_blank" rel="noopener noreferrer" style="background:#fff; color:#037e64; padding:12px 24px; border-radius:8px; font-weight:700; text-decoration:none; display:inline-block;">Chat Sales Resmi WA (0877-7899-9141)</a>
-        </div>
-
-        <h2>Perbandingan Provider Lain di Solo Raya</h2>
-        <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <a href="/xl-home-vs-eznet-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs EZnet Telkomsel</a>
-          <a href="/xl-home-vs-iconnet-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs Iconnet PLN Solo</a>
-          <a href="/xl-home-vs-indihome-myrepublic-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs IndiHome &amp; MyRepublic</a>
-          <a href="/xl-home-vs-solonet-opticore-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs Solonet &amp; Opticore+</a>
-          <a href="/cara-berhenti-langganan-indihome-biznet-pindah-xl-home-solo/" style="background:#f0fdf4; color:#037e64; border:1px solid #037e64; padding:6px 12px; border-radius:6px; font-size:13px; font-weight:600; text-decoration:none;">Cara Pindah dari Biznet/IndiHome</a>
-        </div>
-      `,
-    },
-
-    // ================= 4. XL HOME VS SOLONET & OPTICORE+ SOLO =================
-    {
-      slug: "xl-home-vs-solonet-opticore-solo",
-      title: "XL Home vs Solonet & Opticore+ Solo 2026: Adu Speed, Harga & Jaringan",
-      description: "Bandingkan XL Home Fiber (XLSMART) vs ISP lokal Solo (Solonet, Opticore+, Starlite) 2026: harga 150rb–229rb, speed 250 Mbps Gratis Pasang Rp 0, 0% FUP & cakupan 231+ perumahan!",
-      keywords: [
-        "xl home vs solonet solo",
-        "xl home vs opticore solo",
-        "solonet vs xl home solo raya",
-        "opticore vs xl home solo",
-        "isp lokal solo vs xl home",
-        "pasang wifi murah solo tanpa fup 2026",
-      ],
-      ogTitle: "XL Home vs Solonet & Opticore+ Solo 2026: Adu Speed, Harga & Jaringan",
-      ogDescription: "ISP lokal Solo (Solonet/Opticore+) atau jaringan nasional XL Home Fiber? Cek perbandingan jujur harga per Mbps, stabilitas, dan biaya pasang 2026!",
-      ogImage: "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
-      schemas: [
-        {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          headline: "XL Home vs Solonet & Opticore+ Solo 2026: Mana Lebih Unggul untuk Keluarga?",
-          description: "Perbandingan jujur XL Home Fiber (XLSMART) melawan ISP lokal Solo seperti Solonet, Opticore+, dan Starlite.",
-          author: { "@type": "Organization", name: "XL Home Solo Raya" },
-          publisher: { "@type": "Organization", name: "XL Home Solo Raya" },
-          datePublished: "2026-11-29",
-          dateModified: "2026-11-29",
-          mainEntityOfPage: "https://xlhomesolo.com/xl-home-vs-solonet-opticore-solo/",
-        },
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: [
-            {
-              "@type": "Question",
-              name: "Apa keunggulan XL Home dibanding ISP lokal Solo seperti Solonet atau Opticore+?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "XL Home didukung infrastruktur backbone nasional XLSMART (pemenang Opensignal 2026) dengan paket Spark 250 Mbps seharga Rp 229.000/bln (belum PPN 11%) + Gratis Biaya Pasang Rp 0 dan 100% Tanpa FUP — memberikan rasio harga per Mbps jauh lebih hemat untuk keluarga.",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "Bagaimana alur resmi pemasangan baru XL Home di Solo Raya?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Alur resmi dan aman: Registrasi via WA 0877-7899-9141 → Verifikasi Wajah di tautan resmi XL → Pembayaran via Virtual Account resmi XL → Penjadwalan Teknisi → Terpasang & Aktif.",
-              },
-            },
-          ],
-        },
-      ],
-      faqs: [
-        {
-          q: "Apa keunggulan XL Home dibanding ISP lokal Solo seperti Solonet atau Opticore+?",
-          a: "XL Home didukung infrastruktur backbone nasional XLSMART (pemenang Opensignal 2026) dengan paket Spark 250 Mbps seharga Rp 229.000/bln (belum PPN 11%) + Gratis Biaya Pasang Rp 0 dan 100% Tanpa FUP — memberikan rasio harga per Mbps jauh lebih hemat untuk keluarga.",
-        },
-        {
-          q: "Bagaimana alur resmi pemasangan baru XL Home di Solo Raya?",
-          a: "Alur resmi dan aman: Registrasi via WA 0877-7899-9141 → Verifikasi Wajah di tautan resmi XL → Pembayaran via Virtual Account resmi XL → Penjadwalan Teknisi → Terpasang & Aktif.",
-        },
-      ],
-      hero: {
-        crumb: "<a href='https://xlhomesolo.com/'>Beranda</a> / <a href='/artikel/'>Artikel</a> / XL Home vs Solonet & Opticore+",
-        h1: "XL Home vs Solonet & Opticore+ Solo 2026: Adu Speed, Harga & Jaringan",
-        sub: "Membandingkan XL Home Fiber (XLSMART) dengan ISP lokal Solo Raya agar Anda mendapat kecepatan tertinggi di budget paling hemat.",
-        meta: "Diperbarui 29 November 2026 · Perbandingan ISP Solo Raya",
-      },
-      headerCta: WA_SALES + encodeURIComponent("Halo Sales XL Home Solo, saya sedang bandingkan XL Home vs Solonet/Opticore dan mau cek jaringan fiber"),
-      bodyHtml: `
-        <div class="featured-snippet-box" style="background:#f0fdf4; border:1.5px solid #037e64; border-radius:12px; padding:18px 20px; margin:16px 0 24px;">
-          <p style="margin:0 0 10px; font-size:16px; font-weight:800; color:#0f172a;">📌 Ringkasan Cepat: XL Home Fiber vs ISP Lokal Solo (Solonet, Opticore+, Starlite)</p>
-          <ul style="margin:0; padding-left:20px; font-size:14px; color:#334155; line-height:1.7;">
-            <li><strong>Value per Mbps Terbaik:</strong> Di harga <strong>Rp 229.000/bln</strong> (belum PPN 11%), XL Home Spark memberi hingga <strong>250 Mbps + Gratis Pasang Rp 0</strong> (hanya ~Rp 916/Mbps!), jauh lebih tinggi dibanding paket 30–100 Mbps di kelas harga serupa.</li>
-            <li><strong>Backbone Nasional XLSMART:</strong> Routing internasional & server game/streaming lebih stabil karena terhubung langsung ke jaringan fiber nasional XLSMART.</li>
-            <li><strong>Sama-Sama Tanpa FUP:</strong> XL Home 100% FTTH Unlimited murni 0% FUP dan simetris 1:1.</li>
-          </ul>
-        </div>
-
-        <h2>Tabel Perbandingan XL Home vs Solonet vs Opticore+ (Solo Raya 2026)</h2>
-        <div style="overflow-x:auto; margin:16px 0 28px;">
-          <table style="width:100%; border-collapse:collapse; font-size:14px; background:#fff; border:1px solid #e2e8f0;">
-            <thead>
-              <tr style="background:#037e64; color:#fff; text-align:left;">
-                <th style="padding:10px 12px;">Aspek</th>
-                <th style="padding:10px 12px;">XL Home Fiber (XLSMART)</th>
-                <th style="padding:10px 12px;">Solonet / Opticore+ / Starlite</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr style="border-bottom:1px solid #e2e8f0;">
-                <td style="padding:10px 12px; font-weight:600;">Paket Hemat</td>
-                <td style="padding:10px 12px;">Starter 20 Mbps (Rp 185rb/bln, pasang Rp 100rb)</td>
-                <td style="padding:10px 12px;">Mulai ~Rp 150rb–166rb/bln (20–30 Mbps)</td>
-              </tr>
-              <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;">
-                <td style="padding:10px 12px; font-weight:600;">Paket Rp 200rb-an</td>
-                <td style="padding:10px 12px; color:#037e64; font-weight:700;">Spark 250 Mbps — Rp 229rb/bln (Gratis Pasang Rp 0)</td>
-                <td style="padding:10px 12px;">Umumnya 50–100 Mbps di kisaran Rp 199rb–226rb/bln</td>
-              </tr>
-              <tr style="border-bottom:1px solid #e2e8f0;">
-                <td style="padding:10px 12px; font-weight:600;">Infrastruktur</td>
-                <td style="padding:10px 12px; color:#037e64; font-weight:700;">Backbone Nasional XLSMART (Pemenang Opensignal 2026)</td>
-                <td style="padding:10px 12px;">Jaringan ISP lokal/regional Solo</td>
-              </tr>
-              <tr style="background:#f8fafc;">
-                <td style="padding:10px 12px; font-weight:600;">Alur Daftar Resmi</td>
-                <td style="padding:10px 12px;">Registrasi → Verifikasi Wajah → Bayar VA Resmi → Jadwal Teknisi → Terpasang</td>
-                <td style="padding:10px 12px;">Pendaftaran via agen/kantor lokal</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="cta-box" style="background:linear-gradient(135deg, #037e64 0%, #025946 100%); color:#fff; padding:28px; border-radius:12px; text-align:center; margin:32px 0;">
-          <h3 style="color:#fff; font-size:22px; margin-bottom:8px;">Cek Tiang Fiber XL Home di Rumah Anda Sekarang!</h3>
-          <p style="color:#e2e8f0; font-size:15px; margin-bottom:20px;">Lebih dari 231 perumahan di Solo, Sukoharjo, Karanganyar &amp; Boyolali sudah tercover 100% FTTH.</p>
-          <a href="${WA_SALES}${encodeURIComponent("Halo Sales XL Home Solo, saya mau cek jaringan FTTH dan promo paket Spark 250 Mbps")}" target="_blank" rel="noopener noreferrer" style="background:#fff; color:#037e64; padding:12px 24px; border-radius:8px; font-weight:700; text-decoration:none; display:inline-block;">Chat Sales Resmi WA (0877-7899-9141)</a>
-        </div>
-
-        <h2>Perbandingan Provider Lain</h2>
-        <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <a href="/xl-home-vs-eznet-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs EZnet</a>
-          <a href="/xl-home-vs-iconnet-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs Iconnet PLN</a>
-          <a href="/xl-home-vs-biznet-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs Biznet Home</a>
-          <a href="/pasang-wifi-ruko-umkm-kantor-solo/" style="background:#f0fdf4; color:#037e64; border:1px solid #037e64; padding:6px 12px; border-radius:6px; font-size:13px; font-weight:600; text-decoration:none;">WiFi Ruko &amp; UMKM Solo</a>
-        </div>
-      `,
-    },
-
-    // ================= 5. PASANG WIFI RUKO, UMKM & KANTOR SOLO =================
-    {
-      slug: "pasang-wifi-ruko-umkm-kantor-solo",
-      title: "Pasang WiFi Ruko, Kafe, UMKM & Kantor Kecil Solo 2026 ⚡ 0% FUP",
-      description: "Cari WiFi cepat tanpa FUP untuk ruko, kafe, klinik, toko batik & kantor kecil di Solo Raya? XL Home 250–400 Mbps simetris 1:1 mulai Rp 229rb/bln + Gratis Pasang Rp 0!",
-      keywords: [
-        "pasang wifi ruko solo",
-        "wifi kafe umkm solo tanpa fup",
-        "wifi kantor kecil solo raya",
-        "alternatif indibiz murah solo",
-        "internet fiber toko batik laweyan pgs btc",
-        "pasang wifi klinik apotek solo",
-      ],
-      ogTitle: "Pasang WiFi Ruko, Kafe, UMKM & Kantor Kecil Solo 2026 ⚡ 0% FUP",
-      ogDescription: "Solusi internet fiber 250–400 Mbps simetris 1:1 tanpa FUP untuk ruko, kafe, kasir POS, CCTV & live jualan di Solo Raya. Gratis pasang Rp 0!",
-      ogImage: "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
-      schemas: [
-        {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          headline: "Panduan Pasang WiFi untuk Ruko, Kafe, UMKM & Kantor Kecil di Solo Raya 2026",
-          description: "Rekomendasi paket internet fiber optik 100% tanpa FUP dan simetris 1:1 untuk kebutuhan kasir POS, CCTV online, tamu kafe, dan live selling di Solo Raya.",
-          author: { "@type": "Organization", name: "XL Home Solo Raya" },
-          publisher: { "@type": "Organization", name: "XL Home Solo Raya" },
-          datePublished: "2026-11-29",
-          dateModified: "2026-11-29",
-          mainEntityOfPage: "https://xlhomesolo.com/pasang-wifi-ruko-umkm-kantor-solo/",
-        },
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: [
-            {
-              "@type": "Question",
-              name: "Paket WiFi apa yang paling cocok untuk kafe, ruko, atau kantor kecil di Solo?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Untuk ruko, toko, apotek, dan kantor kecil dengan 5–10 perangkat (kasir POS, CCTV, komputer admin), Paket Spark 250 Mbps (Rp 229.000/bln belum PPN 11%) sangat ideal dan Gratis Biaya Pasang Rp 0. Untuk kafe ramai atau kantor dengan 10–25 perangkat aktif, pilih Prime 400 Mbps (Rp 299.000/bln).",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "Apakah bisa dipakai untuk CCTV online 24 jam dan mesin kasir QRIS/POS?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Sangat bisa! Karena XL Home 100% FTTH simetris 1:1 dan 0% FUP, pemantauan CCTV dari HP pemilik usaha, transaksi kasir QRIS/POS, serta live TikTok/Shopee berjalan lancar tanpa lag.",
-              },
-            },
-          ],
-        },
-      ],
-      faqs: [
-        {
-          q: "Paket WiFi apa yang paling cocok untuk kafe, ruko, atau kantor kecil di Solo?",
-          a: "Untuk ruko, toko, apotek, dan kantor kecil dengan 5–10 perangkat (kasir POS, CCTV, komputer admin), Paket Spark 250 Mbps (Rp 229.000/bln belum PPN 11%) sangat ideal dan Gratis Biaya Pasang Rp 0. Untuk kafe ramai atau kantor dengan 10–25 perangkat aktif, pilih Prime 400 Mbps (Rp 299.000/bln).",
-        },
-        {
-          q: "Apakah bisa dipakai untuk CCTV online 24 jam dan mesin kasir QRIS/POS?",
-          a: "Sangat bisa! Karena XL Home 100% FTTH simetris 1:1 dan 0% FUP, pemantauan CCTV dari HP pemilik usaha, transaksi kasir QRIS/POS, serta live TikTok/Shopee berjalan lancar tanpa lag.",
-        },
-      ],
-      hero: {
-        crumb: "<a href='https://xlhomesolo.com/'>Beranda</a> / <a href='/artikel/'>Artikel</a> / WiFi Ruko & UMKM Solo",
-        h1: "Pasang WiFi Ruko, Kafe, UMKM & Kantor Kecil Solo 2026: 100% Fiber Tanpa FUP",
-        sub: "Alternatif hemat berkecepatan tinggi (250–400 Mbps simetris 1:1) untuk kasir POS, CCTV 24 jam, tamu kafe, dan live streaming jualan di Solo Raya.",
-        meta: "Diperbarui 29 November 2026 · Solusi Bisnis & UMKM Solo Raya",
-      },
-      headerCta: WA_SALES + encodeURIComponent("Halo Sales XL Home Solo, saya mau pasang WiFi fiber untuk ruko/UMKM/kantor di Solo Raya"),
-      bodyHtml: `
-        <div class="featured-snippet-box" style="background:#f0fdf4; border:1.5px solid #037e64; border-radius:12px; padding:18px 20px; margin:16px 0 24px;">
-          <p style="margin:0 0 10px; font-size:16px; font-weight:800; color:#0f172a;">📌 Rekomendasi Paket WiFi Usaha &amp; Ruko Solo Raya (2026)</p>
-          <ul style="margin:0; padding-left:20px; font-size:14px; color:#334155; line-height:1.7;">
-            <li><strong>Ruko / Toko / Apotek / Klinik (5–10 perangkat):</strong> <strong>Spark 250 Mbps</strong> — Rp 229.000/bln (belum PPN 11%), <strong>Gratis Pasang Rp 0</strong>.</li>
-            <li><strong>Kafe / Studio Live / Kantor 2 Lantai (10–25 perangkat):</strong> <strong>Prime 400 Mbps</strong> — Rp 299.000/bln (belum PPN 11%), <strong>Gratis Pasang Rp 0</strong>.</li>
-            <li><strong>Keunggulan Bisnis:</strong> 100% Fiber FTTH simetris 1:1 (upload setara download untuk CCTV &amp; live jualan), <strong>0% FUP</strong>, dan opsi <strong>Paket Tahunan Bayar 10 Dapat 12 Bulan</strong>.</li>
-          </ul>
-        </div>
-
-        <h2>Kenapa Pelaku UMKM, Ruko &amp; Kafe di Solo Beralih ke XL Home Fiber?</h2>
-        <p>Di koridor bisnis Solo Raya — mulai dari <strong>Jl. Slamet Riyadi, Jl. Ir. Soekarno Solo Baru, Jl. Adi Sucipto Colomadu, Kampung Batik Laweyan, Pasar Kliwon, hingga Jl. Lawu Karanganyar</strong> — koneksi WiFi yang macet berarti kehilangan transaksi QRIS/POS, putusnya siaran live jualan, dan komplain pelanggan kafe. XL Home Fiber menghadirkan kecepatan 250–400 Mbps tanpa FUP dengan biaya operasional jauh lebih hemat dibanding paket bisnis konvensional.</p>
-
-        <h2>Alur Resmi Pendaftaran Pemasangan Baru untuk Ruko &amp; UMKM</h2>
+        <h2>Lima Pertanyaan Sebelum Memutuskan</h2>
         <ol style="margin-left:20px; line-height:1.8; font-size:15px; color:#333;">
-          <li><strong>Registrasi &amp; Cek Lokasi:</strong> Kirim share location ruko/kafe ke WA Sales Resmi <strong>0877-7899-9141</strong> atau cek mandiri di <a href="/cek-jaringan/" style="color:#037e64; font-weight:700;">Cek Jaringan Online</a>.</li>
-          <li><strong>Verifikasi Wajah:</strong> Lengkapi verifikasi identitas penanggung jawab via tautan resmi XL.</li>
-          <li><strong>Pembayaran VA Resmi XL:</strong> Bayar tagihan secara aman lewat Virtual Account resmi XL (dilarang titip tunai ke sales).</li>
-          <li><strong>Penjadwalan Teknisi &amp; Terpasang:</strong> Pilih jadwal kunjungan teknisi (1–2 hari kerja) agar tidak mengganggu jam operasional usaha Anda.</li>
+          <li><strong>Berapa total bayar bulan pertama?</strong> Jumlahkan biaya pasang, tagihan bulan pertama, dan PPN.</li>
+          <li><strong>Berapa kecepatan normal, bukan promo?</strong> Banyak paket (termasuk XL Home Spark) memakai booster di periode tertentu.</li>
+          <li><strong>Ada batas pemakaian (FUP)?</strong> Kecepatan bisa turun di akhir bulan kalau ada FUP.</li>
+          <li><strong>Ada kontrak minimal?</strong> Tanyakan denda berhenti sebelum masa kontrak.</li>
+          <li><strong>Siapa yang bisa dihubungi kalau ada gangguan?</strong> Pastikan ada kanal resmi yang responsif.</li>
         </ol>
 
-        <div class="cta-box" style="background:linear-gradient(135deg, #037e64 0%, #025946 100%); color:#fff; padding:28px; border-radius:12px; text-align:center; margin:32px 0;">
-          <h3 style="color:#fff; font-size:22px; margin-bottom:8px;">Butuh WiFi Kencang &amp; Hemat untuk Ruko/Kafe Anda?</h3>
-          <p style="color:#e2e8f0; font-size:15px; margin-bottom:20px;">Konsultasikan kebutuhan bandwidth kasir, CCTV, dan tamu Anda bersama Sales Resmi Solo Raya.</p>
-          <a href="${WA_SALES}${encodeURIComponent("Halo Sales XL Home Solo, saya mau konsultasi pasang WiFi fiber 250/400 Mbps untuk ruko/kafe di Solo Raya")}" target="_blank" rel="noopener noreferrer" style="background:#fff; color:#037e64; padding:12px 24px; border-radius:8px; font-weight:700; text-decoration:none; display:inline-block;">Chat Sales Resmi WA (0877-7899-9141)</a>
-        </div>
-
-        <h2>Baca Juga Solusi Bisnis &amp; Perbandingan ISP</h2>
-        <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <a href="/wifi-untuk-live-streaming-jualan-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">WiFi untuk Live Streaming Jualan Solo</a>
-          <a href="/xl-home-vs-biznet-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs Biznet Home Solo</a>
-          <a href="/xl-home-vs-solonet-opticore-solo/" style="background:#f1f5f9; color:#0f172a; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none;">XL Home vs Solonet &amp; Opticore+</a>
-          <a href="/paket-wifi-tahunan-bayar-10-dapat-12/" style="background:#f0fdf4; color:#037e64; border:1px solid #037e64; padding:6px 12px; border-radius:6px; font-size:13px; font-weight:600; text-decoration:none;">Paket Tahunan Bayar 10 Dapat 12</a>
-        </div>
+        <h2>Kapan Pilih yang Mana?</h2>
+        <p>Kalau alamat Anda di Surakarta, Sukoharjo, Karanganyar, Klaten, atau Boyolali sudah dilewati tiang fiber XL Home, paket <strong>Spark 250 Mbps Rp229.000 gratis pasang</strong> biasanya jadi titik masuk yang paling hemat untuk keluarga. Kalau prioritas Anda upload besar dan IconNet tersedia dengan harga cocok di alamat Anda, IconNet layak dipertimbangkan. Yang paling penting: cek dua-duanya di alamat yang sama, karena ketersediaan jaringan per rumah bisa berbeda walau satu gang.</p>
+        <p>${OPENSIGNAL}</p>
+        ${ALUR_DAFTAR}
+        ${cta("Cek Jaringan XL Home di Alamat Anda", "Gratis. Kirim share lokasi, kami cek fiber atau wireless yang tersedia.", "Halo Sales XL Home Solo, saya bandingkan dengan IconNet. Mau cek jaringan XL Home di rumah saya")}
+        ${sumber([
+          "IconNet: situs resmi iconnet.id dan aplikasi PLN Mobile (alur pendaftaran dengan ID pelanggan PLN).",
+          "Kecepatan upload-download simetris IconNet: GoodStats, perbandingan provider internet rumah 2025.",
+          SRC_XL,
+          SRC_OPENSIGNAL,
+        ])}
+        ${related([
+          ["/xl-home-vs-eznet-solo/", "XL Home vs EZnet"],
+          ["/xl-home-vs-biznet-solo/", "XL Home vs Biznet"],
+          ["/xl-home-vs-indihome-myrepublic-solo/", "XL Home vs IndiHome &amp; MyRepublic"],
+          ["/cara-cek-jaringan-xl-home-di-depan-rumah/", "Cara Cek Jaringan di Depan Rumah"],
+          ["/cek-jaringan/", "Cek Jaringan Online"],
+        ])}
       `,
-    },
+      };
+    })(),
+
+    // ================= 3. XL HOME VS BIZNET =================
+    (() => {
+      const faqs = [
+        {
+          q: "Berapa harga Biznet Home di Solo (Pulau Jawa)?",
+          a: "Menurut daftar harga resmi Biznet Home (15 Januari 2026) untuk Pulau Jawa: Home Internet 0D Rp250.000/bln hingga 100 Mbps, 1D Rp375.000 hingga 300 Mbps, 2D Rp575.000 hingga 400 Mbps, dan Gamers 3D Rp700.000 hingga 500 Mbps. Untuk paket 0D, syarat dan ketentuan Biznet mewajibkan bayar 3 bulan di awal (Rp750.000) dengan bonus 1 bulan.",
+        },
+        {
+          q: "Lebih murah mana, XL Home atau Biznet?",
+          a: "Untuk kecepatan setara, XL Home umumnya lebih murah per bulan: Spark 400 Mbps Rp299.000 vs Biznet 2D 400 Mbps Rp575.000. XL Home juga tidak meminta bayar 3 bulan di awal untuk paket Spark, dan paket 250 Mbps ke atas gratis pasang. Harga XL Home belum PPN 11%.",
+        },
+        {
+          q: "Apa kelebihan Biznet?",
+          a: "Biznet sudah lama hadir di Solo (sejak 2015 menurut Biznet) dan punya pilihan paket gamers. Kalau alamat Anda sudah terjangkau Biznet dan Anda nyaman dengan harganya, Biznet tetap pilihan yang wajar.",
+        },
+      ];
+      return {
+        slug: "xl-home-vs-biznet-solo",
+        title: "XL Home vs Biznet Home Solo 2026: Harga Resmi & Biaya Awal",
+        description: "Biznet 0D Rp250rb (bayar 3 bulan di awal) vs XL Home Spark 250 Mbps Rp229rb gratis pasang. Bandingkan harga resmi 2026, biaya awal, dan kecepatan untuk rumah di Solo Raya.",
+        keywords: [
+          "xl home vs biznet solo",
+          "biznet solo",
+          "harga biznet home 2026",
+          "perbandingan biznet dan xl home",
+          "biznet atau xl home",
+        ],
+        ogTitle: "XL Home vs Biznet Home Solo 2026: Harga Resmi & Biaya Awal",
+        ogDescription: "Perbandingan berdasarkan daftar harga resmi Biznet Home 2026 dan harga XL Home Solo Raya: bulanan, biaya awal, dan kecepatan.",
+        ogImage: "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
+        schemas: [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: "XL Home vs Biznet Home Solo 2026: Harga Resmi & Biaya Awal",
+            description: "Perbandingan XL Home dan Biznet Home untuk rumah di Solo Raya berdasarkan harga resmi 2026.",
+            author: { "@type": "Organization", name: "XL Home Solo Raya" },
+            publisher: { "@type": "Organization", name: "XL Home Solo Raya" },
+            datePublished: "2026-11-29",
+            dateModified: DATE_MOD,
+            mainEntityOfPage: "https://xlhomesolo.com/xl-home-vs-biznet-solo/",
+          },
+        ],
+        faqs,
+        hero: {
+          crumb: "<a href='https://xlhomesolo.com/'>Beranda</a> / <a href='/artikel/'>Artikel</a> / XL Home vs Biznet Solo",
+          h1: "XL Home vs Biznet Home di Solo Raya: Bandingkan Harga Resmi 2026",
+          sub: "Dua-duanya fiber optik. Bedanya ada di harga per kecepatan dan biaya di awal. Ini angkanya.",
+          meta: `${DIPERBARUI} · Perbandingan ISP Solo Raya`,
+        },
+        headerCta: WA_SALES + encodeURIComponent("Halo Sales XL Home Solo, saya sedang bandingkan XL Home vs Biznet dan mau cek jaringan di rumah saya"),
+        bodyHtml: `${box("📌 Ringkasan Singkat", [
+          "<strong>Biznet Home (Pulau Jawa):</strong> mulai Rp250.000/bln hingga 100 Mbps; paket ini wajib bayar 3 bulan di awal (Rp750.000, bonus 1 bulan).",
+          "<strong>XL Home Fiber:</strong> Spark 250 Mbps Rp229.000/bln <strong>gratis pasang</strong>; Spark 400 Mbps Rp299.000/bln (belum PPN 11%).",
+          "<strong>Untuk 400 Mbps:</strong> Biznet 2D Rp575.000/bln vs XL Home Spark 400 Rp299.000/bln.",
+        ])}
+
+        <h2>Harga Resmi Biznet Home 2026 (Pulau Jawa)</h2>
+        ${table(
+          ["Paket Biznet Home", "Kecepatan", "Harga/bulan"],
+          [
+            ["Home Internet 0D", "Hingga 100 Mbps", "Rp250.000"],
+            ["Home Internet 1D", "Hingga 300 Mbps", "Rp375.000"],
+            ["Home Internet 2D", "Hingga 400 Mbps", "Rp575.000"],
+            ["Home Gamers 3D", "Hingga 500 Mbps", "Rp700.000"],
+          ]
+        )}
+        <p style="${S.note}">Sumber: daftar harga resmi Biznet Home, 15 Januari 2026, wilayah Pulau Jawa. Syarat &amp; ketentuan Biznet: paket 0D wajib bayar 3 bulan di awal Rp750.000 dan mendapat gratis 1 bulan. Cek PPN dan biaya lain di biznethome.net.</p>
+
+        <h2>Harga &amp; Paket XL Home Fiber di Solo Raya</h2>
+        ${XL_PAKET_TABLE}
+
+        <h2>Perbandingan di Kecepatan yang Mirip</h2>
+        ${table(
+          ["Kelas kecepatan", "XL Home Fiber", "Biznet Home"],
+          [
+            ["Sekitar 100 Mbps", "Spark 250 (normal 100 Mbps + booster hingga 250) — Rp229.000", "0D hingga 100 Mbps — Rp250.000"],
+            ["300 Mbps", "Spark 300 (normal 200 + booster) — Rp239.000", "1D hingga 300 Mbps — Rp375.000"],
+            ["400 Mbps", "Spark 400 (normal 300 + booster) — Rp299.000", "2D hingga 400 Mbps — Rp575.000"],
+            ["500 Mbps", "Spark 500 — Rp399.000", "Gamers 3D hingga 500 Mbps — Rp700.000"],
+          ]
+        )}
+        <p style="${S.note}">Harga XL Home belum PPN 11%. Perhatikan: kecepatan Spark 250/300/400 memakai Speed Booster di periode promo tertentu, jadi bandingkan juga kecepatan normalnya.</p>
+
+        <h2>Biaya di Awal: Ini yang Sering Terlupa</h2>
+        <p>Untuk paket termurahnya, Biznet meminta <strong>pembayaran 3 bulan di depan (Rp750.000)</strong> dengan bonus 1 bulan, jadi uang yang keluar di awal cukup besar. Di XL Home, paket Spark 250 Mbps ke atas <strong>gratis biaya pasang</strong> dan Anda membayar tagihan bulan pertama sebelum teknisi datang. Paket Starter 20 Mbps dikenai biaya pasang Rp100.000.</p>
+
+        <h2>Kapan Biznet Lebih Cocok?</h2>
+        <p>Biznet sudah lama hadir di Solo (sejak 2015 menurut Biznet sendiri) dan punya paket khusus gamers. Kalau alamat Anda sudah tercover Biznet, Anda nyaman dengan harganya, dan tidak keberatan biaya di awal, Biznet tetap pilihan yang wajar. Kalau Anda ingin tagihan bulanan lebih ringan untuk kecepatan yang sama, XL Home biasanya lebih hemat.</p>
+        <p>${OPENSIGNAL}</p>
+
+        <h2>Mau Pindah dari Biznet ke XL Home?</h2>
+        <p>Caranya: cek dulu jaringan XL Home di alamat Anda, jadwalkan pemasangan, dan baru hentikan langganan lama setelah XL Home aktif supaya rumah tidak sempat tanpa internet. Panduan lengkapnya ada di <a href="/cara-berhenti-langganan-indihome-biznet-pindah-xl-home-solo/" style="color:#037e64; font-weight:700;">cara pindah dari IndiHome/Biznet ke XL Home</a>.</p>
+        ${ALUR_DAFTAR}
+        ${cta("Bandingkan Langsung di Alamat Anda", "Gratis cek jaringan XL Home. Kirim share lokasi lewat WhatsApp.", "Halo Sales XL Home Solo, saya bandingkan dengan Biznet. Mau cek jaringan XL Home di rumah saya")}
+        ${sumber([
+          "Biznet Home: daftar harga resmi “Biznet Home IND 15 Jan 2026” (biznetnetworks.com) dan Syarat &amp; Ketentuan biznethome.net.",
+          "Kehadiran Biznet di Surakarta sejak 2015: halaman jaringan kota Surakarta, biznetnetworks.com.",
+          SRC_XL,
+          SRC_OPENSIGNAL,
+        ])}
+        ${related([
+          ["/xl-home-vs-eznet-solo/", "XL Home vs EZnet"],
+          ["/xl-home-vs-iconnet-solo/", "XL Home vs IconNet"],
+          ["/xl-home-vs-indihome-myrepublic-solo/", "XL Home vs IndiHome &amp; MyRepublic"],
+          ["/cara-berhenti-langganan-indihome-biznet-pindah-xl-home-solo/", "Cara Pindah ke XL Home"],
+          ["/pasang-wifi-ruko-umkm-kantor-solo/", "WiFi Ruko &amp; UMKM Solo"],
+        ])}
+      `,
+      };
+    })(),
+
+    // ================= 4. XL HOME VS SOLONET / OPTICORE (ISP LOKAL) =================
+    (() => {
+      const faqs = [
+        {
+          q: "Berapa harga Solonet atau Opticore di Solo?",
+          a: "Harga ISP lokal seperti Solonet dan Opticore berbeda per area dan sering berubah. Kami tidak mencantumkan angkanya agar tidak menyesatkan. Tanyakan langsung ke kantor atau sales resminya, lalu bandingkan dengan daftar pertanyaan di halaman ini.",
+        },
+        {
+          q: "Apa bedanya ISP lokal dengan XL Home?",
+          a: "ISP lokal biasanya punya jangkauan di area tertentu dan pelayanan yang dekat. XL Home adalah layanan nasional dari XL dengan harga resmi yang sama di Solo Raya, misalnya Spark 250 Mbps Rp229.000/bln gratis pasang (belum PPN 11%), dan meraih penghargaan Download Speed serta Reliability nasional versi Opensignal (Oktober 2026).",
+        },
+        {
+          q: "Bagaimana cara membandingkan ISP lokal dengan XL Home secara adil?",
+          a: "Bandingkan total biaya bulan pertama (termasuk PPN dan biaya pasang), kecepatan normal (bukan promo), ada tidaknya FUP, kecepatan upload, kontrak minimal, dan cara melapor gangguan.",
+        },
+      ];
+      return {
+        slug: "xl-home-vs-solonet-opticore-solo",
+        title: "XL Home vs ISP Lokal Solo (Solonet, Opticore) 2026: Cara Bandingkan",
+        description: "Mau pilih ISP lokal Solo seperti Solonet atau Opticore, atau XL Home? Ini cara membandingkan dengan adil: total biaya awal, kecepatan normal, FUP, upload, kontrak, dan layanan gangguan.",
+        keywords: [
+          "xl home vs solonet",
+          "opticore solo",
+          "solonet solo",
+          "isp lokal solo",
+          "wifi lokal solo vs xl home",
+        ],
+        ogTitle: "XL Home vs ISP Lokal Solo (Solonet, Opticore) 2026: Cara Bandingkan",
+        ogDescription: "Checklist jujur untuk membandingkan ISP lokal Solo dengan XL Home sebelum memasang internet rumah.",
+        ogImage: "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
+        schemas: [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: "XL Home vs ISP Lokal Solo (Solonet, Opticore) 2026: Cara Bandingkan",
+            description: "Cara membandingkan ISP lokal di Solo dengan XL Home secara adil.",
+            author: { "@type": "Organization", name: "XL Home Solo Raya" },
+            publisher: { "@type": "Organization", name: "XL Home Solo Raya" },
+            datePublished: "2026-11-29",
+            dateModified: DATE_MOD,
+            mainEntityOfPage: "https://xlhomesolo.com/xl-home-vs-solonet-opticore-solo/",
+          },
+        ],
+        faqs,
+        hero: {
+          crumb: "<a href='https://xlhomesolo.com/'>Beranda</a> / <a href='/artikel/'>Artikel</a> / XL Home vs ISP Lokal Solo",
+          h1: "XL Home vs ISP Lokal Solo (Solonet, Opticore): Cara Membandingkan dengan Adil",
+          sub: "Harga ISP lokal berbeda per area, jadi angka kira-kira tidak membantu. Ini daftar yang perlu Anda tanyakan.",
+          meta: `${DIPERBARUI} · Perbandingan ISP Solo Raya`,
+        },
+        headerCta: WA_SALES + encodeURIComponent("Halo Sales XL Home Solo, saya sedang bandingkan dengan ISP lokal dan mau cek jaringan XL Home di rumah saya"),
+        bodyHtml: `${box("📌 Ringkasan Singkat", [
+          "<strong>ISP lokal Solo</strong> (misalnya Solonet, Opticore) punya jangkauan per area dan harga yang berbeda-beda. Tanyakan langsung angkanya.",
+          "<strong>XL Home Fiber</strong> punya harga resmi yang sama di seluruh Solo Raya: Spark 250 Mbps Rp229.000/bln <strong>gratis pasang</strong> (belum PPN 11%), tanpa FUP.",
+          "<strong>Cara paling adil:</strong> bandingkan total biaya bulan pertama, kecepatan normal, FUP, upload, kontrak, dan layanan gangguan.",
+        ])}
+
+        <h2>Kenapa Kami Tidak Mencantumkan Harga ISP Lokal</h2>
+        <p>Banyak artikel perbandingan menulis harga ISP lokal dengan kata "kisaran" atau "sekitar". Masalahnya, harga ISP lokal di Solo sering berbeda antara satu kelurahan dan kelurahan lain, dan promonya cepat berganti. Angka kira-kira bisa membuat Anda salah hitung. Jadi di halaman ini kami hanya mencantumkan harga XL Home yang resmi, dan memberi daftar pertanyaan supaya Anda bisa membandingkan sendiri dengan angka asli dari ISP lokal yang Anda pertimbangkan.</p>
+
+        <h2>Harga &amp; Paket XL Home Fiber di Solo Raya</h2>
+        ${XL_PAKET_TABLE}
+
+        <h2>Checklist: Tanyakan Ini ke ISP Lokal dan ke XL Home</h2>
+        ${table(
+          ["Pertanyaan", "Jawaban XL Home", "Tulis jawaban ISP lokal"],
+          [
+            ["Harga bulanan + PPN", "Mulai Rp185.000 (20 Mbps) / Rp229.000 (Spark 250), belum PPN 11%", "…"],
+            ["Biaya pasang", "Gratis untuk 250 Mbps ke atas; Rp100rb untuk 20 Mbps", "…"],
+            ["Kecepatan normal vs promo", "Spark 250 = normal 100 Mbps + booster hingga 250 Mbps (periode promo)", "…"],
+            ["FUP / batas pemakaian", "Tanpa FUP", "…"],
+            ["Kecepatan upload", "XL Home juara 2 nasional Upload Speed (Opensignal, Okt 2026)", "…"],
+            ["Kontrak &amp; denda berhenti", "Tanyakan sales saat daftar", "…"],
+            ["Lapor gangguan", "Kanal resmi XL + sales lokal Solo Raya", "…"],
+          ]
+        )}
+        <p style="${S.note}">Tips: minta jawaban tertulis (chat WhatsApp) untuk harga dan biaya pasang, supaya tidak ada kejutan di tagihan pertama.</p>
+
+        <h2>Kelebihan ISP Lokal yang Perlu Diakui</h2>
+        <p>ISP lokal biasanya dekat dengan pelanggan: kantornya ada di kota yang sama, teknisinya hafal wilayah, dan kadang punya paket yang disesuaikan untuk area tertentu. Kalau ISP lokal sudah lama melayani gang Anda dengan baik dan tetangga puas, itu informasi yang berharga.</p>
+
+        <h2>Kelebihan XL Home</h2>
+        <ul style="line-height:1.8; font-size:15px; color:#333;">
+          <li><strong>Harga resmi yang jelas</strong> dan sama di seluruh Solo Raya, lengkap dengan ketentuan biaya pasang.</li>
+          <li><strong>Tanpa FUP</strong> di semua paket fiber.</li>
+          <li><strong>Pilihan Wireless</strong> kalau tiang fiber belum masuk: mulai Rp650rb untuk 4 bulan (belum PPN), perangkat indoor + outdoor dipasang teknisi.</li>
+          <li>${OPENSIGNAL}</li>
+        </ul>
+        <p>Area layanan kami: <strong>Surakarta, Sukoharjo, Karanganyar, Klaten, dan Boyolali</strong>.</p>
+        ${ALUR_DAFTAR}
+        ${cta("Cek Jaringan XL Home Dulu, Baru Bandingkan", "Gratis dan tanpa kewajiban pasang. Kirim share lokasi lewat WhatsApp.", "Halo Sales XL Home Solo, saya bandingkan dengan ISP lokal. Mau cek jaringan XL Home di rumah saya")}
+        ${sumber([SRC_XL, SRC_OPENSIGNAL])}
+        ${related([
+          ["/xl-home-vs-biznet-solo/", "XL Home vs Biznet"],
+          ["/xl-home-vs-iconnet-solo/", "XL Home vs IconNet"],
+          ["/xl-home-vs-eznet-solo/", "XL Home vs EZnet"],
+          ["/internet-rakyat-vs-xl-home/", "Internet Rakyat vs XL Home"],
+          ["/pasang-wifi-ruko-umkm-kantor-solo/", "WiFi Ruko &amp; UMKM Solo"],
+        ])}
+      `,
+      };
+    })(),
+
+    // ================= 5. RUKO / UMKM / KANTOR KECIL =================
+    (() => {
+      const faqs = [
+        {
+          q: "Paket XL Home apa yang cocok untuk ruko atau toko di Solo?",
+          a: "Untuk toko, apotek, atau klinik kecil dengan sekitar 5–10 perangkat (kasir, HP, CCTV), Spark 250 Mbps Rp229.000/bln gratis pasang biasanya cukup. Untuk kafe dengan WiFi tamu atau kantor kecil 10–25 perangkat, pertimbangkan Spark 400 Mbps Rp299.000/bln atau 500 Mbps Rp399.000/bln. Harga belum PPN 11%.",
+        },
+        {
+          q: "Apakah XL Home bisa dipasang di ruko?",
+          a: "Bisa, selama alamat ruko terjangkau jaringan XL Home. Cek dulu dengan share lokasi ke sales resmi. Kalau tiang fiber belum sampai, ada pilihan XL Home Wireless.",
+        },
+        {
+          q: "Apa saja syarat pasang XL Home untuk usaha?",
+          a: "Alurnya sama dengan pasang baru biasa: registrasi dan cek lokasi, verifikasi KTP pemohon, bayar tagihan pertama lewat kanal resmi XL, lalu penjadwalan teknisi dan pemasangan.",
+        },
+      ];
+      return {
+        slug: "pasang-wifi-ruko-umkm-kantor-solo",
+        title: "Pasang WiFi Ruko, Kafe, UMKM & Kantor Kecil Solo 2026 (Tanpa FUP)",
+        description: "Pilih paket WiFi XL Home untuk ruko, toko, kafe, dan kantor kecil di Solo Raya: hitung perangkat, kebutuhan kasir/CCTV/WiFi tamu, harga mulai Rp229rb gratis pasang, dan cara daftar.",
+        keywords: [
+          "pasang wifi ruko solo",
+          "wifi umkm solo",
+          "wifi kafe solo",
+          "wifi kantor kecil solo",
+          "internet usaha solo",
+        ],
+        ogTitle: "Pasang WiFi Ruko, Kafe, UMKM & Kantor Kecil Solo 2026 (Tanpa FUP)",
+        ogDescription: "Panduan memilih paket WiFi XL Home untuk usaha di Solo Raya berdasarkan jumlah perangkat dan kebutuhan kasir, CCTV, dan WiFi tamu.",
+        ogImage: "https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.webp",
+        schemas: [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: "Pasang WiFi Ruko, Kafe, UMKM & Kantor Kecil Solo 2026",
+            description: "Panduan memilih paket WiFi XL Home untuk usaha di Solo Raya.",
+            author: { "@type": "Organization", name: "XL Home Solo Raya" },
+            publisher: { "@type": "Organization", name: "XL Home Solo Raya" },
+            datePublished: "2026-11-29",
+            dateModified: DATE_MOD,
+            mainEntityOfPage: "https://xlhomesolo.com/pasang-wifi-ruko-umkm-kantor-solo/",
+          },
+        ],
+        faqs,
+        hero: {
+          crumb: "<a href='https://xlhomesolo.com/'>Beranda</a> / <a href='/artikel/'>Artikel</a> / WiFi Ruko &amp; UMKM Solo",
+          h1: "Pasang WiFi untuk Ruko, Kafe, UMKM &amp; Kantor Kecil di Solo Raya",
+          sub: "Mulai dari hitung perangkat, pilih paket, sampai cara daftar. Tanpa FUP, gratis pasang mulai paket 250 Mbps.",
+          meta: `${DIPERBARUI} · Solusi Usaha Solo Raya`,
+        },
+        headerCta: WA_SALES + encodeURIComponent("Halo Sales XL Home Solo, saya mau pasang WiFi untuk ruko/usaha di Solo Raya"),
+        bodyHtml: `${box("📌 Rekomendasi Cepat", [
+          "<strong>Toko, apotek, klinik kecil (±5–10 perangkat):</strong> Spark 250 Mbps — Rp229.000/bln, gratis pasang.",
+          "<strong>Kafe dengan WiFi tamu, studio live, kantor kecil (±10–25 perangkat):</strong> Spark 400 Mbps Rp299.000/bln atau Spark 500 Mbps Rp399.000/bln, gratis pasang.",
+          "Semua harga belum PPN 11%. Paket fiber XL Home tanpa FUP.",
+        ])}
+
+        <h2>Langkah 1: Hitung Perangkat yang Aktif Bersamaan</h2>
+        <p>Yang menentukan paket bukan luas ruko, tapi berapa perangkat yang memakai internet di jam paling ramai. Contoh di sebuah toko: 1 mesin kasir/QRIS, 2 HP karyawan, 2–4 kamera CCTV yang bisa dipantau dari luar, dan 1 laptop admin. Itu sudah 6–8 perangkat. Di kafe, tambahkan WiFi tamu: pada jam ramai bisa 10–20 HP tersambung sekaligus.</p>
+
+        <h2>Langkah 2: Kenali Kebutuhan Tiap Perangkat</h2>
+        ${table(
+          ["Kebutuhan usaha", "Yang perlu diperhatikan"],
+          [
+            ["Kasir / QRIS / aplikasi POS", "Butuh koneksi stabil, bukan kecepatan besar. Gangguan sebentar saja bisa menunda pembayaran."],
+            ["CCTV online", "Memakai kecepatan <strong>upload</strong> terus-menerus, apalagi jika dipantau dari HP pemilik."],
+            ["Live jualan (TikTok, Shopee, IG)", "Butuh upload stabil selama siaran. Pisahkan HP live dari WiFi tamu kalau bisa."],
+            ["WiFi tamu kafe", "Banyak HP sekaligus. Pakai router/akses poin terpisah atau batasi kecepatan per tamu."],
+            ["Kantor kecil (laptop, meeting online)", "Meeting video memakai upload dan download bersamaan; hitung jumlah orang yang meeting di jam yang sama."],
+          ]
+        )}
+
+        <h2>Langkah 3: Pilih Paket</h2>
+        ${XL_PAKET_TABLE}
+        <p>Kalau ragu antara dua paket, pilih yang lebih besar untuk usaha yang mengandalkan WiFi tamu atau live jualan. Selisih Spark 250 ke Spark 300 hanya Rp10.000 per bulan. Untuk pembayaran tahunan, lihat juga <a href="/paket-wifi-tahunan-bayar-10-dapat-12/" style="color:#037e64; font-weight:700;">paket tahunan bayar 10 dapat 12</a>.</p>
+
+        <h2>Tips Supaya WiFi Usaha Tidak Mengganggu Transaksi</h2>
+        <ul style="line-height:1.8; font-size:15px; color:#333;">
+          <li><strong>Pisahkan jaringan</strong> kasir/kantor dan WiFi tamu (SSID berbeda), supaya tamu tidak memperlambat kasir.</li>
+          <li><strong>Letakkan router di tengah ruangan</strong>, jangan di dalam laci besi atau di balik kulkas.</li>
+          <li><strong>Untuk ruko 2–3 lantai</strong>, pertimbangkan akses poin tambahan di lantai atas.</li>
+          <li><strong>Simpan nomor sales dan kanal gangguan</strong> di dekat kasir, supaya cepat melapor kalau ada masalah.</li>
+        </ul>
+
+        <h2>Kalau Tiang Fiber Belum Sampai ke Ruko</h2>
+        <p>Ada <a href="/wifi-tanpa-kabel-solo/" style="color:#037e64; font-weight:700;">XL Home Wireless</a> dengan jaringan 5G XL: mulai Rp650rb untuk 4 bulan (50 Mbps) atau Rp790rb untuk 4 bulan (100 Mbps), belum PPN. Perangkatnya unit indoor + outdoor dualband yang dipasang teknisi.</p>
+        <p>${OPENSIGNAL}</p>
+        ${ALUR_DAFTAR}
+        ${cta("Konsultasi WiFi untuk Usaha Anda", "Ceritakan jumlah perangkat dan kebutuhan kasir, CCTV, atau WiFi tamu. Kami bantu pilih paket.", "Halo Sales XL Home Solo, saya mau konsultasi WiFi untuk usaha/ruko saya di Solo Raya")}
+        ${sumber([SRC_XL, SRC_OPENSIGNAL])}
+        ${related([
+          ["/wifi-untuk-live-streaming-jualan-solo/", "WiFi untuk Live Jualan"],
+          ["/xl-home-vs-biznet-solo/", "XL Home vs Biznet"],
+          ["/xl-home-vs-solonet-opticore-solo/", "XL Home vs ISP Lokal Solo"],
+          ["/paket-wifi-tahunan-bayar-10-dapat-12/", "Paket Tahunan"],
+          ["/berapa-mbps-untuk-berapa-orang/", "Berapa Mbps untuk Berapa Orang"],
+        ])}
+      `,
+      };
+    })(),
   ];
 
   for (const a of articles) {

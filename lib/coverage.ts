@@ -375,7 +375,7 @@ export function coverageDetail(cv: CoverageResult): string {
     return (
       `📍 Lokasi Terdeteksi: ${alamatFormat}\n` +
       `🌐 Tercover: ${labelSinyal}${zonaText}\n` +
-      `🔌 Status: Modem Plug & Play langsung aktif tanpa perlu tarik kabel!\n\n` +
+      `🔌 Status: Tanpa tarik kabel fiber — perangkat indoor + outdoor dualband dipasang teknisi resmi.\n\n` +
       `Jalur kabel belum masuk ke titik ini, namun sinyal Wireless resmi sudah aktif dan siap dipasang cepat! 🚀`
     );
   } else if (cv.status === "mungkin") {

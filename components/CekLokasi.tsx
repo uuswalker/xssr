@@ -994,25 +994,16 @@ export default function CekLokasi() {
 
   // ---- kirim ----
   const kirim = useCallback(async () => {
+    // Nama, nomor WA & paket OPSIONAL: pengunjung yang tidak mau isi data tetap
+    // bisa langsung chat WhatsApp (nomornya otomatis terlihat di chat).
+    // Data ke Sheet/Fonnte/Meta Lead hanya dikirim bila nomor WA diisi valid.
     const nm = nama.trim();
     let w = normalisasiWA(wa);
-    if (!nm || nm.length < 2) {
-      setFormError("Mohon isi nama lengkap dulu.");
+    if (w && (w.length < 10 || w.length > 15)) {
+      setFormError("Nomor WhatsApp belum valid (minimal 10 digit). Contoh: 081234567890. Atau kosongkan saja, langsung chat WhatsApp.");
       return;
     }
-    if (!w) {
-      setFormError("Nomor WhatsApp wajib diisi agar sales bisa menghubungi kamu. Contoh: 081234567890.");
-      return;
-    }
-    if (w.length < 10 || w.length > 15) {
-      setFormError("Nomor WhatsApp belum valid (minimal 10 digit). Contoh: 081234567890.");
-      return;
-    }
-    const isRequestPasangBaru = coverage?.status === "manual";
-    if (!paketPilihan && !isRequestPasangBaru) {
-      setFormError("Mohon pilih paket yang ingin dipasang.");
-      return;
-    }
+    const adaData = !!w;
     const p = posRef.current;
     const alamatOk = !!p.alamat && p.alamat.trim().length >= 5;
     const latOk = p.lat != null && p.lng != null;
@@ -1059,7 +1050,7 @@ export default function CekLokasi() {
     const effectiveJarak = isFiberLike ? jarakFiberField(activeCv) : "";
 
     if (isReq) {
-      postLead(
+      if (adaData) postLead(
         basePayload("request-pasang-baru", {
           nama: nm,
           whatsapp: w,
@@ -1079,18 +1070,18 @@ export default function CekLokasi() {
           providerSaatIni: providerSaatIni,
         })
       );
-      gtag("event", "submit_request_pasang_baru", {
+      gtag("event", adaData ? "submit_request_pasang_baru" : "wa_langsung_request_pasang_baru", {
         kota_terdeteksi: p.kota || "unknown",
         jarak_m: coverage?.jarakM || -1,
         page_path: window.location.pathname,
       });
       // Alamat di luar jangkauan: hanya Contact, bukan Lead, supaya iklan Meta
       // tidak belajar mencari orang yang tidak bisa dipasang.
-      trackMetaEvent("Contact", { content_name: "Request Pasang Baru", content_category: "request_pasang_baru_unserved" }, { phone: w, first_name: nm, city: kotaKirim });
+      if (adaData) trackMetaEvent("Contact", { content_name: "Request Pasang Baru", content_category: "request_pasang_baru_unserved" }, { phone: w, first_name: nm, city: kotaKirim });
       let utmSuffix = "";
       try {
         const u = sessionStorage.getItem("xlsr_utm");
-        if (u) utmSuffix = "\n[Sumber: " + u + "]";
+        utmSuffix = "\n[Sumber: web xlhomesolo.com" + window.location.pathname + (u ? " • " + u : "") + "]";
       } catch {}
       try {
         localStorage.setItem("xlsr_lead_done", JSON.stringify({ ts: Date.now() }));
@@ -1099,8 +1090,8 @@ export default function CekLokasi() {
       const pesan =
         "*PENGAJUAN PASANG BARU XL HOME*\n" +
         "Halo Admin XL Home, saya ingin mengajukan *Pemasangan Baru* untuk alamat saya:\n\n" +
-        "• *Nama:* " + nm + "\n" +
-        "• *No. WhatsApp:* " + w + "\n" +
+        (nm ? "• *Nama:* " + nm + "\n" : "") +
+        (w ? "• *No. WhatsApp:* " + w + "\n" : "") +
         (alamatKirim ? "• *Alamat:* " + alamatKirim + "\n" : "") +
         (kotaKirim ? "• *Kota/Area:* " + kotaKirim + "\n" : "") +
         (mapsLink ? "• *Titik Koordinat:* " + mapsLink + "\n" : "") +
@@ -1128,7 +1119,7 @@ export default function CekLokasi() {
       return;
     }
 
-    postLead(
+    if (adaData) postLead(
       basePayload("lengkap", {
         nama: nm,
         whatsapp: w,
@@ -1146,16 +1137,17 @@ export default function CekLokasi() {
         paket: paketPilihan || null,
       })
     );
-    gtag("event", "submit_cek_lokasi", {
+    gtag("event", adaData ? "submit_cek_lokasi" : "wa_langsung_cek_lokasi", {
       kota_terdeteksi: p.kota || "unknown",
+      status: effectiveStatus,
       page_path: window.location.pathname,
     });
-    if (typeof (window as unknown as { gtag?: unknown }).gtag === "function") {
+    if (adaData && typeof (window as unknown as { gtag?: unknown }).gtag === "function") {
       const g = (window as unknown as { gtag: (...a: unknown[]) => void }).gtag;
       g("event", "conversion", { send_to: `${ADS_ID}/uoD7CPXb27ADEN7y1b8D` });
     }
-    trackMetaEvent("Contact", { content_name: paketPilihan || "Form Cek Lokasi", content_category: "location_check_modal" }, { phone: w, first_name: nm, city: kotaKirim });
-    trackMetaEvent(
+    trackMetaEvent("Contact", { content_name: paketPilihan || "Form Cek Lokasi", content_category: "location_check_modal" }, adaData ? { phone: w, first_name: nm, city: kotaKirim } : { city: kotaKirim });
+    if (adaData) trackMetaEvent(
       "Lead",
       {
         content_name: paketPilihan || "Form Cek Lokasi",
@@ -1168,9 +1160,7 @@ export default function CekLokasi() {
     let utmSuffix = "";
     try {
       const u = sessionStorage.getItem("xlsr_utm");
-      if (u) {
-        utmSuffix = `\n[Sumber: ${u}]`;
-      }
+      utmSuffix = `\n[Sumber: web xlhomesolo.com${window.location.pathname}${u ? " • " + u : ""}]`;
     } catch {
       /* abaikan */
     }
@@ -1186,7 +1176,7 @@ export default function CekLokasi() {
     const paketLine = paketPilihan ? `Paket: ${paketPilihan}\n` : "";
     // Customer tidak perlu tahu Homepass ID atau Site ID / ODP (laporan teknis dikirim lengkap via Fonnte & Sheets)
     const pesan =
-      `Halo kak, saya ${nm}, mau ${paketPilihan ? "daftar" : "cek ketersediaan"} XL Home.\n` +
+      `Halo kak, saya${nm ? " " + nm : ""}, mau ${paketPilihan ? "daftar" : "cek ketersediaan"} XL Home.\n` +
       paketLine +
       (alamatKirim ? `Alamat: ${alamatKirim}\n` : "") +
       (mapsLink ? `Peta lokasi: ${mapsLink}\n` : "") +
@@ -1375,6 +1365,8 @@ export default function CekLokasi() {
   .cl-divider::before { left: 0; }
   .cl-divider::after { right: 0; }
   .cl-label { display: block; font-size: 13px; font-weight: 600; color: #444; margin: 14px 0 6px 0; }
+  .cl-label-opsional { font-weight: 500; color: #64748b; font-size: 12px; }
+  .cl-opsional-note { margin: 4px 0 2px; padding: 10px 12px; border-radius: 10px; background: #f0fdf8; border: 1px solid #a7f3d0; color: #065f46; font-size: 13px; line-height: 1.5; }
   .cl-input {
     width: 100%; padding: 12px 14px; border: 1.5px solid #e0e0e0; border-radius: 10px;
     font-size: 14px; box-sizing: border-box;
@@ -1630,7 +1622,7 @@ export default function CekLokasi() {
                       {paketPilihan?.includes("20 Mbps")
                         ? "✓ Paket Hemat 20 Mbps (Pasang Rp 100rb)"
                         : isWirelessSelection(paketPilihan)
-                        ? "✓ Modem Plug & Play Tanpa Tarik Kabel"
+                        ? "✓ Tanpa Tarik Kabel Fiber (Unit Indoor + Outdoor Dipasang Teknisi)"
                         : "✓ Gratis Pasang Rp 0 (Mulai Paket 250 Mbps)"}
                     </span>
                     <span className="cl-trust-item">✓ Bebas Biaya Survei Jalur</span>
@@ -2055,14 +2047,17 @@ export default function CekLokasi() {
                   toolautosubmit="true"
                   onSubmit={(e) => { e.preventDefault(); kirim(); }}
                 >
+                  <p className="cl-opsional-note">
+                    Boleh langsung tekan tombol hijau di bawah — chat WhatsApp terbuka berisi hasil cek lokasimu. Nama &amp; nomor di bawah <strong>tidak wajib</strong>.
+                  </p>
                   <label htmlFor="cl-nama" className="cl-label">
-                    Nama Lengkap
+                    Nama <span className="cl-label-opsional">(opsional)</span>
                   </label>
                   <input
                     type="text"
                     id="cl-nama"
                     name="nama"
-                    required
+                    autoComplete="name"
                     className="cl-input"
                     placeholder="Nama kamu"
                     value={nama}
@@ -2071,13 +2066,14 @@ export default function CekLokasi() {
                     toolparamdescription="Nama lengkap pemohon pemasangan WiFi XL Home"
                   />
                   <label htmlFor="cl-wa" className="cl-label">
-                    Nomor WhatsApp
+                    Nomor WhatsApp <span className="cl-label-opsional">(opsional, biar sales bisa telepon balik)</span>
                   </label>
                   <input
-                    type="text"
+                    type="tel"
+                    inputMode="tel"
                     id="cl-wa"
                     name="whatsapp"
-                    required
+                    autoComplete="tel"
                     className="cl-input"
                     placeholder="0812xxxxxxx"
                     value={wa}
@@ -2095,7 +2091,7 @@ export default function CekLokasi() {
 
                   {/* Visual Package Selector Cards */}
                   <label className="cl-label" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
-                    <span>Pilihan Paket Internet</span>
+                    <span>Pilihan Paket Internet <span className="cl-label-opsional">(opsional)</span></span>
                     <span style={{ fontSize: 11, fontWeight: 600, color: "#037e64" }}>1-Klik Langsung Pilih</span>
                   </label>
                   <div style={{ display: "flex", flexDirection: "column", gap: 8, margin: "0 0 10px" }}>
@@ -2276,7 +2272,7 @@ export default function CekLokasi() {
                       {paketPilihan?.includes("20 Mbps")
                         ? "Biaya Pasang: Rp 100.000 (Khusus 20 Mbps)"
                         : isWirelessSelection(paketPilihan, coverage?.status)
-                        ? "Bebas Tarik Kabel (Modem Plug & Play)"
+                        ? "Tanpa Tarik Kabel Fiber • Indoor + Outdoor Dipasang Teknisi"
                         : "Gratis Pasang Rp 0 (Mulai 250 Mbps)"}
                     </span>
                     <span>•</span>

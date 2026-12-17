@@ -7,6 +7,7 @@ import SiloSoloHub from "@/components/SiloSoloHub";
 import AreaNotice from "@/components/AreaNotice";
 import ArtikelTerkait from "@/components/ArtikelTerkait";
 import CekJaringanCta from "@/components/CekJaringanCta";
+import PerbandinganLain from "@/components/PerbandinganLain";
 import type { Artikel } from "@/lib/artikel";
 import { PAGE_CSS } from "@/lib/page-css";
 
@@ -30,6 +31,7 @@ export default function Article({ data }: { data: Artikel }) {
           />
         </ScrollReveal>
         <CekJaringanCta slug={data.slug} posisi="bawah" />
+        <PerbandinganLain slug={data.slug} />
         <SiloSoloHub />
         <ArtikelTerkait currentSlug={data.slug} />
       </main>
