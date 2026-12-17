@@ -46,7 +46,7 @@ const SOLO_FAQS = [
   },
   {
     q: "Apa perbedaan XL Home dan Internet Rakyat di Solo?",
-    a: 'XL Home menggunakan jaringan fiber optik Link Net kecepatan hingga 1000 Mbps tanpa FUP. Internet Rakyat adalah program subsidi dengan kecepatan terbatas. Baca <a href="/internet-rakyat-vs-xl-home/">perbandingan Internet Rakyat vs XL Home</a> untuk detail lengkap.',
+    a: 'XL Home menggunakan jaringan fiber optik Link Net kecepatan hingga 1000 Mbps tanpa FUP. Internet Rakyat adalah layanan 5G FWA (nirkabel) dari Surge, Rp100 ribu per 30 hari hingga 100 Mbps. Baca <a href="/internet-rakyat-vs-xl-home/">perbandingan Internet Rakyat vs XL Home</a> untuk detail lengkap.',
   },
 ];
 
@@ -379,21 +379,21 @@ export default function Page() {
                   </tr>
                   <tr>
                     <td>IndiHome Solo</td>
-                    <td>Rp 280.000+ (30 Mbps)</td>
-                    <td className="matrix-cell-muted">Ada Batas FUP</td>
-                    <td>Rp 150rb - Rp 500rb</td>
+                    <td>Mulai ±Rp 250rb (beda per lokasi)</td>
+                    <td className="matrix-cell-muted">Ada FUP (per paket)</td>
+                    <td>Pasang Rp 45rb–81rb (belum PPN)</td>
                     <td>Cek situs resmi</td>
                   </tr>
                   <tr>
                     <td>Biznet Solo</td>
                     <td>Rp 250.000 (100 Mbps)</td>
-                    <td>Tanpa FUP</td>
-                    <td className="matrix-cell-muted">Beli Modem / Pasang</td>
+                    <td className="matrix-cell-muted">Ada FUP (kuota besar)</td>
+                    <td className="matrix-cell-muted">Paket termurah: bayar 3 bulan di awal</td>
                     <td>100–500 Mbps</td>
                   </tr>
                   <tr>
                     <td>MyRepublic Solo</td>
-                    <td>Rp 200.000-an (30 Mbps)</td>
+                    <td>Neo mulai Rp 233rb (belum PPN)</td>
                     <td>Tanpa FUP</td>
                     <td>Promo Tertentu</td>
                     <td>Cek situs resmi</td>

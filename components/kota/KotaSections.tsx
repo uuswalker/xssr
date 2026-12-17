@@ -410,8 +410,8 @@ export function KotaProviderCompare({ city }: { city: City }) {
                 2. EZnet by Telkomsel / IndiHome {kota}
               </h4>
               <p style={{ margin: 0, fontSize: 14, color: "#64748b", lineHeight: 1.6 }}>
-                <strong>Harga:</strong> Mulai Rp150.000–Rp280.000/bln.<br />
-                <strong>Catatan:</strong> Jangkauan tiang sangat luas, namun menerapkan batasan kuota FUP bulanan dan dikenakan Biaya Pasang Baru (PSB) di tagihan pertama.
+                <strong>Harga:</strong> EZnet 10 Mbps Rp150.000/bln; IndiHome mulai sekitar Rp250.000/bln (berbeda per lokasi).<br />
+                <strong>Catatan:</strong> Jangkauan luas. Ada ketentuan FUP yang berbeda per paket, dan biaya pasang baru IndiHome Rp45.000–Rp81.000 (belum PPN).
               </p>
             </div>
 
@@ -427,8 +427,8 @@ export function KotaProviderCompare({ city }: { city: City }) {
                 3. Biznet Home {kota}
               </h4>
               <p style={{ margin: 0, fontSize: 14, color: "#64748b", lineHeight: 1.6 }}>
-                <strong>Harga:</strong> Mulai Rp175.000–Rp250.000/bln.<br />
-                <strong>Catatan:</strong> Koneksi kencang, namun biaya awal instalasi dan pembelian/deposit perangkat router relatif lebih tinggi (Rp250rb–Rp500rb).
+                <strong>Harga:</strong> Mulai Rp250.000/bln (100 Mbps, Pulau Jawa).<br />
+                <strong>Catatan:</strong> Koneksi kencang. Paket termurahnya wajib bayar 3 bulan di awal (Rp750.000, bonus 1 bulan), dan ada FUP dengan batas kuota besar.
               </p>
             </div>
 
@@ -445,7 +445,7 @@ export function KotaProviderCompare({ city }: { city: City }) {
               </h4>
               <p style={{ margin: 0, fontSize: 14, color: "#64748b", lineHeight: 1.6 }}>
                 <strong>Harga:</strong> Mulai Rp200 ribuan/bln.<br />
-                <strong>Catatan:</strong> Paket khusus gamer yang stabil, namun cakupan tiang fiber optik masih terkonsentrasi di perumahan dan klaster tertentu.
+                <strong>Catatan:</strong> Menyatakan semua paket rumahnya tanpa FUP. Cek ketersediaan jaringannya di alamat Anda.
               </p>
             </div>
           </div>

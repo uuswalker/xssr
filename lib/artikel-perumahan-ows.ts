@@ -1052,19 +1052,19 @@ export function buildPerumahanArticle(p: PerumahanOwsSpec): Artikel {
           <tr style="background:#037e64; color:#fff; text-align:left;">
             <th style="padding:10px 12px;">Fitur Layanan</th>
             <th style="padding:10px 12px;">XL Home Fiber (FTTH)</th>
-            <th style="padding:10px 12px;">Provider Konvensional Ber-FUP</th>
+            <th style="padding:10px 12px;">Provider Lain (umumnya)</th>
           </tr>
         </thead>
         <tbody>
           <tr style="border-bottom:1px solid #e2e8f0;">
             <td style="padding:10px 12px; font-weight:600;">Batasan Kuota (FUP)</td>
             <td style="padding:10px 12px; color:#037e64; font-weight:700;">100% Tanpa FUP (Unlimited Murni)</td>
-            <td style="padding:10px 12px; color:#64748b;">Kecepatan turun di akhir bulan</td>
+            <td style="padding:10px 12px; color:#64748b;">Banyak paket memakai FUP</td>
           </tr>
           <tr style="border-bottom:1px solid #e2e8f0;">
             <td style="padding:10px 12px; font-weight:600;">Biaya Pasang (250 Mbps+)</td>
             <td style="padding:10px 12px; color:#037e64; font-weight:700;">Gratis Rp 0</td>
-            <td style="padding:10px 12px; color:#64748b;">Sering dikenakan biaya instalasi</td>
+            <td style="padding:10px 12px; color:#64748b;">Tergantung provider</td>
           </tr>
           <tr style="background:#f8fafc;">
             <td style="padding:10px 12px; font-weight:600;">Pendaftaran Pasang Baru</td>

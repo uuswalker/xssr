@@ -723,16 +723,16 @@ export function getGeoArticle(slug: string) {
     </div>` : ""}
 
     <h2>Mengapa Warga ${areaName} Memilih XL Home Fiber?</h2>
-    <p>Berbeda dengan provider konvensional yang sering menerapkan pembatasan kecepatan diam-diam, XL Home Fiber (evolusi resmi XL SATU) memberikan kepastian koneksi berkualitas tinggi:</p>
+    <p>Berbeda dengan provider yang menerapkan batas pemakaian, XL Home Fiber (evolusi resmi XL SATU) memberikan kepastian koneksi berkualitas tinggi:</p>
 
     <div class="compare-grid">
       <div class="compare-card">
-        <h4 style="color: #dc2626;"><i class="fas fa-times-circle"></i> Provider Lain</h4>
+        <h4 style="color: #dc2626;"><i class="fas fa-times-circle"></i> Yang Perlu Dicek dari Provider Mana Pun</h4>
         <ul>
-          <li><strong>Ada Batas FUP Mencekik:</strong> Kecepatan dipangkas drastis 50% - 80% di akhir bulan (seperti paket hemat yang hanya ber-FUP 120GB).</li>
-          <li><strong>Biaya Pasang Mahal:</strong> Dikenakan biaya instalasi Rp 250.000 hingga Rp 500.000 di awal pendaftaran.</li>
-          <li><strong>Upload Kecil:</strong> Kecepatan upload yang jauh lebih kecil dari download membuat live streaming, meeting Zoom, dan CCTV sering macet.</li>
-          <li><strong>Pelayanan Lambat:</strong> Komplain dialihkan ke robot CS pusat tanpa penanganan teknisi lokal hari itu juga.</li>
+          <li><strong>Batas Pemakaian (FUP):</strong> Banyak paket memakai FUP; setelah batas terlewati kecepatan diturunkan (contoh: EZnet Wireless 10 Mbps punya batas 120 GB).</li>
+          <li><strong>Biaya di Awal:</strong> Tanyakan biaya pasang dan apakah ada pembayaran beberapa bulan di depan.</li>
+          <li><strong>Kecepatan Upload:</strong> Tanyakan angka upload paket, penting untuk live streaming, meeting Zoom, dan CCTV.</li>
+          <li><strong>Layanan Gangguan:</strong> Tanyakan cara melapor gangguan dan siapa yang bisa dihubungi.</li>
         </ul>
       </div>
       <div class="compare-card">

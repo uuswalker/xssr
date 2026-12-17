@@ -215,30 +215,30 @@ ARTIKEL["biaya-pasang-wifi-solo-raya"] = {
       </tr>
       <tr>
         <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">IndiHome (Telkom)</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Rp 150.000 – Rp 500.000</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Rp 280.000 /bln (30–50 Mbps)</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1; color:#dc2626;">Berlaku FUP Kuota Bulanan</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Jangkauan luas, biaya pasang masuk tagihan pertama</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Rp 45.000 (online/GraPARI) – Rp 81.000 (sales), belum PPN</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Mulai ±Rp 250.000 /bln (beda per lokasi)</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1; color:#dc2626;">Ada FUP (berbeda per paket)</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Jangkauan luas</td>
       </tr>
       <tr>
         <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Biznet Home</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Rp 250.000 – Rp 750.000</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Paket termurah (0D) bayar 3 bulan di awal: Rp 750.000</td>
         <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Rp 250.000 /bln (100 Mbps)</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1; color:#16a34a;">Tanpa FUP</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Koneksi cepat, ada biaya beli/sewa perangkat awal</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1; color:#d97706;">Ada FUP (kuota besar, mulai 1.500 GB)</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Koneksi fiber yang mapan</td>
       </tr>
       <tr>
         <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">MyRepublic</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Rp 500.000 (Sering diskon promo)</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Rp 200.000 – Rp 250.000 /bln</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Cek promo saat daftar</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Neo mulai Rp 233.100 /bln (belum PPN)</td>
         <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1; color:#16a34a;">Tanpa FUP</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Fokus area perkotaan dan perumahan tertentu</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Cek ketersediaan di alamat Anda</td>
       </tr>
       <tr>
         <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">First Media</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Rp 200.000 – Rp 300.000</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Rp 250.000+ /bln</td>
-        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1; color:#d97706;">Kuota / FUP bertingkat</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">±Rp 200.000 + pajak</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Stream Value 30 Mbps ±Rp 275.000 /bln</td>
+        <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1; color:#d97706;">Tanyakan ketentuan FUP</td>
         <td style="padding:10px 12px; border-bottom:1px solid #cbd5e1;">Paket bundling TV kabel</td>
       </tr>
     </tbody>
@@ -780,10 +780,10 @@ ARTIKEL["kecepatan-wifi-ideal-keluarga"] = {
 ARTIKEL["internet-rakyat-vs-xl-home"] = {
   slug: "internet-rakyat-vs-xl-home",
   title: "Internet Rakyat Solo 2026: Tarif, Area & Bandingkan XL Home",
-  description: "Info Internet Rakyat (WiFi Rakyat) di Solo: tarif 100rb, area Banjarsari, Laweyan sampai Sukoharjo, FUP, dan bedanya dengan XL Home fiber tanpa FUP 185rb.",
+  description: "Info Internet Rakyat (WiFi Rakyat) di Solo: tarif Rp100rb/30 hari hingga 100 Mbps lewat 5G FWA, cara cek area, dan bedanya dengan XL Home fiber tanpa FUP mulai 185rb.",
   keywords: "internet rakyat solo, internet rakyat, internet rakyat vs xl home, paket internet rakyat solo, biaya pasang internet rakyat solo, alternatif internet rakyat solo, pasang wifi murah solo raya".split(/,\s*/),
   ogTitle: "Internet Rakyat Solo 2026: Tarif, Area & Bandingkan XL Home",
-  ogDescription: "Bagusan mana Internet Rakyat atau XL Home? Bandingkan tarif 100rb vs 185rb, batas kuota FUP, kestabilan nirkabel vs fiber optik, dan ketersediaan area di Solo Raya.",
+  ogDescription: "Bagusan mana Internet Rakyat atau XL Home? Bandingkan tarif 100rb vs 185rb, teknologi nirkabel 5G FWA vs fiber optik, dan cara cek ketersediaan area di Solo Raya.",
   ogImage: "/images/banner-xlsatu-jadi-xlhome.jpg",
   schemas: [
     {
@@ -814,7 +814,7 @@ ARTIKEL["internet-rakyat-vs-xl-home"] = {
           "name": "Apakah Internet Rakyat sudah tersedia di seluruh Solo Raya?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Belum. Internet Rakyat saat ini baru diuji coba di sebagian kecil wilayah Kota Solo (seperti beberapa titik di Banjarsari dan Laweyan) dengan sistem antrean pra-registrasi. Wilayah Sukoharjo, Karanganyar, Boyolali, dan Klaten belum tercover."
+            "text": "Tergantung jangkauan pemancar 5G FWA di alamat Anda. Menurut Surge, per November 2026 Internet Rakyat sudah beroperasi di lebih dari 100 kota dan kabupaten. Cek alamat Anda langsung di aplikasi Internet Rakyat."
           }
         },
         {
@@ -843,7 +843,7 @@ ARTIKEL["internet-rakyat-vs-xl-home"] = {
     },
     {
       q: "Apakah Internet Rakyat sudah tersedia di seluruh Solo Raya?",
-      a: "Belum. Internet Rakyat saat ini baru diuji coba di sebagian kecil wilayah Kota Solo (seperti beberapa titik di Banjarsari dan Laweyan) dengan sistem antrean pra-registrasi. Wilayah Sukoharjo, Karanganyar, Boyolali, dan Klaten belum tercover."
+      a: "Tergantung jangkauan pemancar 5G FWA di alamat Anda. Menurut Surge, per November 2026 Internet Rakyat sudah beroperasi di lebih dari 100 kota dan kabupaten. Cek alamat Anda langsung di aplikasi Internet Rakyat."
     },
     {
       q: "Apa perbedaan mendasar teknologi 5G FWA vs Fiber Optik XL Home?",
@@ -867,7 +867,7 @@ ARTIKEL["internet-rakyat-vs-xl-home"] = {
       📌 Jawaban Cepat: Bagusan Internet Rakyat atau XL Home Fiber di Solo?
     </p>
     <ul style="margin:0 0 12px; padding-left:20px; font-size:14px; color:#334155; line-height:1.7;">
-      <li><strong>Internet Rakyat (IRA):</strong> Sangat murah (<strong>Rp 100.000 /bulan</strong>, kecepatan hingga 100 Mbps), cocok untuk browsing ringan 1–2 orang. Namun berbasis <strong>nirkabel (5G FWA)</strong> sehingga kapasitas dibagi bersama pengguna sekitar dan jangkauan saat ini masih sangat terbatas pada tahap uji coba di sebagian Banjarsari &amp; Laweyan.</li>
+      <li><strong>Internet Rakyat (IRA):</strong> Sangat murah (<strong>Rp 100.000 per 30 hari</strong>, kecepatan hingga 100 Mbps, tanpa FUP menurut Surge). Berbasis <strong>nirkabel (5G FWA)</strong>, jadi kapasitas pemancar dibagi dengan pengguna di sekitarnya. Ketersediaannya per alamat perlu dicek di aplikasi Internet Rakyat.</li>
       <li><strong>XL Home Fiber:</strong> Mulai <strong>Rp 185.000 /bulan (20 Mbps)</strong> dan paket favorit <strong>Rp 229.000 /bulan (250 Mbps)</strong>. Menggunakan <strong>100% kabel fiber optik fisik ke rumah</strong>, <strong>bebas FUP seumur hidup</strong>, dan jaringan aktif sudah merata di Kota Solo, Sukoharjo, Karanganyar, Boyolali, hingga Klaten.</li>
       <li><strong>Biaya Pasang &amp; Pembayaran:</strong> Bebas biaya pasang (<strong>Gratis Pasang Rp 0</strong>) untuk paket 250 Mbps ke atas. Biaya pasang Rp 100.000 hanya untuk paket hemat 20 Mbps. Sistem resmi prabayar (bayar dulu baru dipasang, tanpa uang muka liar ke teknisi).</li>
     </ul>
@@ -903,7 +903,7 @@ ARTIKEL["internet-rakyat-vs-xl-home"] = {
         </tr>
         <tr style="border-bottom:1px solid #e2e8f0;">
           <td style="padding:10px; font-weight:700;">Biaya Pemasangan</td>
-          <td style="padding:10px;">Sesuai ketentuan perangkat CPE nirkabel</td>
+          <td style="padding:10px;">Gratis pasang &amp; sewa modem (menurut Surge)</td>
           <td style="padding:10px; font-weight:700; color:#037e64;">GRATIS Pasang Rp 0 (Paket 250 Mbps+)<br><span style="font-size:12px; color:#64748b; font-weight:normal;">Biaya pasang Rp 100.000 hanya untuk paket Starter 20 Mbps</span></td>
         </tr>
         <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;">
@@ -913,12 +913,12 @@ ARTIKEL["internet-rakyat-vs-xl-home"] = {
         </tr>
         <tr style="border-bottom:1px solid #e2e8f0;">
           <td style="padding:10px; font-weight:700;">Batasan Kuota (FUP)</td>
-          <td style="padding:10px;">Bebas kuota dasar FWA</td>
+          <td style="padding:10px;">Tanpa FUP (menurut Surge)</td>
           <td style="padding:10px; font-weight:700; color:#037e64;">100% True Unlimited Tanpa FUP Seumur Hidup</td>
         </tr>
         <tr style="border-bottom:1px solid #e2e8f0;">
           <td style="padding:10px; font-weight:700;">Jangkauan Area Solo Raya</td>
-          <td style="padding:10px;">Terbatas (Sebagian Banjarsari &amp; Laweyan, sistem tunggu antrean)</td>
+          <td style="padding:10px;">Tergantung jangkauan pemancar; cek di aplikasi Internet Rakyat</td>
           <td style="padding:10px; font-weight:700; color:#037e64;">Luas &amp; Aktif di 5 Wilayah: Solo, Sukoharjo, Karanganyar, Boyolali, Klaten</td>
         </tr>
         <tr style="background:#f8fafc;">
@@ -940,7 +940,7 @@ ARTIKEL["internet-rakyat-vs-xl-home"] = {
   <h2>2. Jangkauan Wilayah Solo Raya: Mana yang Siap Dipasang Hari Ini?</h2>
   <p>Berdasarkan data operasional terkini di tahun 2026:</p>
   <ul>
-    <li><strong>Internet Rakyat:</strong> Masih berfokus pada pembangunan titik pemancar tahap awal di pusat Kota Surakarta (terutama kantong padat di sebagian Banjarsari dan Laweyan). Untuk wilayah pemukiman di Sukoharjo (seperti Solo Baru, Gentan, Kartasura), Karanganyar (Colomadu, Jaten), Boyolali, dan Klaten, calon pelanggan masih diminta mengisi formulir pra-registrasi dan menunggu antrean pembangunan tiang pemancar.</li>
+    <li><strong>Internet Rakyat:</strong> Menurut Surge, layanan ini sudah beroperasi di lebih dari 100 kota dan kabupaten per November 2026. Karena berbasis pemancar 5G FWA, ketersediaan dan kualitas sinyal berbeda per rumah, jadi cek alamat Anda di aplikasi Internet Rakyat.</li>
     <li><strong>XL Home Fiber:</strong> Jalur kabel fiber optik telah tertanam luas di ratusan perumahan dan perkampungan di 5 daerah Solo Raya. Selama rumah Anda berjarak maksimal 150 meter dari tiang ODP berstiker XL Home, pemasangan bisa diselesaikan dalam 1–3 hari kerja oleh tim teknisi resmi.</li>
   </ul>
 
@@ -950,10 +950,9 @@ ARTIKEL["internet-rakyat-vs-xl-home"] = {
       <h3 style="margin-top:0; color:#0f172a; font-size:16px;">💡 Kapan Memilih Internet Rakyat?</h3>
       <ul style="padding-left:18px; font-size:13.5px; color:#475569; line-height:1.6;">
         <li>Budget sangat ketat (maksimal Rp 100.000 per bulan).</li>
-        <li>Hanya dihuni 1–2 orang untuk kebutuhan browsing santai, chat WhatsApp, dan media sosial standar.</li>
-        <li>Lokasi rumah Anda kebetulan berada di dekat menara pemancar aktif di Solo Kota.</li>
-        <li>Tidak masalah menunggu antrean ketersediaan kuota pemancar.</li>
-      </ul>
+        <li>Pemakaian sehari-hari (browsing, chat, media sosial, streaming biasa) dan tidak masalah berbagi kapasitas pemancar dengan pengguna sekitar.</li>
+        <li>Alamat Anda terjangkau sinyal pemancar Internet Rakyat dengan kualitas baik.</li>
+              </ul>
     </div>
     <div style="border:1.5px solid #037e64; border-radius:10px; padding:16px; background:#f0fdf4;">
       <h3 style="margin-top:0; color:#037e64; font-size:16px;">🚀 Kapan Memilih XL Home Fiber?</h3>
@@ -1346,7 +1345,7 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
   ogImage: "https://xlhomesolo.com/og.jpg",
 
-  schemas: [{"@context":"https://schema.org/","@type":"Product","name":"Internet Rumah XL Home Fiber Solo","image":"https://xlhomesolo.com/images/banner-xlsatu-jadi-xlhome.jpg","description":"Layanan internet fiber optik unlimited tanpa FUP untuk rumah di Solo Raya.","brand":{"@type":"Brand","name":"XL Home"},"review":{"@type":"Review","name":"Perbandingan Provider WiFi Solo 2026: XL Home vs IndiHome vs Biznet vs MyRepublic","author":{"@type":"Organization","name":"Tim XL Home Solo Raya"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"positiveNotes":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"XL Home: 100% True Unlimited Murni Tanpa FUP"},{"@type":"ListItem","position":2,"name":"XL Home: Modem WiFi Dipinjamkan Gratis Tanpa Deposit Beli"},{"@type":"ListItem","position":3,"name":"XL Home: Gratis Biaya Pasang Promo & Harga Flat Transparan"}]},"negativeNotes":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"IndiHome & Biznet: Menerapkan batasan FUP kuota gigabyte yang memangkas kecepatan di akhir bulan"},{"@type":"ListItem","position":2,"name":"Biznet: Wajib beli/deposit perangkat modem Rp 750.000 - Rp 900.000 di awal"},{"@type":"ListItem","position":3,"name":"MyRepublic: Tagihan melonjak drastis setelah promo 12 bulan berakhir"}]}}}, ],
+  schemas: [],
 
   faqs: [
 
@@ -1354,7 +1353,7 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
       q: "Provider mana di Solo yang benar-benar 100% tanpa batas FUP di 2026?",
 
-      a: "XL Home Fiber adalah provider yang 100% MURNI TANPA FUP di Solo Raya. IndiHome menerapkan FUP bertingkat (misal kuota habis speed turun ke 15 Mbps lalu 6 Mbps), dan Biznet per 2026 juga menerapkan FUP (paket 50 Mbps dibatasi 1.500 GB lalu turun drastis ke 5 Mbps)."
+      a: "XL Home Fiber adalah provider yang 100% MURNI TANPA FUP di Solo Raya. IndiHome menerapkan FUP bertingkat (misal kuota habis speed turun ke 15 Mbps lalu 6 Mbps), dan Biznet juga menerapkan FUP sejak 2024 dengan batas kuota besar (mulai 1.500 GB per bulan) sebelum kecepatan diturunkan."
 
     },
 
@@ -1362,7 +1361,7 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
       q: "Berapa biaya awal pasang baru (PSB) masing-masing provider di Solo?",
 
-      a: "XL Home gratis biaya pasang untuk paket promo dan modem dipinjamkan gratis (biaya awal Rp 0). IndiHome membebankan biaya pasang Rp 150.000 - Rp 500.000 di tagihan pertama. Biznet mewajibkan beli/deposit modem seharga Rp 750.000 - Rp 900.000 sehingga biaya awal bisa tembus Rp 1 jutaan."
+      a: "XL Home gratis biaya pasang untuk paket promo dan modem dipinjamkan gratis (biaya awal Rp 0). Biaya pasang baru IndiHome menurut situs Telkomsel Rp45.000 (daftar online/GraPARI) atau Rp81.000 (lewat sales), belum PPN. Untuk paket termurah Biznet (0D), pelanggan wajib bayar 3 bulan di awal (Rp750.000) dan mendapat bonus 1 bulan."
 
     },
 
@@ -1370,7 +1369,7 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
       q: "Benarkah tagihan MyRepublic naik setelah 12 bulan?",
 
-      a: "Ya, harga promo diskon MyRepublic umumnya hanya berlaku selama 12 bulan pertama. Memasuki bulan ke-13, tagihan akan kembali normal dengan kenaikan berkisar antara Rp 50.000 hingga Rp 90.000 per bulan. Sedangkan XL Home menawarkan skema harga flat transparan."
+      a: "Ketentuan promo setiap provider berbeda, jadi tanyakan harga normal setelah masa promo selesai sebelum mendaftar. Di XL Home, harga paket dan biaya pasang dijelaskan di awal oleh sales resmi."
 
     },
 
@@ -1390,7 +1389,7 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
     h1: "XL Home vs IndiHome, Biznet & MyRepublic di Solo: Mana yang Terbaik?",
 
-    sub: "Bandingkan harga, batas FUP baru 2026, biaya deposit modem, dan kejujuran tagihan sebelum Anda memutuskan pasang internet di rumah.",
+    sub: "Bandingkan harga, aturan FUP, biaya awal, dan layanan sebelum Anda memutuskan pasang internet di rumah.",
 
     meta: "Diperbarui 15 Oktober 2026 • Tim Analis XL Home Solo Raya"
 
@@ -1436,9 +1435,9 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
           <td style="color: #15803d; font-weight: 700;">100% True Unlimited (Tanpa FUP)</td>
 
-          <td>Ada FUP Bertingkat (Speed dipotong ke 15 Mbps & 6 Mbps)</td>
+          <td>Ada FUP bertingkat (contoh 2024: paket 30 Mbps turun ke 15 lalu 6 Mbps)</td>
 
-          <td>Ada FUP (1.500 GB, habis turun drastis ke 5 Mbps)</td>
+          <td>Ada FUP (mulai 1.500 GB, lalu kecepatan diturunkan)</td>
 
           <td style="color: #15803d; font-weight: 700;">Tanpa FUP</td>
 
@@ -1450,11 +1449,11 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
           <td style="color: #15803d; font-weight: 700;">GRATIS Pasang Promo & Modem Dipinjamkan Gratis</td>
 
-          <td>Biaya PSB Rp 150rb - Rp 500rb masuk di tagihan bulan 1</td>
+          <td>Biaya pasang Rp 45rb–81rb (belum PPN)</td>
 
-          <td>Wajib Beli/Deposit Modem Rp 750rb - Rp 900rb</td>
+          <td>Paket 0D: bayar 3 bulan di awal (Rp 750rb, bonus 1 bulan)</td>
 
-          <td>Biaya pasang Rp 50rb - Rp 100rb</td>
+          <td>Cek promo saat daftar</td>
 
         </tr>
 
@@ -1464,11 +1463,11 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
           <td style="font-weight: 700;">Rp 185.000 / bln (20 Mbps) - Rp 229.000 (250 Mbps)</td>
 
-          <td>Rp 280.000+ / bln (30 Mbps)</td>
+          <td>Mulai ±Rp 250.000 / bln (beda per lokasi)</td>
 
-          <td>Rp 250.000+ / bln (50 Mbps)</td>
+          <td>Rp 250.000 / bln (100 Mbps)</td>
 
-          <td>Promo Rp 205.000 (Bulan 13 naik ke Rp 275.000+)</td>
+          <td>Neo mulai Rp 233.100 / bln (belum PPN)</td>
 
         </tr>
 
@@ -1516,9 +1515,9 @@ ARTIKEL["xl-home-vs-indihome-myrepublic-solo"] = {
 
     <li><strong>XL Home Fiber:</strong> Murni <strong>100% Bebas FUP</strong>. Anda bebas maraton streaming 4K, live shopping, dan download game 100 GB setiap hari tanpa pernah khawatir kecepatan turun di akhir bulan.</li>
 
-    <li><strong>IndiHome:</strong> Menerapkan skema FUP bertingkat. Paket 30 Mbps misalnya, dibatasi sekitar 1.200 GB. Jika lewat, kecepatan diturunkan 50% menjadi 15 Mbps, dan jika melebihi 2.000 GB kecepatan anjlok ke 6 Mbps.</li>
+    <li><strong>IndiHome:</strong> Menerapkan skema FUP bertingkat. Contoh ketentuan yang diberitakan Bisnis.com (2024): pada paket 30 Mbps, kecepatan turun ke 15 Mbps di pemakaian 700–1.100 GB, lalu 6 Mbps di atas 1.100 GB. Batasnya berbeda per paket.</li>
 
-    <li><strong>Biznet:</strong> Berbeda dengan masa lalu, kebijakan terbaru Biznet kini menerapkan FUP. Pada paket 50 Mbps, setelah kuota 1.500 GB habis, kecepatan dipotong sangat drastis menjadi hanya <strong>5 Mbps</strong>!</li>
+    <li><strong>Biznet:</strong> Sejak 2024 Biznet menerapkan FUP dengan batas kuota besar (mulai 1.500 GB per bulan, tergantung paket). Setelah batas terlewati, kecepatan diturunkan atau pelanggan bisa membeli kuota tambahan.</li>
 
     <li><strong>MyRepublic:</strong> Murni tanpa FUP untuk paket fiber optik rumahan.</li>
 
@@ -2037,18 +2036,18 @@ ARTIKEL['rahasia-fup-internet-rumah'] = {
         <tr>
           <td>IndiHome</td>
           <td>FUP 700GB - 1200GB</td>
-          <td>Speed Anjlok 50-80%</td>
-          <td>Rp 150rb - Rp 500rb</td>
+          <td>Kecepatan diturunkan</td>
+          <td>Rp 45rb–81rb (belum PPN)</td>
         </tr>
         <tr>
           <td>Biznet Home</td>
           <td>FUP Fair Usage per Tier</td>
           <td>Speed Diturunkan</td>
-          <td>Wajib Beli Modem Rp 750rb+</td>
+          <td>Paket 0D: bayar 3 bulan di awal</td>
         </tr>
         <tr>
           <td>EZnet</td>
-          <td>FUP Ketat 120GB</td>
+          <td>FUP 120 GB (EZnet Wireless)</td>
           <td>Kecepatan Turun ke 1 Mbps</td>
           <td>Ada Biaya Registrasi</td>
         </tr>
@@ -2060,8 +2059,8 @@ ARTIKEL['rahasia-fup-internet-rumah'] = {
       <div class="compare-card">
         <h4 style="color: #dc2626;"><i class="fas fa-times-circle"></i> Provider Konvensional Ber-FUP</h4>
         <ul>
-          <li>Klaim unlimited tapi disunat kuota 300-500 GB per bulan.</li>
-          <li>Kecepatan dipangkas drastis menjadi 1-2 Mbps di akhir bulan.</li>
+          <li>Disebut unlimited, tapi ada batas pemakaian bulanan (FUP).</li>
+          <li>Setelah batas terlewati, kecepatan diturunkan (contoh: EZnet Wireless hingga 1 Mbps).</li>
           <li>Keluarga stres karena video 4K buffering dan game nge-lag.</li>
           <li>Wajib beli add-on kuota tambahan yang menguras kantong.</li>
         </ul>
@@ -2071,7 +2070,7 @@ ARTIKEL['rahasia-fup-internet-rumah'] = {
         <ul>
           <li><strong>100% Unlimited Murni Sejati</strong> tanpa batas kuota gigabyte apa pun.</li>
           <li><strong>Kecepatan Konsisten Flat</strong> dari tanggal 1 hingga tanggal 31.</li>
-          <li><strong> Download & Upload</strong> untuk aktivitas konten dan meeting.</li>
+          <li><strong>Koneksi fiber yang stabil</strong> untuk aktivitas konten dan meeting.</li>
           <li><strong>Gratis Biaya Pasang & Router WiFi</strong> dengan pendampingan sales lokal.</li>
         </ul>
       </div>
@@ -4443,7 +4442,7 @@ ARTIKEL["wifi-untuk-live-streaming-jualan-solo"] = {
           "name": "Apa keunggulan XL Home dibanding paket internet bisnis B2B kompetitor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Paket bisnis B2B kompetitor (seperti Indibiz atau Biznet Metronet) mematok tarif mahal mulai Rp 500.000 hingga Rp 1.500.000+ per bulan. XL Home menghadirkan internet fiber optik berkecepatan tinggi hingga 250-400 Mbps dengan harga paket rumahan yang sangat terjangkau mulai Rp 219.000 - Rp 299.000 per bulan, bebas FUP 100%."
+            "text": "Paket bisnis/dedicated umumnya dihargai lebih tinggi dari paket rumahan. Untuk usaha kecil, XL Home menyediakan internet fiber optik 250–400 Mbps dengan harga Rp229.000–Rp299.000 per bulan (belum PPN), bebas FUP."
           }
         },
         {
@@ -4468,7 +4467,7 @@ ARTIKEL["wifi-untuk-live-streaming-jualan-solo"] = {
     },
     {
       q: "Apa keunggulan XL Home dibanding paket internet bisnis B2B kompetitor?",
-      a: "Paket bisnis B2B kompetitor (seperti Indibiz atau Biznet Metronet) mematok tarif mahal mulai Rp 500.000 hingga Rp 1.500.000+ per bulan. XL Home menghadirkan internet fiber optik berkecepatan tinggi hingga 250-400 Mbps dengan harga paket rumahan yang sangat terjangkau mulai Rp 219.000 - Rp 299.000 per bulan, bebas FUP 100%."
+      a: "Paket bisnis/dedicated umumnya dihargai lebih tinggi dari paket rumahan. Untuk usaha kecil, XL Home menyediakan internet fiber optik 250–400 Mbps dengan harga Rp229.000–Rp299.000 per bulan (belum PPN), bebas FUP."
     },
     {
       q: "Wilayah sentra UMKM mana saja di Solo Raya yang sudah tercover jaringan fiber XL Home?",
@@ -4491,7 +4490,7 @@ ARTIKEL["wifi-untuk-live-streaming-jualan-solo"] = {
       <ol style="margin:0; padding-left:18px; color:#1e293b; font-size:14px; line-height:1.7;">
         <li><strong>XL Home Fiber Spark 250 Mbps (Pilihan #1 Paling Direkomendasikan &amp; Best Value):</strong> Kecepatan hingga 250 Mbps, 100% bebas FUP, ping stabil &lt;15ms. Biaya hanya <strong>Rp 229.000/bln</strong> (Gratis Pasang Rp 0). Sanggup menopang hingga 4–6 akun live streaming resolusi Full HD 1080p 60fps serentak tanpa <em>dropped frame</em>!</li>
         <li><strong>Biznet Home:</strong> Koneksi fiber yang mapan, paket mulai Rp 250rb/bln (100 Mbps); paket termurahnya wajib bayar 3 bulan di awal.</li>
-        <li><strong>MyRepublic:</strong> Kecepatan upload-nya kuat (juara Upload Speed Opensignal, Okt 2026), cocok untuk gamer/seller, namun harga paket berada di kisaran Rp 250rb–Rp 300rb-an ke atas dan coverage tiang di Solo Raya belum merata di semua gang/ruko.</li>
+        <li><strong>MyRepublic:</strong> Kecepatan upload-nya kuat (juara Upload Speed Opensignal, Okt 2026), cocok untuk gamer/seller, paket MyRepublic Neo mulai Rp233.100/bln (belum PPN, Jan 2026); cek dulu ketersediaan jaringannya di alamat Anda.</li>
         <li><strong>IndiHome / EZnet:</strong> Pilihan paket dan ketentuan pemakaian berbeda-beda; tanyakan kecepatan upload dan batas pemakaian sebelum dipakai live berjam-jam setiap hari.</li>
       </ol>
     </div>
@@ -5050,7 +5049,7 @@ ARTIKEL["pasang-wifi-xl-home-kartasura"] = {
           "name": "Apa keunggulan XL Home dibanding EZnet dan provider lain di Kartasura?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Provider lain seperti EZnet membatasi kecepatan hanya 10 Mbps dengan batas FUP ketat 120GB (habis dalam hitungan hari jika dipakai bersama). XL Home memberikan kecepatan fiber optik sejati 100-250 Mbps murni UNLIMITED tanpa batas kuota FUP, kecepatan stabil, dan gratis instalasi Rp 0."
+            "text": "Paket EZnet Telkomsel tersedia hingga 10 Mbps, dan varian EZnet Wireless 10 Mbps punya batas FUP 120 GB (setelah itu kecepatan hingga 1 Mbps) menurut Telkomsel. XL Home memberikan kecepatan fiber optik sejati 100-250 Mbps murni UNLIMITED tanpa batas kuota FUP, kecepatan stabil, dan gratis instalasi Rp 0."
           }
         },
         {
@@ -5083,7 +5082,7 @@ ARTIKEL["pasang-wifi-xl-home-kartasura"] = {
     },
     {
       q: "Apa keunggulan XL Home dibanding EZnet dan provider lain di Kartasura?",
-      a: "Provider lain seperti EZnet membatasi kecepatan hanya 10 Mbps dengan batas FUP ketat 120GB (habis dalam hitungan hari jika dipakai bersama). XL Home memberikan kecepatan fiber optik sejati 100-250 Mbps murni UNLIMITED tanpa batas kuota FUP, kecepatan stabil, dan gratis instalasi Rp 0."
+      a: "Paket EZnet Telkomsel tersedia hingga 10 Mbps, dan varian EZnet Wireless 10 Mbps punya batas FUP 120 GB (setelah itu kecepatan hingga 1 Mbps) menurut Telkomsel. XL Home memberikan kecepatan fiber optik sejati 100-250 Mbps murni UNLIMITED tanpa batas kuota FUP, kecepatan stabil, dan gratis instalasi Rp 0."
     },
     {
       q: "Berapa biaya pasang WiFi XL Home di Kartasura?",
@@ -5121,16 +5120,15 @@ ARTIKEL["pasang-wifi-xl-home-kartasura"] = {
     </div>
 
     <h2>Mengapa Mahasiswa & Pemilik Kos Kartasura Sering Mengeluh WiFi Lemot?</h2>
-    <p>Banyak rumah kos dan kontrakan mahasiswa di Pabelan dan Gonilan terjebak paket internet murah yang ternyata memiliki syarat mencekik:</p>
+    <p>Banyak rumah kos dan kontrakan mahasiswa di Pabelan dan Gonilan memakai paket internet murah yang punya batasan, jadi perlu dicek sebelum dipakai ramai-ramai:</p>
 
     <div class="compare-grid">
       <div class="compare-card">
-        <h4 style="color: #dc2626;"><i class="fas fa-exclamation-triangle"></i> Provider Murah Biasa / EZnet</h4>
+        <h4 style="color: #dc2626;"><i class="fas fa-exclamation-triangle"></i> Paket Murah (contoh: EZnet Telkomsel)</h4>
         <ul>
-          <li><strong>Jebakan Kuota FUP 120GB:</strong> Begitu satu anak kos mengunduh update game (Steam/Valorant/Genshin), kuota 120GB langsung habis dan kecepatan anjlok ke 1 Mbps.</li>
-          <li><strong>Kecepatan Sangat Pas-pasan (10-20 Mbps):</strong> Begitu dipakai 3-4 orang bersamaan untuk zoom dan video YouTube, jaringan langsung macet total.</li>
-          <li><strong>Ping Tidak Stabil Saat Malam Hari:</strong> Latency melonjak di atas 150ms pada jam sibuk, membuat game online patah-patah.</li>
-          <li><strong>Biaya Tambahan:</strong> Ada biaya sewa modem dan biaya pasang yang ditagihkan di awal pendaftaran.</li>
+          <li><strong>Batas FUP 120 GB:</strong> Menurut Telkomsel, EZnet Wireless 10 Mbps punya batas 120 GB; setelah habis kecepatan turun hingga 1 Mbps. Satu kali unduh update game besar bisa menghabiskan sebagian besar kuota itu.</li>
+          <li><strong>Kecepatan Kecil (hingga 10 Mbps):</strong> Kurang lega kalau 3–4 orang meeting Zoom dan menonton YouTube bersamaan.</li>
+                    <li><strong>Biaya Pasang:</strong> Tanyakan biaya pasang dan sewa perangkat yang berlaku saat mendaftar.</li>
         </ul>
       </div>
 
@@ -5139,7 +5137,7 @@ ARTIKEL["pasang-wifi-xl-home-kartasura"] = {
         <ul>
           <li><strong>100% True Unlimited Tanpa FUP:</strong> Pakai sepuasnya 24 jam nonstop dari awal hingga akhir bulan tanpa batasan kuota gigabyte.</li>
           <li><strong>Kecepatan Lega 100 Mbps s/d 250 Mbps:</strong> Kapasitas bandwidth besar sanggup menampung belasan perangkat anak kos secara serentak.</li>
-          <li><strong>Ping Rendah &</strong> Upload kencang dan latency stabil 5-15ms ke server game lokal.</li>
+          <li><strong>Koneksi Stabil:</strong> Kabel fiber optik langsung ke rumah, nyaman untuk game online dan meeting.</li>
           <li><strong>GRATIS Pasang Rp 0:</strong> Modem WiFi optical dipinjamkan cuma-cuma tanpa pungutan biaya awal.</li>
         </ul>
       </div>
@@ -5275,7 +5273,7 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
           "name": "Berapa total biaya pasang WiFi pertama kali di Solo Raya?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tergantung provider yang dipilih. Di IndiHome, biaya pertama berkisar Rp 350.000 - Rp 450.000 (karena ada biaya pasang baru Rp 99.000 - Rp 166.500). Di Biznet berkisar Rp 550.000 - Rp 850.000 (ada biaya instalasi Rp 250.000). Sedangkan di XL Home Fiber, biaya pasang adalah GRATIS Rp 0 untuk paket Spark 250 Mbps, sehingga tagihan bulan pertama hanya membayar paket internet Rp 229.000."
+            "text": "Tergantung provider yang dipilih. Di IndiHome, ada biaya pasang baru Rp45.000 (daftar online/GraPARI) atau Rp81.000 (lewat sales), belum PPN, ditambah tagihan paket yang harganya berbeda per lokasi. Di Biznet, paket termurah (0D) wajib bayar 3 bulan di awal Rp750.000 (dapat 4 bulan). Sedangkan di XL Home Fiber, biaya pasang adalah GRATIS Rp 0 untuk paket Spark 250 Mbps, sehingga tagihan bulan pertama hanya membayar paket internet Rp 229.000."
           }
         },
         {
@@ -5299,7 +5297,7 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
           "name": "Apakah ada biaya siluman seperti biaya admin atau kenaikan harga setelah beberapa bulan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Di XL Home, tidak ada biaya siluman. Berbeda dengan kompetitor yang sering menambahkan biaya admin Rp 12.000 atau menaikkan tarif otomatis di bulan ke-13, XL Home memberikan kepastian tarif flat transparan."
+            "text": "Di provider mana pun, tanyakan dulu soal biaya admin dan harga normal setelah masa promo. Di XL Home, harga paket dan biaya pasang dijelaskan di awal oleh sales resmi."
           }
         },
         {
@@ -5316,7 +5314,7 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
   faqs: [
     {
       q: "Berapa total biaya pasang WiFi pertama kali di Solo Raya?",
-      a: "Tergantung provider yang dipilih. Di IndiHome, biaya pertama berkisar Rp 350.000 - Rp 450.000 (karena ada biaya pasang baru Rp 99.000 - Rp 166.500). Di Biznet berkisar Rp 550.000 - Rp 850.000 (ada biaya instalasi Rp 250.000). Sedangkan di XL Home Fiber, biaya pasang adalah GRATIS Rp 0 untuk paket Spark 250 Mbps, sehingga tagihan bulan pertama hanya membayar paket internet Rp 229.000."
+      a: "Tergantung provider yang dipilih. Di IndiHome, ada biaya pasang baru Rp45.000 (daftar online/GraPARI) atau Rp81.000 (lewat sales), belum PPN, ditambah tagihan paket yang harganya berbeda per lokasi. Di Biznet, paket termurah (0D) wajib bayar 3 bulan di awal Rp750.000 (dapat 4 bulan). Sedangkan di XL Home Fiber, biaya pasang adalah GRATIS Rp 0 untuk paket Spark 250 Mbps, sehingga tagihan bulan pertama hanya membayar paket internet Rp 229.000."
     },
     {
       q: "Apakah biaya pasang WiFi dibayarkan di awal saat pendaftaran atau setelah aktif?",
@@ -5328,7 +5326,7 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
     },
     {
       q: "Apakah ada biaya siluman seperti biaya admin atau kenaikan harga setelah beberapa bulan?",
-      a: "Di XL Home, tidak ada biaya siluman. Berbeda dengan kompetitor yang sering menambahkan biaya admin Rp 12.000 atau menaikkan tarif otomatis di bulan ke-13, XL Home memberikan kepastian tarif flat transparan."
+      a: "Di provider mana pun, tanyakan dulu soal biaya admin dan harga normal setelah masa promo. Di XL Home, harga paket dan biaya pasang dijelaskan di awal oleh sales resmi."
     },
     {
       q: "Bagaimana cara mendapatkan promo gratis biaya pasang WiFi XL Home di Solo Raya?",
@@ -5350,10 +5348,10 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
       </p>
       <ul style="margin:0; padding-left:18px; color:#1e293b; font-size:14px; line-height:1.65;">
         <li><strong>XL Home Fiber (Paling Hemat &amp; Rekomendasi Utama):</strong> Total mulai <strong>Rp 254.190 nett</strong> (Paket Spark 250 Mbps Rp 229.000 + PPN 11%, <strong>GRATIS Biaya Pasang Rp 0</strong> &amp; pinjam modem gratis). Pembayaran aman langsung via Virtual Account resmi XL setelah verifikasi wajah!</li>
-        <li><strong>EZnet by Telkomsel:</strong> Sekitar <strong>Rp 250.000–Rp 350.000</strong> (Paket Rp 150.000 + Biaya PSB Rp 150.000 + PPN 11%).</li>
-        <li><strong>IndiHome Reguler:</strong> Sekitar <strong>Rp 380.000–Rp 550.000</strong> (Paket mulai Rp 280.000 + Biaya PSB Rp 99.000–Rp 166.500 + PPN 11%).</li>
-        <li><strong>Biznet Home:</strong> Sekitar <strong>Rp 450.000–Rp 650.000</strong> (Paket mulai Rp 175.000–Rp 250.000 + Biaya Instalasi Rp 250.000 + PPN 11%).</li>
-        <li><strong>MyRepublic:</strong> Sekitar <strong>Rp 250.000–Rp 400.000</strong> (Paket mulai Rp 200 ribuan + PPN 11%).</li>
+        <li><strong>EZnet by Telkomsel:</strong> Paket 10 Mbps <strong>Rp150.000/bln</strong> (Jawa–Bali, FAQ resmi Telkomsel) + biaya pasang dan PPN; tanyakan angka finalnya saat daftar.</li>
+        <li><strong>IndiHome:</strong> Paket mulai sekitar <strong>Rp250.000/bln</strong> (harga berbeda per lokasi) + biaya pasang Rp45.000 (online/GraPARI) atau Rp81.000 (sales), belum PPN.</li>
+        <li><strong>Biznet Home:</strong> Paket 0D <strong>Rp250.000/bln</strong> (100 Mbps, Pulau Jawa), wajib bayar 3 bulan di awal <strong>Rp750.000</strong> dan dapat bonus 1 bulan.</li>
+        <li><strong>MyRepublic:</strong> Paket Neo mulai <strong>Rp233.100/bln</strong> (belum PPN, data Jan 2026); cek biaya pasang yang berlaku saat daftar.</li>
       </ul>
     </div>
 
@@ -5376,38 +5374,38 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
       </tr>
       <tr>
         <td><strong>IndiHome / Telkomsel One</strong></td>
-        <td>Rp 99.000 - Rp 166.500</td>
+        <td>Rp 45.000 (online/GraPARI) – Rp 81.000 (sales), belum PPN</td>
         <td>Gratis pinjam</td>
         <td>Bervariasi</td>
-        <td>Paket + PSB + PPN 11% (Total ~Rp 380rb - Rp 500rb)</td>
+        <td>Paket (beda per lokasi) + PSB + PPN</td>
       </tr>
       <tr>
         <td><strong>Biznet Home</strong></td>
-        <td>Rp 250.000 - Rp 500.000</td>
-        <td>Beli / Beli cicil perangkat</td>
-        <td>Ada biaya materai</td>
-        <td>Paket + Instalasi + PPN (Total ~Rp 600rb - Rp 900rb)</td>
+        <td>Cek saat daftar</td>
+        <td>Cek saat daftar</td>
+        <td>Cek saat daftar</td>
+        <td>Paket 0D: bayar 3 bulan di awal Rp 750rb (dapat 4 bulan)</td>
       </tr>
       <tr>
         <td><strong>MyRepublic Solo</strong></td>
         <td>Promo Rp 0 (periode tertentu)</td>
         <td>Gratis pinjam</td>
-        <td>Rp 12.000 / invoice</td>
-        <td>Paket promo (harga naik di bulan ke-13) + Admin</td>
+        <td>Cek saat daftar</td>
+        <td>Paket + PPN (Neo mulai Rp 233.100, belum PPN)</td>
       </tr>
       <tr>
         <td><strong>Iconnet PLN</strong></td>
-        <td>Rp 100.000 (atau diskon)</td>
-        <td>Gratis pinjam</td>
-        <td>Biaya VA bank</td>
+        <td>Cek di PLN Mobile</td>
+        <td>Cek saat daftar</td>
+        <td>Cek saat daftar</td>
         <td>Paket + Instalasi + PPN</td>
       </tr>
       <tr style="background: #e6f7f3;">
         <td><strong>XL Home Fiber (Solo Raya)</strong> 🔥</td>
-        <td><strong>GRATIS Rp 0 (Hemat Rp 99rb - 500rb)</strong></td>
+        <td><strong>GRATIS Rp 0 (paket 250 Mbps ke atas)</strong></td>
         <td><strong>Gratis Pinjam Dual-Band ONT</strong></td>
         <td><strong>Rp 0 (Tanpa Biaya Siluman)</strong></td>
-        <td><strong>Hanya Bayar Paket Saja (Mulai Rp 219rb - 229rb)</strong></td>
+        <td><strong>Hanya bayar paket (Spark 250 Rp 229rb, belum PPN)</strong></td>
       </tr>
     </table>
 
@@ -5416,19 +5414,19 @@ ARTIKEL["biaya-pasang-wifi-pertama-kali-solo"] = {
 
     <div class="compare-grid">
       <div class="compare-card">
-        <h4 style="color: #dc2626;"><i class="fas fa-exclamation-triangle"></i> Biaya Siluman Provider Lain</h4>
+        <h4 style="color: #dc2626;"><i class="fas fa-exclamation-triangle"></i> Biaya yang Perlu Ditanyakan ke Provider Mana Pun</h4>
         <ul>
-          <li><strong>Biaya Penarikan Kabel Melebihi Batas:</strong> Beberapa provider membatasi tarikan kabel hanya 150 meter dari tiang ODP. Jika rumah Anda masuk gang lebih dari itu, Anda ditagih Rp 2.500 - Rp 5.000 per meter kabel ekstra.</li>
-          <li><strong>Biaya Administrasi Bulanan:</strong> Biaya cetak tagihan atau biaya virtual account perbankan Rp 5.000 - Rp 12.000 setiap bulan.</li>
-          <li><strong>Kenaikan Tarif Otomatis Pasca Promo:</strong> Iklan menampilkan Rp 200 ribuan, tapi di bulan ke-13 tagihan melonjak menjadi Rp 300 ribuan tanpa persetujuan Anda.</li>
-          <li><strong>Penalti Pemutusan Kontrak Sepihak:</strong> Denda pembatalan hingga Rp 1.000.000 jika berhenti sebelum masa kontrak 12 bulan berakhir.</li>
+          <li><strong>Tarikan Kabel Jauh:</strong> Tanyakan apakah ada biaya tambahan jika rumah Anda jauh dari tiang.</li>
+          <li><strong>Biaya Administrasi:</strong> Tanyakan apakah ada biaya cetak tagihan atau biaya bank setiap bulan.</li>
+          <li><strong>Harga Setelah Promo:</strong> Tanyakan harga normal setelah masa promo berakhir.</li>
+          <li><strong>Kontrak &amp; Denda:</strong> Tanyakan masa kontrak minimal dan denda jika berhenti lebih awal.</li>
         </ul>
       </div>
 
       <div class="compare-card">
         <h4 style="color: #16a34a;"><i class="fas fa-check-circle"></i> Kebijakan Jujur XL Home Solo Raya</h4>
         <ul>
-          <li><strong>100% Bebas Biaya Pemasangan:</strong> Tidak ada pungutan instalasi di muka untuk paket 100 Mbps dan Spark 250 Mbps.</li>
+          <li><strong>100% Bebas Biaya Pemasangan:</strong> Tidak ada biaya instalasi untuk paket Spark 250 Mbps ke atas (Starter 20 Mbps dikenai Rp 100.000).</li>
           <li><strong>Harga Flat Transparan:</strong> Apa yang tertera pada brosur resmi adalah apa yang Anda bayarkan, tanpa biaya siluman bulanan.</li>
           <li><strong>Pembayaran Resmi via Virtual Account XL:</strong> Alur transparan (Registrasi → Verifikasi Wajah → Bayar VA Resmi → Penjadwalan Teknisi → Terpasang) tanpa titip tunai ke sales.</li>
           <li><strong>Kabel Dropcore Standar Cukup Luas:</strong> Standar instalasi fiber optik profesional memastikan rumah Anda terkoneksi dengan rapi dan aman.</li>
